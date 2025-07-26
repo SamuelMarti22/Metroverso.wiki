@@ -22,3 +22,16 @@
 
 ---
 ### 5. Functional requeriments
+-If the user selects origin and destination points, then the system shall provide the user with the capability to visualize the selected points on the map.
+-If the destination point is not a metro system station, then the system shall add the nearest station to the routing between the origin and destination points.
+-When the user selects an origin point and a destination point, the system shall connect the corresponding nodes from the origin point to the destination point.
+-The system shall display to the user whether a transfer is required during the calculation of the route between the selected stations.
+-The system needs to identify the station where the user must make the transfer.
+-The system shall provide the user with information on how to make the transfer in a clear and intuitive manner, in order to guide them.
+-If selecting a route requires more than one transfer, then the system shall display all transfer stations in order.
+-The system shall be able to identify the user via gps.
+-The system shall provide the user with the ability to select one of the three closest stations.
+-The system shall be able to calculate the three nearest stations from the user's location. 
+-The system shall be able to validate that the added location is within the range defined on the map.
+-The system shall provide the user with the ability to add the destination location
+-The system shall be able to identify a point on the map from an input.
