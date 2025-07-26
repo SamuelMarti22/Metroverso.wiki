@@ -1,7 +1,7 @@
 ## Activities
 
 1. [Team members](#)
-2. [Product vision board](#Product-Vision-Board)
+2. [Product vision board](#2-product-vision-board)
 3. [Information Gathering](#)
 4. [Project References](#)
 5. [Functional Requirements](#)
