@@ -4,7 +4,7 @@ It is an interactive solution for users of the Medellín Metro system who need s
 
 Although there are applications like Google Maps that provide location and route generation, they often deliver confusing results due to the lack of specific data on the Metro system's services. In contrast, our application, being focused exclusively on the Medellín Metro system, will provide more accurate data and display routes in a more user-friendly way.
 
-## [Deliverables](#deliverables)
+## [Deliverables](01-Deliverables)
 
 1. Deliverable 1: Project definition and Software Requirements Specification
 2. Deliverable 2: Solution design and Functionality preview
