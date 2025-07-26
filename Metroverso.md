@@ -13,7 +13,7 @@ Although there are applications like Google Maps that provide location and route
 
 ---
 
-## [Reports](#reports)
+## [Reports](https://github.com/SamuelMarti22/Metroverso/wiki/02%E2%80%90Report)
 
 1. **Weekly meetings**
    1. Weekly 1: 2024-01-30
