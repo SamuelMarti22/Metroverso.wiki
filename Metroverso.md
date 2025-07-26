@@ -40,7 +40,7 @@ Although there are applications like Google Maps that provide location and route
 
 ---
 
-## [Activities](#activities)
+## [Activities](https://github.com/SamuelMarti22/Metroverso/wiki/03%E2%80%90Activities)
 
 1. Team members
 2. Product vision board
