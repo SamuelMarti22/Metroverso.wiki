@@ -3,19 +3,19 @@
 1. **Weekly meetings**
    1. [Weekly 1: 2025-07-25](#)
    2. [Weekly 2: 2025-08-01](#)
-   3. [Weekly 3: 2024-02-12](#)
-   4. [Weekly 4: 2024-02-22](#)
-   5. [Weekly 5: 2024-02-27](#)
-   6. [Weekly 6: 2024-03-05](#)
-   7. [Weekly 7: 2024-03-11](#)
-   8. [Weekly 8: 2024-03-19](#)
-   9. [Weekly 9: 2024-04-04](#)
-   10. [Weekly 10: 2024-04-11](#)
-   11. [Weekly 11: 2024-04-16](#)
-   12. [Weekly 12: 2024-04-23](#)
-   13. [Weekly 13: 2024-05-02](#)
-   14. [Weekly 14: 2024-05-07](#)
-   15. [Weekly 15: 2024-05-14](#)
+   3. [Weekly 3: 2025-08-08](#)
+   4. [Weekly 4: 2025-08-15](#)
+   5. [Weekly 5: 2025-08-22](#)
+   6. [Weekly 6: 2025-08-29](#)
+   7. [Weekly 7: 2025-09-05](#)
+   8. [Weekly 8: 2025-09-12](#)
+   9. [Weekly 9: 2025-09-19](#)
+   10. [Weekly 10: 2025-09-26](#)
+   11. [Weekly 11: 2025-10-03](#)
+   12. [Weekly 12: 2025-10-10](#)
+   13. [Weekly 13: 2025-10-17](#)
+   14. [Weekly 14: 2025-10-24](#)
+   15. [Weekly 15: 2025-10-31](#)
 
 2. **Retrospective**
    1. [Retrospective 1](#)
@@ -46,6 +46,7 @@ Review and understand the MapBox tool to identify how it can support software de
 <details>
   <summary>Laura Restrepo Berrio</summary>
 - What have you planned for this week? <br>
+This week, I plan to explore and understand the capabilities and usage of MapBox. Additionally, I will work on developing Section 1 of Delivery 1, which corresponds to the part I was assigned. 
 </details>
 <details>
   <summary>Samuel Martínez Arteaga</summary>
