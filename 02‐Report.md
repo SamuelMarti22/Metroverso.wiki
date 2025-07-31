@@ -44,7 +44,7 @@
   <summary>Laura Restrepo Berrio</summary>
 - What have you planned for this week?
 </details>
-
+<details>
   <summary>Samuel Martínez Arteaga</summary>
 - What have you planned for this week?
 </details>
@@ -78,7 +78,7 @@
 - Are you facing any problem or issues?
 - What have you planned for this week?
 </details>
-
+<details>
   <summary>Samuel Martínez Arteaga</summary>
 - What work did you complete last week?
 - Are you facing any problem or issues?
