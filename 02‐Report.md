@@ -26,7 +26,7 @@
 ## Weekly meetings:
 <details>
 <summary>1. Weekly 1: 2025-07-25</summary>
-General topics of the meeting: In this first meeting, we compiled the tools required for software development, with MapBox, Turf, and D3 being the main ones identified. We also assigned the exploration and understanding of each tool among the team members.
+In this first meeting, we compiled the tools required for software development, with MapBox, Turf, and D3 being the main ones identified. We also assigned the exploration and understanding of each tool among the team members.
 Additionally, we reviewed the Delivery 1 template and divided the sections to be completed by each member.
 
 <details>
@@ -41,6 +41,7 @@ I'm going to research MapBox and Turf, vital tools for the project, and work on 
 <details>
   <summary>Laura Andrea Castrillón Fajardo</summary>
 - What have you planned for this week?
+Review and understand the MapBox tool to identify how it can support the software development. In addition, review the Delivery and continue working on its development.
 </details>
 <details>
   <summary>Laura Restrepo Berrio</summary>
