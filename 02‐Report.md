@@ -29,18 +29,58 @@
 ### General topics of the meeting
 
 <details>
-  <summary></summary>
+  <summary>David Gutierrez Leal</summary>
 - What have you planned for this week?
 </details>
 <details>
-  <summary></summary>
+  <summary>Johan Samuel Rico Nivia</summary>
 - What have you planned for this week?
 </details>
 <details>
-  <summary></summary>
+  <summary>Laura Andrea Castrillón Fajardo</summary>
 - What have you planned for this week?
 </details>
 <details>
-  <summary></summary>
+  <summary>Laura Restrepo Berrio</summary>
+- What have you planned for this week?
+</details>
+
+  <summary>Samuel Martínez Arteaga</summary>
+- What have you planned for this week?
+</details>
+
+2. Weekly 2: 2025-08-01
+### General topics of the meeting
+
+<details>
+  <summary>David Gutierrez Leal</summary>
+- What work did you complete last week?
+- Are you facing any problem or issues?
+- What have you planned for this week?
+
+</details>
+<details>
+  <summary>Johan Samuel Rico Nivia</summary>
+- What work did you complete last week?
+- Are you facing any problem or issues?
+- What have you planned for this week?
+
+</details>
+<details>
+  <summary>Laura Andrea Castrillón Fajardo</summary>
+- What work did you complete last week?
+- Are you facing any problem or issues?
+- What have you planned for this week?
+</details>
+<details>
+  <summary>Laura Restrepo Berrio</summary>
+- What work did you complete last week?
+- Are you facing any problem or issues?
+- What have you planned for this week?
+</details>
+
+  <summary>Samuel Martínez Arteaga</summary>
+- What work did you complete last week?
+- Are you facing any problem or issues?
 - What have you planned for this week?
 </details>
