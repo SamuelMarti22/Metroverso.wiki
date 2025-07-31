@@ -26,7 +26,7 @@
 ## Weekly meetings:
 <details>
 <summary>1. Weekly 1: 2025-07-25</summary>
-### General topics of the meeting
+General topics of the meeting:
 
 <details>
   <summary>David Gutierrez Leal</summary>
@@ -51,7 +51,7 @@
 </details>
 <details>
 <summary>2. Weekly 2: 2025-08-01</summary>
-### General topics of the meeting
+General topics of the meeting:
 
 <details>
   <summary>David Gutierrez Leal</summary>
