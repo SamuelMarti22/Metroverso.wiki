@@ -26,26 +26,26 @@
 ## Weekly meetings:
 <details>
 <summary>1. Weekly 1: 2025-07-25</summary>
-In this first meeting, we compiled the tools required for software development, with MapBox, Turf, and D3 being the main ones identified. We also assigned the exploration and understanding of each tool among the team members.
+In this first meeting, we compiled the tools required for software development, with MapBox, Turf, and D3 being the main ones identified. We also assigned the exploration and understanding of each tool among the team members. <br>
 Additionally, we reviewed the Delivery 1 template and divided the sections to be completed by each member.
 
 <details>
   <summary>David Gutierrez Leal</summary>
-- What have you planned for this week?
+- What have you planned for this week? <br>
 I'm going to research MapBox and Turf, vital tools for the project, and work on the third point of the first delivery.
 </details>
 <details>
   <summary>Johan Samuel Rico Nivia</summary>
-- What have you planned for this week?
+- What have you planned for this week? <br>
 </details>
 <details>
   <summary>Laura Andrea Castrillón Fajardo</summary>
-- What have you planned for this week?
+- What have you planned for this week? <br>
 Review and understand the MapBox tool to identify how it can support software development. In addition, review Delivery, specifically point 2, and continue progressing on its development.
 </details>
 <details>
   <summary>Laura Restrepo Berrio</summary>
-- What have you planned for this week?
+- What have you planned for this week? <br>
 </details>
 <details>
   <summary>Samuel Martínez Arteaga</summary>
@@ -59,34 +59,34 @@ General topics of the meeting:
 
 <details>
   <summary>David Gutierrez Leal</summary>
-- What work did you complete last week?
-- Are you facing any problem or issues?
-- What have you planned for this week?
+- What work did you complete last week? <br>
+- Are you facing any problem or issues? <br>
+- What have you planned for this week? <br>
 
 </details>
 <details>
   <summary>Johan Samuel Rico Nivia</summary>
-- What work did you complete last week?
-- Are you facing any problem or issues?
-- What have you planned for this week?
+- What work did you complete last week? <br>
+- Are you facing any problem or issues? <br>
+- What have you planned for this week? <br>
 
 </details>
 <details>
   <summary>Laura Andrea Castrillón Fajardo</summary>
-- What work did you complete last week?
-- Are you facing any problem or issues?
-- What have you planned for this week?
+- What work did you complete last week? <br>
+- Are you facing any problem or issues? <br>
+- What have you planned for this week? <br>
 </details>
 <details>
   <summary>Laura Restrepo Berrio</summary>
-- What work did you complete last week?
-- Are you facing any problem or issues?
-- What have you planned for this week?
+- What work did you complete last week? <br>
+- Are you facing any problem or issues? <br>
+- What have you planned for this week? <br>
 </details>
 <details>
   <summary>Samuel Martínez Arteaga</summary>
-- What work did you complete last week?
-- Are you facing any problem or issues?
-- What have you planned for this week?
+- What work did you complete last week? <br>
+- Are you facing any problem or issues? <br>
+- What have you planned for this week? <br>
 </details>
 </details>
