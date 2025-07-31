@@ -49,7 +49,7 @@ Review and understand the MapBox tool to identify how it can support software de
 </details>
 <details>
   <summary>Samuel Martínez Arteaga</summary>
-- What have you planned for this week?  
+- What have you planned for this week? <br>
 For this week, I planned to research some tools, such as Mapbox and D3, to create a more user-friendly map visualization. I also began working on item 2 from Delivery 1.
 </details>
 </details>
