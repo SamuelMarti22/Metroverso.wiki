@@ -24,8 +24,8 @@
    4. [Retrospective 4](#)
 
 ## Weekly meetings:
-
-1. Weekly 1: 2025-07-25
+<details>
+###1. Weekly 1: 2025-07-25
 ### General topics of the meeting
 
 <details>
@@ -48,8 +48,9 @@
   <summary>Samuel Martínez Arteaga</summary>
 - What have you planned for this week?
 </details>
-
-2. Weekly 2: 2025-08-01
+</details>
+<details>
+###2. Weekly 2: 2025-08-01
 ### General topics of the meeting
 
 <details>
@@ -83,4 +84,5 @@
 - What work did you complete last week?
 - Are you facing any problem or issues?
 - What have you planned for this week?
+</details>
 </details>
