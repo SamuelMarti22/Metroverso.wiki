@@ -1,8 +1,8 @@
 ## Reports
 
 1. **Weekly meetings**
-   1. [Weekly 1: 2024-01-30](#)
-   2. [Weekly 2: 2024-02-07](#)
+   1. [Weekly 1: 2025-07-25](#)
+   2. [Weekly 2: 2025-08-01](#)
    3. [Weekly 3: 2024-02-12](#)
    4. [Weekly 4: 2024-02-22](#)
    5. [Weekly 5: 2024-02-27](#)
@@ -22,3 +22,25 @@
    2. [Retrospective 2](#)
    3. [Retrospective 3](#)
    4. [Retrospective 4](#)
+
+## Weekly meetings:
+
+1. Weekly 1: 2025-07-25
+### General topics of the meeting
+
+<details>
+  <summary></summary>
+- What have you planned for this week?
+</details>
+<details>
+  <summary></summary>
+- What have you planned for this week?
+</details>
+<details>
+  <summary></summary>
+- What have you planned for this week?
+</details>
+<details>
+  <summary></summary>
+- What have you planned for this week?
+</details>
