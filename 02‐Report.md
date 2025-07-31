@@ -32,6 +32,7 @@ Additionally, we reviewed the Delivery 1 template and divided the sections to be
 <details>
   <summary>David Gutierrez Leal</summary>
 - What have you planned for this week?
+I'm going to research MapBox and Turf, vital tools for the project, and work on the third point of the first delivery.
 </details>
 <details>
   <summary>Johan Samuel Rico Nivia</summary>
