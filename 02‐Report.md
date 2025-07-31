@@ -26,7 +26,8 @@
 ## Weekly meetings:
 <details>
 <summary>1. Weekly 1: 2025-07-25</summary>
-General topics of the meeting:
+General topics of the meeting: In this first meeting, we compiled the tools required for software development, with MapBox, Turf, and D3 being the main ones identified. We also assigned the exploration and understanding of each tool among the team members.
+Additionally, we reviewed the Delivery 1 template and divided the sections to be completed by each member.
 
 <details>
   <summary>David Gutierrez Leal</summary>
