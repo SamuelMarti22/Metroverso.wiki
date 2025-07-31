@@ -25,7 +25,7 @@
 
 ## Weekly meetings:
 <details>
-###1. Weekly 1: 2025-07-25
+<summary>###1. Weekly 1: 2025-07-25</summary>
 ### General topics of the meeting
 
 <details>
@@ -50,7 +50,7 @@
 </details>
 </details>
 <details>
-###2. Weekly 2: 2025-08-01
+<summary>###2. Weekly 2: 2025-08-01</summary>
 ### General topics of the meeting
 
 <details>
