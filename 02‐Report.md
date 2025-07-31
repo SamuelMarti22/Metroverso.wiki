@@ -41,7 +41,7 @@ I'm going to research MapBox and Turf, vital tools for the project, and work on 
 <details>
   <summary>Laura Andrea Castrillón Fajardo</summary>
 - What have you planned for this week?
-Review and understand the MapBox tool to identify how it can support the software development. In addition, review the Delivery and continue working on its development.
+Review and understand the MapBox tool to identify how it can support software development. In addition, review Delivery, specifically point 2, and continue progressing on its development.
 </details>
 <details>
   <summary>Laura Restrepo Berrio</summary>
