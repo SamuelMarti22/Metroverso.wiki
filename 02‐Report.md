@@ -37,6 +37,8 @@ I'm going to research MapBox and Turf, vital tools for the project, and work on 
 <details>
   <summary>Johan Samuel Rico Nivia</summary>
 - What have you planned for this week? <br>
+I plan to explore Mapbox and Turf to understand how we can visualize metro routes and perform geospatial calculations. I will also work on Section 1 of Delivery 1.
+
 </details>
 <details>
   <summary>Laura Andrea Castrillón Fajardo</summary>
