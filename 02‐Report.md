@@ -73,11 +73,11 @@ After becoming familiar with the tools available for the project, I plan to star
 <details>
   <summary>Johan Samuel Rico Nivia</summary>
 - What work did you complete last week? <br>
-Last week, I continued researching how Mapbox and Turf work and how we can use them in our project.
+Last week, I continued researching how Mapbox and Turf work and how we can use them in our project.<br>
 - Are you facing any problem or issues? <br>
-Not yet.
+Not yet.<br>
 - What have you planned for this week? <br>
-This week, I’ll start working on one of the system requirements related to detecting how close the user is to the metro system.
+This week, I’ll start working on one of the system requirements related to detecting how close the user is to the metro system.<br>
 </details>
 <details>
   <summary>Laura Andrea Castrillón Fajardo</summary>
