@@ -91,11 +91,11 @@ I plan to fulfill of the system requirements and define the structure in Django.
 <details>
   <summary>Laura Restrepo Berrio</summary>
 - What work did you complete last week? <br>
-Last week, I researched how Mapbox works and explored its basic functionalities for our project.
+I reviewed my requirement on multiple transfers and analyzed how to detect line changes in a route using graph structures. I also started researching Django to handle the logic and how Mapbox might help visualize the results if needed.<br>
 - Are you facing any problem or issues? <br>
-Not yet.
+No major issues so far, but I still need to clearly define how to represent stations and lines in a way that works well with the technologies we're using. <br>
 - What have you planned for this week? <br>
-This week, I’ll start testing some features in Mapbox and working on the route display logic to support the requirements I was assigned.
+This week, I plan to start developing the logic to detect all transfer stations in order when a route requires more than one transfer. I will use Django for the backend logic and begin learning how to integrate Mapbox for route visualization if necessary.
 </details>
 <details>
   <summary>Samuel Martínez Arteaga</summary>
