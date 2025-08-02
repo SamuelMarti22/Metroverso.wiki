@@ -60,7 +60,7 @@
   </tr>
   <tr>
     <td>8</td>
-    <td>The system shall be able to identify the user via GPS.</td>
+    <td>The system shall track the user's position when a route is active, in order to monitor real-time movement and identify the value of the user's location on the map.</td>
   </tr>
   <tr>
     <td>9</td>
@@ -91,35 +91,32 @@
     <th>#</th>
     <th>Requirement</th>
   </tr>
-  <tr><td>1</td><td>The system should be able to capture the user's location from a geolocation API.</td></tr>
-  <tr><td>2</td><td>The system should be able to identify the value of the user's location on the map.</td></tr>
-  <tr><td>3</td><td>The system should be able to show the location on the map.</td></tr>
-  <tr><td>4</td><td>The system should be able to visually represent connections and transfers between lines.</td></tr>
-  <tr><td>5</td><td>The system should be able to display all subway lines in different colors for easy viewing.</td></tr>
-  <tr><td>6</td><td>The system should be able to allow the user to search for stations through a search bar.</td></tr>
-  <tr><td>7</td><td>The system should collect the times between stations based on information from the nodes.</td></tr>
-  <tr><td>8</td><td>The system should calculate the total travel time based on the collect of time between stations.</td></tr>
-  <tr><td>9</td><td>The system should be able to calculate the trip value based on the selected service value.</td></tr>
-  <tr><td>10</td><td>The system should be able to display the calculated value.</td></tr>
-  <tr><td>11</td><td>The system should be able to capture the operating hours from the information contained in the nodes.</td></tr>
-  <tr><td>12</td><td>The system should be able to assess whether the user will be able to reach all stations by comparing the estimated travel time from the current time.</td></tr>
-  <tr><td>13</td><td>The system should be able to display an alert notification to the user if they are unable to reach their destination due to proximity to closing time.</td></tr>
-  <tr><td>14</td><td>The system should be able to recognize the generated route.</td></tr>
-  <tr><td>15</td><td>The system should be able to save each of the stations on the route in a database.</td></tr>
-  <tr><td>16</td><td>The system should be able to recognize the most frequented stations according to the number of times they are repeated in the different routes created for users.</td></tr>
-  <tr><td>17</td><td>The system should be able to display the opening and closing times of the metro system stations.</td></tr>
-  <tr><td>18</td><td>The system should be able to display different schedules by day (weekdays, weekends, holidays).</td></tr>
-  <tr><td>19</td><td>The system should be able to display to the user the services offered by each station.</td></tr>
-  <tr><td>20</td><td>The system should be able to automatically record the exact time when the trip starts from a station.</td></tr>
-  <tr><td>21</td><td>When the user arrives at the destination station, the system should be able to record the exact arrival time.</td></tr>
-  <tr><td>22</td><td>The system should be able to store all trip records in a database.</td></tr>
-  <tr><td>23</td><td>The system should be able to group similar trips (same route) to analyze them collectively.</td></tr>
-  <tr><td>24</td><td>The system should display a visible option to select the language, in order to allow the user to change the application language.</td></tr>
-  <tr><td>25</td><td>The interface should allow the user to choose between at least two options: English and Spanish, in order to customize the user experience.</td></tr>
-  <tr><td>26</td><td>The system should store the language selection locally (e.g., in user preferences or local memory), in order to prevent the user from having to reselect it in future uses.</td></tr>
-  <tr><td>27</td><td>The user interface should update immediately or after reloading, in order to display the texts in the selected language.</td></tr>
-  <tr><td>28</td><td>All visible interface elements (buttons, titles, menus, messages, etc.) should be available in both English and Spanish, in order to ensure consistency in language switching.</td></tr>
-  <tr><td>29</td><td>If the user has not selected a language previously, the system should display a default language (e.g., Spanish), in order to ensure a functional default experience.</td></tr>
+  <tr><td>1</td><td>The system should be able to visually represent connections and transfers between lines.</td></tr>
+  <tr><td>2</td><td>The system should be able to display all subway lines in different colors for easy viewing.</td></tr>
+  <tr><td>3</td><td>The system should be able to allow the user to search for stations through a search bar.</td></tr>
+  <tr><td>4</td><td>The system should collect the times between stations based on information from the nodes.</td></tr>
+  <tr><td>5</td><td>The system should calculate the total travel time based on the collect of time between stations.</td></tr>
+  <tr><td>6</td><td>The system should be able to calculate the trip value based on the selected service value.</td></tr>
+  <tr><td>7</td><td>The system should be able to display the calculated value.</td></tr>
+  <tr><td>8</td><td>The system should be able to capture the operating hours from the information contained in the nodes.</td></tr>
+  <tr><td>9</td><td>The system should be able to assess whether the user will be able to reach all stations by comparing the estimated travel time from the current time.</td></tr>
+  <tr><td>10</td><td>The system should be able to display an alert notification to the user if they are unable to reach their destination due to proximity to closing time.</td></tr>
+  <tr><td>11</td><td>The system should be able to recognize the generated route.</td></tr>
+  <tr><td>12</td><td>The system should be able to save each of the stations on the route in a database.</td></tr>
+  <tr><td>13</td><td>The system should be able to recognize the most frequented stations according to the number of times they are repeated in the different routes created for users.</td></tr>
+  <tr><td>14</td><td>The system should be able to display the opening and closing times of the metro system stations.</td></tr>
+  <tr><td>15</td><td>The system should be able to display different schedules by day (weekdays, weekends, holidays).</td></tr>
+  <tr><td>16</td><td>The system should be able to display to the user the services offered by each station.</td></tr>
+  <tr><td>17</td><td>The system should be able to automatically record the exact time when the trip starts from a station.</td></tr>
+  <tr><td>18</td><td>When the user arrives at the destination station, the system should be able to record the exact arrival time.</td></tr>
+  <tr><td>19</td><td>The system should be able to store all trip records in a database.</td></tr>
+  <tr><td>20</td><td>The system should be able to group similar trips (same route) to analyze them collectively.</td></tr>
+  <tr><td>21</td><td>The system should display a visible option to select the language, in order to allow the user to change the application language.</td></tr>
+  <tr><td>22</td><td>The interface should allow the user to choose between at least two options: English and Spanish, in order to customize the user experience.</td></tr>
+  <tr><td>23</td><td>The system should store the language selection locally (e.g., in user preferences or local memory), in order to prevent the user from having to reselect it in future uses.</td></tr>
+  <tr><td>24</td><td>The user interface should update immediately or after reloading, in order to display the texts in the selected language.</td></tr>
+  <tr><td>25</td><td>All visible interface elements (buttons, titles, menus, messages, etc.) should be available in both English and Spanish, in order to ensure consistency in language switching.</td></tr>
+  <tr><td>26</td><td>If the user has not selected a language previously, the system should display a default language (e.g., Spanish), in order to ensure a functional default experience.</td></tr>
 </table>
 
 <h2>Could Requirements</h2>
