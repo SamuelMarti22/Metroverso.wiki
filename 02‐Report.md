@@ -73,17 +73,20 @@ After becoming familiar with the tools available for the project, I plan to star
 <details>
   <summary>Johan Samuel Rico Nivia</summary>
 - What work did you complete last week? <br>
-Last week, I continued researching how Mapbox and Turf work and how we can use them in our project.<br>
+Last week, I continued researching how Mapbox and Turf work and how we can use them in our project.
 - Are you facing any problem or issues? <br>
-Not yet.<br>
+Not yet.
 - What have you planned for this week? <br>
-This week, I’ll start working on one of the system requirements related to detecting how close the user is to the metro system.<br>
+This week, I’ll start working on one of the system requirements related to detecting how close the user is to the metro system.
 </details>
 <details>
   <summary>Laura Andrea Castrillón Fajardo</summary>
 - What work did you complete last week? <br>
+I researched my tool, conducted proof-of-concept tests to ensure we could count on it, and made progress on my part of the delivery.
 - Are you facing any problem or issues? <br>
+Some proofs of concept were more difficult to understand.
 - What have you planned for this week? <br>
+I plan to fulfill of the system requirements and define the structure in Django.
 </details>
 <details>
   <summary>Laura Restrepo Berrio</summary>
