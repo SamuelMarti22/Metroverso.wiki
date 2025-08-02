@@ -97,6 +97,7 @@ This week, I’ll start testing some features in Mapbox and working on the route
 <details>
   <summary>Samuel Martínez Arteaga</summary>
 - What work did you complete last week? <br>
+This week, I studied and gained significant knowledge about MapBox and D3, deepening my understanding of their importance to the project. Additionally, I made substantial progress on an implementation of MapBox with D3 and completed two functionalities for recognizing a location through user input, all of which is currently on my own branch.<br>
 - Are you facing any problem or issues? <br>
 - What have you planned for this week? <br>
 </details>
