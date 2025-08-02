@@ -63,8 +63,11 @@ General topics of the meeting:
 <details>
   <summary>David Gutierrez Leal</summary>
 - What work did you complete last week? <br>
+The product requirements have been reviewed.
 - Are you facing any problem or issues? <br>
+I need to practice using the MapBox, Turf, and D3 tools
 - What have you planned for this week? <br>
+After becoming familiar with the tools available for the project, I plan to start developing my functional requirements.
 
 </details>
 <details>
