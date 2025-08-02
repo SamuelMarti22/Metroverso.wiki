@@ -102,6 +102,8 @@ This week, I’ll start testing some features in Mapbox and working on the route
 - What work did you complete last week? <br>
 This week, I studied and gained significant knowledge about MapBox and D3, deepening my understanding of their importance to the project. Additionally, I made substantial progress on an implementation of MapBox with D3 and completed two functionalities for recognizing a location through user input, all of which is currently on my own branch.<br>
 - Are you facing any problem or issues? <br>
+At first, it was challenging to understand the tools we were going to use, but over time I began to grasp them better. At this point, I don’t have many issues, though there’s still work to do in refining details and diving deeper into the technologies and their application.
 - What have you planned for this week? <br>
+For this week, I plan to finish understanding how to use MapBox and D3, and start studying Turf, as well as continue working on the requirements that were assigned to me.
 </details>
 </details>
