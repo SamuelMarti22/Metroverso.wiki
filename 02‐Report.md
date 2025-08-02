@@ -70,9 +70,11 @@ General topics of the meeting:
 <details>
   <summary>Johan Samuel Rico Nivia</summary>
 - What work did you complete last week? <br>
+Last week, I continued researching how Mapbox and Turf work and how we can use them in our project.
 - Are you facing any problem or issues? <br>
+Not yet.
 - What have you planned for this week? <br>
-
+This week, I’ll start working on one of the system requirements related to detecting how close the user is to the metro system.
 </details>
 <details>
   <summary>Laura Andrea Castrillón Fajardo</summary>
@@ -83,8 +85,11 @@ General topics of the meeting:
 <details>
   <summary>Laura Restrepo Berrio</summary>
 - What work did you complete last week? <br>
+Last week, I researched how Mapbox works and explored its basic functionalities for our project.
 - Are you facing any problem or issues? <br>
+Not yet.
 - What have you planned for this week? <br>
+This week, I’ll start testing some features in Mapbox and working on the route display logic to support the requirements I was assigned.
 </details>
 <details>
   <summary>Samuel Martínez Arteaga</summary>
