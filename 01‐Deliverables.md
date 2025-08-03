@@ -9,8 +9,7 @@
 
 ## Deliverable 1: Project definition and Software Requirements Specification
 
-<details>
-  <summary>1.1 Product Perspective</summary>
+### 1.1 Product Perspective
 
 MetroVerso is a standalone web application focused on improving the user experience of the Medellín Metro system by providing route planning and station information. Although it currently functions independently, it is conceptually part of a broader transportation information ecosystem. In future iterations, it could integrate with existing transit data platforms or city mobility systems to enhance its features.
 
@@ -54,5 +53,4 @@ The software is deployed as a web application and is accessed via browser. Insta
 <details>
   <summary>8. Site Adaptation Requirements</summary>
 The system does not currently require any specific configuration based on geographic location or hardware setup. All users access the same version of the application regardless of location.
-</details>
 </details>
