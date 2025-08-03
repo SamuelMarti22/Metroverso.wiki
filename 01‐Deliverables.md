@@ -15,26 +15,26 @@ MetroVerso is a standalone web application focused on improving the user experie
 
 At this stage, MetroVerso is not embedded in a larger system, and it does not depend on external components to function. All required functionalities are self-contained within the system. However, the system has been designed with modularity in mind, allowing for future connections through defined system interfaces, should integration with larger systems become necessary.
 
-#### a) System Interfaces
+1. System Interfaces
 The system is being developed with the potential to interact with external geographic or transit data sources. Interfaces can be added to support such connections if needed, without affecting the core structure of the application.
 
-#### b) User Interfaces
+2. User Interfaces
 The user interacts with MetroVerso through a graphical web interface. The application presents a map-based view (leveraging tools like Mapbox), with visual markers for metro stations, possible routes, and other related data. Interactions include selecting origin and destination stations, viewing route suggestions, and accessing station details.
 
-#### c) Hardware Interfaces
+3. Hardware Interfaces
 No specific hardware dependencies exist. The system is designed to run on any device with a modern web browser and internet access.
 
-#### d) Software Interfaces
+4. Software Interfaces
 The system uses third-party libraries and tools for mapping and spatial calculations. For example, libraries like Mapbox and Turf.js may be used to render maps and calculate routes. It is built using Django and follows the MVT (Model-View-Template) architecture.
 
-#### e) Communications Interfaces
+5. Communications Interfaces
 The application communicates via standard web protocols (e.g., HTTP/HTTPS). Data exchange between client and server follows typical request-response cycles.
 
-#### f) Memory Constraints
+6. Memory Constraints
 The application is lightweight and does not require significant memory or processing power. It is designed to function efficiently in standard web browsers without extensive resource usage.
 
-#### g) Operations
+7. Operations
 The software is deployed as a web application and is accessed via browser. Installation is not required on client devices.
 
-#### h) Site Adaptation Requirements
+8. Site Adaptation Requirements
 The system does not currently require any specific configuration based on geographic location or hardware setup. All users access the same version of the application regardless of location.
