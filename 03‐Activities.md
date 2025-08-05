@@ -92,8 +92,8 @@
     <th>Requirement</th>
   </tr>
   <tr><td>1</td><td>The system should be able to visually represent connections and transfers between lines.</td></tr>
-  <tr><td>2</td><td>The system should be able to display all subway lines in different colors for easy viewing.</td></tr>
-  <tr><td>3</td><td>The system should be able to allow the user to search for stations through a search bar.</td></tr>
+  <tr><td>2</td><td>when the system displays the subway map, then it should present all subway lines in different colors, so that the user can distinguish them easily.</td></tr>
+  <tr><td>3</td><td>If the user accesses the search functionality, then the system should provide the user with the ability to input the name of a station, and return matching station names from the internal database within 2 seconds.</td></tr>
   <tr><td>4</td><td>The system should collect the times between stations based on information from the nodes.</td></tr>
   <tr><td>5</td><td>The system should calculate the total travel time based on the collect of time between stations.</td></tr>
   <tr><td>6</td><td>The system should be able to calculate the trip value based on the selected service value.</td></tr>
