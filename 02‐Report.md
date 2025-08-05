@@ -3,7 +3,7 @@
 1. **Weekly meetings**
    1. [Weekly 1: 2025-07-25](#)
    2. [Weekly 2: 2025-08-01](#)
-   3. [Weekly 3: 2025-08-08](#)
+   3. [Weekly 3: 2025-05-08](#)
    4. [Weekly 4: 2025-08-15](#)
    5. [Weekly 5: 2025-08-22](#)
    6. [Weekly 6: 2025-08-29](#)
@@ -105,5 +105,53 @@ This week, I studied and gained significant knowledge about MapBox and D3, deepe
 At first, it was challenging to understand the tools we were going to use, but over time I began to grasp them better. At this point, I don’t have many issues, though there’s still work to do in refining details and diving deeper into the technologies and their application.
 - What have you planned for this week? <br>
 For this week, I plan to finish understanding how to use MapBox and D3, and start studying Turf, as well as continue working on the requirements that were assigned to me.
+</details>
+</details>
+
+<summary>3. Weekly 3: 2025-05-08</summary>
+General topics of the meeting:
+
+<details>
+  <summary>David Gutierrez Leal</summary>
+- What work did you complete last week? <br>
+ <br>
+- Are you facing any problem or issues? <br>
+ <br>
+- What have you planned for this week? <br>
+
+
+</details>
+<details>
+  <summary>Johan Samuel Rico Nivia</summary>
+- What work did you complete last week? <br>
+<br>
+- Are you facing any problem or issues? <br>
+<br>
+- What have you planned for this week? <br>
+</details>
+<details>
+  <summary>Laura Andrea Castrillón Fajardo</summary>
+- What work did you complete last week? <br>
+<br>
+- Are you facing any problem or issues? <br>
+<br>
+- What have you planned for this week? <br>
+</details>
+<details>
+  <summary>Laura Restrepo Berrio</summary>
+- What work did you complete last week? <br>
+<br>
+- Are you facing any problem or issues? <br>
+<br>
+- What have you planned for this week? <br>
+</details>
+<details>
+  <summary>Samuel Martínez Arteaga</summary>
+- What work did you complete last week? <br>
+<br>
+- Are you facing any problem or issues? <br>
+<br>
+- What have you planned for this week? <br>
+
 </details>
 </details>
