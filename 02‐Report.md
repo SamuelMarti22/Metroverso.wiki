@@ -84,7 +84,7 @@ This week, I’ll start working on one of the system requirements related to det
 - What work did you complete last week? <br>
 I researched my tool, conducted proof-of-concept tests to ensure we could count on it, and made progress on my part of the delivery. <br>
 - Are you facing any problem or issues? <br>
-Some proofs of concept were more difficult to understand.
+Some proofs of concept were more difficult to understand.<br>
 - What have you planned for this week? <br>
 I plan to fulfill of the system requirements and define the structure in Django.
 </details>
@@ -102,12 +102,12 @@ This week, I plan to start developing the logic to detect all transfer stations 
 - What work did you complete last week? <br>
 This week, I studied and gained significant knowledge about MapBox and D3, deepening my understanding of their importance to the project. Additionally, I made substantial progress on an implementation of MapBox with D3 and completed two functionalities for recognizing a location through user input, all of which is currently on my own branch.<br>
 - Are you facing any problem or issues? <br>
-At first, it was challenging to understand the tools we were going to use, but over time I began to grasp them better. At this point, I don’t have many issues, though there’s still work to do in refining details and diving deeper into the technologies and their application.
+At first, it was challenging to understand the tools we were going to use, but over time I began to grasp them better. At this point, I don’t have many issues, though there’s still work to do in refining details and diving deeper into the technologies and their application.<br>
 - What have you planned for this week? <br>
 For this week, I plan to finish understanding how to use MapBox and D3, and start studying Turf, as well as continue working on the requirements that were assigned to me.
 </details>
 </details>
-
+<details>
 <summary>3. Weekly 3: 2025-05-08</summary>
 General topics of the meeting:
 
