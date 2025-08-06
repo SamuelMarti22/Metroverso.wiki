@@ -54,3 +54,89 @@ The software is deployed as a web application and is accessed via browser. Insta
   <summary>Site Adaptation Requirements</summary>
 The system does not currently require any specific configuration based on geographic location or hardware setup. All users access the same version of the application regardless of location.
 </details>
+
+### 1.2 Product functions
+
+MetroVerso will offer the following main functionalities:
+
+- Route Planning: Allows users to select a departure and arrival station and receive the optimal route within the Medellín Metro system, including transfers if necessary.
+
+- Station Information: Displays key data for each station such as schedules, connections, available services, and accessibility options.
+
+- Interactive Map: A visual and intuitive map showing the Metro network with its lines, routes, and stations, allowing navigation by clicking or searching by name.
+
+- Basic Accessibility: The interface considers contrast, readability, and simple navigation, with the possibility to expand accessibility features in future versions.
+
+### 1.3 User Characteristics
+
+The target users of MetroVerso include:
+
+- Frequent users of the Medellín Metro system, such as students, workers, tourists, and general citizens.
+
+- Varied educational backgrounds, ranging from users with basic education to those with technical or professional training.
+
+- Diverse digital literacy levels, from users with minimal experience using technology to more advanced users.
+
+- Accessibility considerations, as some users may have visual or motor impairments. While the initial version of the system addresses general accessibility principles, future updates aim to enhance support for users with disabilities.
+
+- Potential multilingual needs, considering Medellín is a tourist destination, future versions could include support for multiple languages.
+
+### 1.4 Limitations
+Although MetroVerso is designed to be a robust and user-friendly application, there are certain limitations that may affect its full functionality or scalability in specific contexts. These limitations should be considered during the development and future enhancement of the system:
+
+<details>
+  <summary>Regulatory policies</summary>
+The system must comply with local data protection regulations (e.g., Colombia’s Law 1581 of 2012) if personal or sensitive user data is collected in the future.
+</details>
+
+<details>
+  <summary>Hardware limitations</summary>
+ No special hardware is required; however, performance may vary on older or low-spec mobile devices.
+</details>
+
+
+<details>
+  <summary>Interfaces to other applications</summary>
+The current version does not integrate with external APIs, but it is designed to allow future integration with open data platforms such as those from the Metropolitan Area or SITVA.
+</details>
+
+
+<details>
+  <summary>Parallel operation</summary>
+ Not currently considered.
+</details>
+
+<details>
+  <summary>Audit functions</summary>
+ Not required at this stage, though these may be implemented in future if user data management becomes necessary.
+</details>
+
+<details>
+  <summary>Control functions</summary>
+ No external supervision or control mechanisms are needed.
+</details>
+
+<details>
+  <summary>Signal handshake protocols</summary>
+ Not applicable, as the system is not based on physical-level communication protocols.
+</details>
+
+<details>
+  <summary>Quality requirements</summary>
+ The system aims to provide high availability, low response times, and a smooth user experience.
+</details>
+
+<details>
+  <summary>Criticality of the application</summary>
+ While MetroVerso is not a mission-critical system, it supports users' daily mobility needs. Therefore, the system is expected to be reasonably reliable and consistently available.
+</details>
+
+<details>
+  <summary>Safety and security considerations</summary>
+Security is limited to front-end protection in the current version. If authentication or personal data handling is added later, HTTPS and access control protocols will be required.
+</details>
+
+<details>
+  <summary>Physical/mental considerations</summary>
+The interface is designed to be intuitive and low in cognitive load, making it accessible for older adults or users with attention difficulties.
+</details>
