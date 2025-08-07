@@ -10,3 +10,32 @@ In this first meeting, we compiled the tools required for software development, 
 | **Laura Andrea Castrillón Fajardo** | Review and understand the MapBox tool to identify how it can support software development. In addition, review Delivery, specifically point 2, and continue progressing on its development.      |
 | **Laura Restrepo Berrio** | This week, I plan to explore and understand the capabilities and usage of MapBox. Additionally, I will work on developing Section 1 of Delivery 1, which corresponds to the part I was assigned.   |
 | **Samuel Martínez Arteaga** | For this week, I planned to research some tools, such as Mapbox and D3, to create a more user-friendly map visualization. I also began working on item 2 from Delivery 1. |
+
+
+## Weekly 2: 01 Agu 2025
+During the team's weekly meeting, each member presented the progress made during the previous week and their plans to continue with the project's development. Significant progress was evident in the exploration and understanding of key tools such as MapBox, Turf, and D3. This led to the start of functional testing of the tools and the initial division of functionalities to be developed throughout the week.
+
+
+| Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Gutierrez Leal**          | The product requirements have been reviewed.                                                                                         | I need to practice using the MapBox, Turf, and D3 tools.                                                                    | Become familiar with the tools and start developing functional requirements.                                                                               |
+| **Johan Samuel Rico Nivia**       | Continued researching how Mapbox and Turf work and how we can use them in our project.                                               | Not yet.                                                                                                                    | Start working on a system requirement related to detecting how close the user is to the metro system.                                                     |
+| **Laura Andrea Castrillón Fajardo** | Researched tool, ran proof-of-concept tests, and progressed on delivery part.                                                        | Some proofs of concept were more difficult to understand.                                                                   | Fulfill system requirements and define Django structure.                                                                                                  |
+| **Laura Restrepo Berrio**         | Reviewed requirement on multiple transfers, analyzed detection using graph structures, and researched Django and Mapbox integration. | No major issues, but needs to define station and line representation clearly.                                               | Start developing logic to detect transfer stations and learn to integrate Mapbox for visualization.                                                      |
+| **Samuel Martínez Arteaga**       | Studied MapBox and D3, implemented functionalities to recognize location through user input, committed on personal branch.           | Initially struggled with tools, but now has better understanding. Still refining details and exploring tech applications.   | Finish mastering MapBox and D3, start learning Turf, and continue developing assigned requirements.                                                       |
+
+## Weekly 3: 05 Agu 2025
+During the team's weekly meeting, each member presented and explained the functionalities they have been developing, in order to discuss how to integrate them and address any issues encountered, with the goal of solving them collaboratively.
+
+The team also reviewed the progress on Delivery 1, which is scheduled to be reviewed by the monitor on Wednesday.
+
+| Member                           | What work did you complete last week? | Are you facing any problems or issues? | What have you planned for this week? |
+|----------------------------------|----------------------------------------|----------------------------------------|---------------------------------------|
+| **David Gutierrez Leal**         |                                        |                                        |                                       |
+| **Johan Samuel Rico Nivia**      |                                        |                                        |                                       |
+| **Laura Andrea Castrillón Fajardo** |                                     |                                        |                                       |
+| **Laura Restrepo Berrio**        |                                        |                                        |                                       |
+| **Samuel Martínez Arteaga**      |                                        |                                        |                                       |
+
+
+
