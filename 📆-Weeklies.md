@@ -1,4 +1,4 @@
-#📆Weeklies
+
 
 ## Weekly 1: 25 Jul 2025
 In this first meeting, we compiled the tools required for software development, with MapBox, Turf, and D3 being the main ones identified. We also assigned the exploration and understanding of each tool among the team members. Additionally, we reviewed the Delivery 1 template and divided the sections to be completed by each member.
