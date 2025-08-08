@@ -9,7 +9,9 @@
 
 ## Deliverable 1: Project definition and Software Requirements Specification
 
-### 1.1 Product Perspective
+### 1. Introduction
+
+#### 1.1 Product Perspective
 
 MetroVerso is a standalone web application focused on improving the user experience of the Medellín Metro system by providing route planning and station information. Although it currently functions independently, it is conceptually part of a broader transportation information ecosystem. In future iterations, it could integrate with existing transit data platforms or city mobility systems to enhance its features.
 
@@ -55,7 +57,7 @@ The software is deployed as a web application and is accessed via browser. Insta
 The system does not currently require any specific configuration based on geographic location or hardware setup. All users access the same version of the application regardless of location.
 </details>
 
-### 1.2 Product functions
+#### 1.2 Product functions
 
 MetroVerso will offer the following main functionalities:
 
@@ -67,7 +69,7 @@ MetroVerso will offer the following main functionalities:
 
 - Basic Accessibility: The interface considers contrast, readability, and simple navigation, with the possibility to expand accessibility features in future versions.
 
-### 1.3 User Characteristics
+#### 1.3 User Characteristics
 
 The target users of MetroVerso include:
 
@@ -81,7 +83,7 @@ The target users of MetroVerso include:
 
 - Potential multilingual needs, considering Medellín is a tourist destination, future versions could include support for multiple languages.
 
-### 1.4 Limitations
+#### 1.4 Limitations
 Although MetroVerso is designed to be a robust and user-friendly application, there are certain limitations that may affect its full functionality or scalability in specific contexts. These limitations should be considered during the development and future enhancement of the system:
 
 <details>
