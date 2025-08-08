@@ -1,6 +1,6 @@
 ## Activities
 
-1. [Team members](#1-team-members)
+1. [Team members](#team-members)
 2. [Product vision board](#2-product-vision-board)
 3. [Information Gathering](#3-information-gathering)
 4. [Project References](#4-project-references)
