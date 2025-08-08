@@ -21,9 +21,9 @@
 <img width="1022" height="843" alt="image" src="https://github.com/user-attachments/assets/1945e797-8005-48a4-b547-2799c19c0007" />
 
 ---
-### Information Gatehring
+### Information Gathering
 ---
-### Proyect References
+### Project References
 ---
 ###  Functional requeriments
 
