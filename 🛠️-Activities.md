@@ -2,8 +2,8 @@
 
 1. [Team members](#1-team-members)
 2. [Product vision board](#2-product-vision-board)
-3. [Information Gathering](#)
-4. [Project References](#)
+3. [Information Gathering](#3-information-gathering)
+4. [Project References](#4-project-references)
 5. [Functional Requirements](#)
 6. [Domain Model](#)
 7. [Elevator Pitch](#)
@@ -20,6 +20,10 @@
 ###  Product Vision Board
 <img width="1022" height="843" alt="image" src="https://github.com/user-attachments/assets/1945e797-8005-48a4-b547-2799c19c0007" />
 
+---
+### Information Gatehring
+---
+### Proyect References
 ---
 ###  Functional requeriments
 
