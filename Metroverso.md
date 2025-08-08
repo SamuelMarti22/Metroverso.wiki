@@ -8,7 +8,7 @@ Although there are applications like Google Maps that provide location and route
 
 - [🏠 Home](https://github.com/SamuelMarti22/Metroverso/wiki/01%E2%80%90Deliverables)
 - [🛠️ Activities](https://github.com/SamuelMarti22/Metroverso/wiki/%F0%9F%9B%A0%EF%B8%8F-Activities)
-- [📦 Deliverables](Deliverables.md)
+- [📦 Deliverables](https://github.com/SamuelMarti22/Metroverso/wiki/01%E2%80%90Deliverables)
 - [🔄 Retrospectives](Retrospectives.md)
 - [🗓️ Weeklies](https://github.com/SamuelMarti22/Metroverso/wiki/02%E2%80%90Report)
 
