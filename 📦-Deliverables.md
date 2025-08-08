@@ -140,3 +140,27 @@ Security is limited to front-end protection in the current version. If authentic
   <summary>Physical/mental considerations</summary>
 The interface is designed to be intuitive and low in cognitive load, making it accessible for older adults or users with attention difficulties.
 </details>
+
+### 2. References:
+
+- Problem
+- Survey
+- Comparatives
+- Platforms
+- Data Input and Output
+- Main Technologies
+- Specific Technologies
+
+### 3. Specific requirements
+n
+#### 3.1 Functions
+
+#### 3.2 Usability requirements
+
+#### 3.3 Logical database requirements
+
+#### 3.4 Constraints
+
+### 4. Video
+
+### 5. Project management 
