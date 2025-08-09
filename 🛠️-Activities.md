@@ -51,43 +51,43 @@
     </tr>
     <tr>
       <td>FR04</td>
-      <td>IF the user selects an origin point and a destination point, THEN THE system SHALL connect the corresponding nodes FROM the origin point TO the destination point.</td>
+      <td>IF the user selects an origin point AND a destination point, THEN THE system SHALL connect the corresponding nodes FROM the origin point TOWARDS the destination point.</td>
     </tr>
     <tr>
       <td>FR05</td>
-      <td>THE system SHALL display to the user WHETHER a transfer is required DURING the calculation of the route BETWEEN the selected stations.</td>
+      <td>THE system SHALL display to the user IF a transfer is required WHEN calculating the route BETWEEN the selected stations AND the transfer stations.</td>
     </tr>
     <tr>
       <td>FR06</td>
-      <td>THE system SHALL identify the station WHERE the user must make the transfer.</td>
+      <td>THE system SHALL identify the station IN WHICH the user must make the transfer.</td>
     </tr>
     <tr>
       <td>FR07</td>
-      <td>THE system SHALL PROVIDE the user WITH information ON how to make the transfer IN a clear and intuitive manner, IN ORDER TO guide them.</td>
+      <td>THE system SHALL PROVIDE the user WITH information ON how to make the transfer in a clear AND intuitive manner TO guide them.</td>
     </tr>
     <tr>
       <td>FR08</td>
-      <td>IF selecting a route REQUIRES more than one transfer, THEN THE system SHALL display all transfer stations IN ORDER.</td>
+      <td>IF selecting a route INVOLVES more than one transfer, THEN THE system SHALL display all transfer stations IN ORDER.</td>
     </tr>
     <tr>
       <td>FR09</td>
-      <td>THE system SHALL be able to identify the user via GPS, IN ORDER TO monitor real-time movement ON the map.</td>
+      <td>THE system SHALL BE ABLE TO identify the user FROM GPS TO monitor real-time movement ON the map.</td>
     </tr>
     <tr>
       <td>FR10</td>
-      <td>THE system SHALL PROVIDE the user WITH THE ABILITY TO select one OF the three closest stations.</td>
+      <td>THE system SHALL PROVIDE the user WITH THE ABILITY TO select one station FROM the three closest stations.</td>
     </tr>
     <tr>
       <td>FR11</td>
-      <td>THE system SHALL be able TO calculate the three nearest stations FROM the user's location.</td>
+      <td>THE system SHALL BE ABLE TO calculate the three nearest stations FROM the user's location.</td>
     </tr>
     <tr>
       <td>FR12</td>
-      <td>THE system SHALL be able TO validate that the added location IS WITHIN the range defined ON the map.</td>
+      <td>THE system SHALL BE ABLE TO validate that the added location IS within the range defined ON the map.</td>
     </tr>
     <tr>
       <td>FR13</td>
-      <td>The system SHALL BE ABLE TO notify the user IF the added location didn’t pass validation.</td>
+      <td>THE system SHALL BE ABLE TO notify the user IF the added location did not pass validation.</td>
     </tr>
     <tr>
       <td>FR14</td>
@@ -95,11 +95,11 @@
     </tr>
     <tr>
       <td>FR15</td>
-      <td>THE system SHALL be able TO identify a point ON the map FROM an input.</td>
+      <td>THE system SHALL BE ABLE TO identify a point ON the map FROM an input.</td>
     </tr>
     <tr>
       <td>FR16</td>
-      <td>The system MUST DISPLAY the stations AND routes of the Medellín Metro system organized AS interconnected nodes, ENSURING their correct location.</td>
+      <td>THE system SHALL DISPLAY the stations AND routes of the Medellín Metro system organized AS interconnected nodes, ensuring their correct location.</td>
     </tr>
   </tbody>
 </table>
