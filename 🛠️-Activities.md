@@ -203,6 +203,22 @@
       <td>UR06</td>
       <td>IF the user has not selected a language previously, THE system SHOULD display a default language (e.g., Spanish), IN ORDER TO ensure a functional default experience.</td>
     </tr>
+    <tr>
+      <td>DBR01</td>
+      <td>THE system SHOULD be able TO save each OF the stations ON the route IN a database.</td>
+    </tr>
+    <tr>
+      <td>DBR02</td>
+      <td>THE system SHOULD be able TO recognize the most frequented stations ACCORDING TO the number OF times they are repeated IN the different routes created FOR users.</td>
+    </tr>
+    <tr>
+      <td>DBR03</td>
+      <td>THE system SHOULD be able TO store all trip records IN a database.</td>
+    </tr>
+    <tr>
+      <td>DBR04</td>
+      <td>THE system SHOULD be able TO group similar trips (same route) TO analyze them collectively.</td>
+    </tr>
   </tbody>
 </table>
 
@@ -243,7 +259,19 @@
     </tr>
     <tr>
       <td>FR39</td>
-      <td>FR39 THE system COULD send a proximity notification IF the distance IS LESS THAN 20 meters, IN ORDER TO alert the user OF arrival.</td>
+      <td>THE system COULD send a proximity notification IF the distance IS LESS THAN 20 meters, IN ORDER TO alert the user OF arrival.</td>
+    </tr>
+    <tr>
+      <td>DBR05</td>
+      <td>THE system COULD store the routes entered BY the user IN a database, IN ORDER TO keep a search history.</td>
+    </tr>
+    <tr>
+      <td>DBR06</td>
+      <td>THE system COULD retrieve previously entered routes FOR a user FROM the database, IN ORDER TO allow later access.</td>
+    </tr>
+    <tr>
+      <td>DBR07</td>
+      <td>THE system COULD display the last three routes entered BY the user, IN ORDER TO provide quick access TO recent history.</td>
     </tr>
   </tbody>
 </table>
