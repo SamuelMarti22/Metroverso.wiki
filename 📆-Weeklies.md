@@ -34,7 +34,7 @@ The team also reviewed the progress on Delivery 1, which is scheduled to be revi
 | **David Gutierrez Leal**         |                                        |                                        |                                       |
 | **Johan Samuel Rico Nivia**      |                                        |                                        |                                       |
 | **Laura Andrea Castrillón Fajardo** |                                     |                                        |                                       |
-| **Laura Restrepo Berrio**        |                                        |                                        |                                       |
+| **Laura Restrepo Berrio**        | Last week, I implemented the assigned functions and improved the visual design by adjusting the CSS, enhancing both presentation and usability of the interface.                                       |   I am not currently facing any major technical issues; development is progressing as planned.                                     | This week, I plan to perform functional and usability testing to ensure the correct operation of the features and the consistency of the design, as well as refine visual details if necessary. I will also continue learning and practicing Mapbox for future integrations.                                      |
 | **Samuel Martínez Arteaga**      |                                        |                                        |                                       |
 
 
