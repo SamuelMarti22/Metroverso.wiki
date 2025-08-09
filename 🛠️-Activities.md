@@ -179,6 +179,30 @@
       <td>FR32</td>
       <td>THE system SHOULD be able TO recognize the generated route.</td>
     </tr>
+    <tr>
+      <td>UR01</td>
+      <td>THE system SHOULD display a visible option TO select the language, IN ORDER TO allow the user TO change the application language.</td>
+    </tr>
+    <tr>
+      <td>UR02</td>
+      <td>THE interface SHOULD allow the user TO choose BETWEEN at least two options: English AND Spanish, IN ORDER TO customize the user experience.</td>
+    </tr>
+    <tr>
+      <td>UR03</td>
+      <td>THE system SHOULD store the language selection locally (e.g., IN user preferences OR local memory), IN ORDER TO prevent the user FROM having TO reselect it IN future uses.</td>
+    </tr>
+    <tr>
+      <td>UR04</td>
+      <td>THE user interface SHOULD update immediately OR after reloading, IN ORDER TO display the texts IN the selected language.</td>
+    </tr>
+    <tr>
+      <td>UR05</td>
+      <td>ALL visible interface elements (buttons, titles, menus, messages, etc.) SHOULD be available IN both English AND Spanish, IN ORDER TO ensure consistency IN language switching.</td>
+    </tr>
+    <tr>
+      <td>UR06</td>
+      <td>IF the user has not selected a language previously, THE system SHOULD display a default language (e.g., Spanish), IN ORDER TO ensure a functional default experience.</td>
+    </tr>
   </tbody>
 </table>
 
