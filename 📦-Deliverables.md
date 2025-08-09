@@ -280,7 +280,90 @@ The optimal route from Station A to the destination point is displayed on the ma
 
 #### 3.3 Logical database requirements
 
+<table border="1" cellspacing="0" cellpadding="6">
+  <thead>
+    <tr>
+      <th>DBR ID</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>DBR01</td>
+      <td>The system should be able to save each of the stations on the route in a database.</td>
+    </tr>
+    <tr>
+      <td>DBR02</td>
+      <td>The system should be able to recognize the most frequented stations according to the number of times they are repeated in the different routes created for users.</td>
+    </tr>
+    <tr>
+      <td>DBR03</td>
+      <td>The system should be able to store all trip records in a database.</td>
+    </tr>
+    <tr>
+      <td>DBR04</td>
+      <td>The system should be able to group similar trips (same route) to analyze them collectively.</td>
+    </tr>
+    <tr>
+      <td>DBR05</td>
+      <td>The system could store the routes entered by the user in a database, in order to keep a search history.</td>
+    </tr>
+    <tr>
+      <td>DBR06</td>
+      <td>The system could retrieve previously entered routes for a user from the database, in order to allow later access.</td>
+    </tr>
+    <tr>
+      <td>DBR07</td>
+      <td>The system could display the last three routes entered by the user, in order to provide quick access to recent history.</td>
+    </tr>
+  </tbody>
+</table>
+
+
 #### 3.4 Constraints
+
+<table border="1" cellspacing="0" cellpadding="6">
+  <thead>
+    <tr>
+      <th>DC ID</th>
+      <th>Description</th>
+      <th>Technical Notes / Recommendations</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>DC-01</td>
+      <td>The website shall use Mapbox as the only basemap provider, respecting the account’s monthly limit (50,000 map loads in the free plan).</td>
+      <td>Implement API key security, monitor map load usage via Mapbox dashboard, set usage alerts.</td>
+    </tr>
+    <tr>
+      <td>DC-02</td>
+      <td>Turf.js version 3.2.x shall be used because it contains required functions that are not available in other versions.</td>
+      <td>Lock version in package.json; verify compatibility with Mapbox GL JS.</td>
+    </tr>
+    <tr>
+      <td>DC-03</td>
+      <td>The project shall be deployed from Colombia to a server to be defined, with the Django (PostgreSQL) database hosted on the same server to reduce latency.</td>
+      <td>Consider hosting on a local Colombian provider or edge location; ensure server is optimized for PostgreSQL.</td>
+    </tr>
+    <tr>
+      <td>DC-04</td>
+      <td>Precise location data shall not be stored except when required for routing; all data shall be anonymized and deleted within a maximum of 30 days.</td>
+      <td>Implement data retention policies; use anonymization techniques; schedule automatic deletion jobs.</td>
+    </tr>
+    <tr>
+      <td>DC-05</td>
+      <td>The website shall operate offline by storing the last route and station data in local storage and syncing when connectivity is restored.</td>
+      <td>Use IndexedDB or LocalStorage; implement service workers for offline mode.</td>
+    </tr>
+    <tr>
+      <td>DC-06</td>
+      <td>The website shall be fully usable on both mobile devices and desktop computers, with optimal performance on both.</td>
+      <td>Apply responsive design; test on multiple devices; ensure performance optimization.</td>
+    </tr>
+  </tbody>
+</table>
+
 
 ### 4. Video
 
