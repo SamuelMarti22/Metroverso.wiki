@@ -145,8 +145,18 @@ The interface is designed to be intuitive and low in cognitive load, making it a
 
 ### 2. References:
 
-- Problem
-- Survey
+2.1 Problem
+The Metro system is the main mode of public transportation in the city of Medellín. However, many of its users face difficulties moving efficiently, especially when they are far from the main lines. This situation is largely due to a lack of knowledge about routes, stations, and complementary services such as feeder buses, integrated buses, and trams, which leads to delays, frustration, and obstacles in reaching their destinations.
+
+In order to justify the need for our project, a survey was conducted among 31 users about their experiences using the Metro system in Medellín, from which we obtained, among 
+others, the following results:
+
+<img width="747" height="380" alt="image" src="https://github.com/user-attachments/assets/dee20f86-9ee3-42cc-ac2b-d06d09e95989" />
+
+<img width="751" height="366" alt="image" src="https://github.com/user-attachments/assets/9c741bf1-3a2d-4a66-8b6e-e3d3e8283ba5" />
+
+The responses obtained demonstrate a real problem regarding the lack of awareness of nearby stations, optimal routes, and transfers within the Metro system. Based on these findings, we sought to develop a web application that would help users better plan their journeys, reducing travel time and errors. We also provide a link to the survey results as additional material: https://docs.google.com/forms/d/15rMB7u0e6HkfRfVn3wGmyWkFxiD-dTQLFWiKcsoGMsg/edit#question=1795873116&field=44529885 
+
 - Comparatives
 - Platforms
 - Data Input and Output
@@ -154,7 +164,7 @@ The interface is designed to be intuitive and low in cognitive load, making it a
 - Specific Technologies
 
 ### 3. Specific requirements
-n
+
 #### 3.1 Functions
 
 #### 3.2 Usability requirements
