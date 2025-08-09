@@ -285,3 +285,12 @@ The optimal route from Station A to the destination point is displayed on the ma
 ### 4. Video
 
 ### 5. Project management 
+
+| Name | What should we continue to do (best practices)? | What should we start doing (process improvements)? | What should we stop doing (process problems and bottlenecks)? |
+|------|-------------------------------------------------|----------------------------------------------------|---------------------------------------------------------------|
+| David Gutierrez Leal |  |  |  |
+| Johan Samuel Rico Nivia |  |  |  |
+| Laura Andrea Castrillón Fajardo |  |  |  |
+| Laura Restrepo Berrio |  |  |  |
+| Samuel Martínez Arteaga |  |  |  |
+
