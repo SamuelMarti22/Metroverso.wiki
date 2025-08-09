@@ -366,6 +366,8 @@ The optimal route from Station A to the destination point is displayed on the ma
 
 
 ### 4. Video
+In this video, we introduce the people behind Metroverso and share how this project was born to transform the experience of traveling on the Medellín Metro.
+https://drive.google.com/file/d/1C-ZYijTa9JiRgdhWQ7E5nCpq2LCB4QHu/view?usp=sharing
 
 ### 5. Project management 
 
