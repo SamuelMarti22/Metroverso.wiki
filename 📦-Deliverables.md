@@ -145,7 +145,7 @@ The interface is designed to be intuitive and low in cognitive load, making it a
 
 ### 2. References:
 
-2.1 Problem
+#### 2.1 Problem
 The Metro system is the main mode of public transportation in the city of Medellín. However, many of its users face difficulties moving efficiently, especially when they are far from the main lines. This situation is largely due to a lack of knowledge about routes, stations, and complementary services such as feeder buses, integrated buses, and trams, which leads to delays, frustration, and obstacles in reaching their destinations.
 
 In order to justify the need for our project, a survey was conducted among 31 users about their experiences using the Metro system in Medellín, from which we obtained, among 
@@ -155,13 +155,71 @@ others, the following results:
 
 <img width="751" height="366" alt="image" src="https://github.com/user-attachments/assets/9c741bf1-3a2d-4a66-8b6e-e3d3e8283ba5" />
 
-The responses obtained demonstrate a real problem regarding the lack of awareness of nearby stations, optimal routes, and transfers within the Metro system. Based on these findings, we sought to develop a web application that would help users better plan their journeys, reducing travel time and errors. We also provide a link to the survey results as additional material: https://docs.google.com/forms/d/15rMB7u0e6HkfRfVn3wGmyWkFxiD-dTQLFWiKcsoGMsg/edit#question=1795873116&field=44529885 
+The responses obtained demonstrate a real problem regarding the lack of awareness of nearby stations, optimal routes, and transfers within the Metro system. Based on these findings, we sought to develop a web application that would help users better plan their journeys, reducing travel time and errors. We also provide a link to the survey results as additional material: 
 
-- Comparatives
-- Platforms
-- Data Input and Output
-- Main Technologies
-- Specific Technologies
+https://docs.google.com/forms/d/15rMB7u0e6HkfRfVn3wGmyWkFxiD-dTQLFWiKcsoGMsg/edit#question=1795873116&field=44529885 
+
+#### 2.2 Comparatives
+Apps like Google Maps and Moovit provide general transit directions, but they fall short in the context of Medellín’s Metro system:
+<br>
+- Not specialized in the Metro network of Medellín.
+<br>
+- Limited integration of complementary services like feeder buses and trams.
+<br>
+- Lack of local context, which affects route accuracy and usability.
+<br>
+Our application is specifically designed for the Medellín Metro, offering integrated, context-aware navigation that improves user experience and decision-making.
+
+#### 2.3 Platforms
+The system will be developed as a responsive web application, ensuring accessibility from:
+<br>
+- Desktop computers
+- Mobile devices (smartphones and tablets)
+It will take advantage of geolocation capabilities available on supported devices to provide location-aware features and improve navigation within the metro system.
+
+#### 2.4 Data Input and Output
+Input: Starting point on the map, destination point on the map (at the code level, these are coordinates)
+Output: Best route to get from the starting point to the destination via the Metro system.
+<br>
+Example of system input/output flow:
+
+1. Input: The user selects on the map:
+- Starting point: Universidad EAFIT
+- Destination point: Placita de Flores
+
+2. The system converts these addresses to coordinates:
+- Start: (-34.6037, -58.3816)
+- Destination: (-34.6156, -58.4336)
+
+3.  Intermediate exit: The system displays the 3 stations closest to the starting point:
+    1. Aguacatala Station – 300 m
+    2. Ayurá Station – 450 m
+    3. Poblado Station – 600 m
+
+4. The user selects Station A.
+
+5. Final exit:
+The optimal route from Station A to the destination point is displayed on the map with step-by-step directions.
+
+#### 2.5 Main Technologies
+| #  | Source | Short note |
+|----|--------------------------------|--------------------------------------------------|
+| 1  | **Python** – [python.org](https://www.python.org) | General-purpose programming language |
+| 2  | **JavaScript** – [developer.mozilla.org](https://developer.mozilla.org) | Main programming language for web development |
+| 3  | **Django** – [docs.djangoproject.com](https://docs.djangoproject.com) | Python web framework for backend development |
+| 4  | **MVT (Model–View–Template)** – [docs.djangoproject.com](https://docs.djangoproject.com/en/stable/misc/design-philosophies/#model-view-template) | Architectural pattern used by Django |
+| 5  | **SCRUM** – [scrum.org](https://www.scrum.org) | Agile methodology for project management |
+| 6  | **Bootstrap** – [getbootstrap.com](https://getbootstrap.com) | Front-end framework for responsive UI design |
+
+#### 2.6 Specific Technologies
+| #  | Source | Short note |
+|----|--------------------------------|--------------------------------------------------|
+| 1  | **Monolith** – [Wikipedia](https://en.wikipedia.org/wiki/Monolithic_application) | Architecture chosen for the system development |
+| 2  | **D3.js** – [d3js.org](https://d3js.org) | JavaScript library for data visualization, applied to the map |
+| 3  | **turf.js** – [turfjs.org](https://turfjs.org) | Specialized library for geospatial analysis |
+| 4  | **Mapbox API** – [mapbox.com](https://www.mapbox.com) | Service for interactive maps and geographic visualization |
+| 5  | **AWS (for database)** – [aws.amazon.com](https://aws.amazon.com) | Cloud service for project data storage |
+
 
 ### 3. Specific requirements
 
