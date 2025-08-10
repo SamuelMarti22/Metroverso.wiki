@@ -239,7 +239,7 @@ The optimal route from Station A to the destination point is displayed on the ma
 | FR10 | THE system SHALL PROVIDE the user WITH THE ABILITY TO select one OF the three closest stations. | Must |
 | FR11 | THE system SHALL be able TO calculate the three nearest stations FROM the user's location. | Must |
 | FR12 | THE system SHALL be able TO validate that the added location IS WITHIN the range defined ON the map. | Must |
-| FR13 | The system SHALL BE ABLE TO notify the user IF the added location didn’t pass validation. | Must |
+| FR13 | THE system SHALL notify the user IF AND ONLY IF the added location fails validation. | Must |
 | FR14 | THE system SHALL PROVIDE the user WITH THE ABILITY TO add the destination location. | Must |
 | FR15 | THE system SHALL be able TO identify a point ON the map FROM an input. | Must |
 | FR16 | The system MUST DISPLAY the stations AND routes of the Medellín Metro system organized AS interconnected nodes, ENSURING their correct location. | Must |
