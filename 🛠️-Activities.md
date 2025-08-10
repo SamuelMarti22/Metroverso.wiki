@@ -87,7 +87,7 @@
     </tr>
     <tr>
       <td>FR13</td>
-      <td>THE system SHALL BE ABLE TO notify the user IF the added location did not pass validation.</td>
+      <td>THE system SHALL notify the user IF AND ONLY IF the added location fails validation.</td>
     </tr>
     <tr>
       <td>FR14</td>
