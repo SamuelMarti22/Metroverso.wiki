@@ -378,7 +378,7 @@ https://drive.google.com/file/d/1C-ZYijTa9JiRgdhWQ7E5nCpq2LCB4QHu/view?usp=shari
 |------|-------------------------------------------------|----------------------------------------------------|---------------------------------------------------------------|
 | David Gutierrez Leal |  |  |  |
 | Johan Samuel Rico Nivia | We should continue maintaining good communication and dividing the requirements clearly. Our weekly meetings have been very effective. | We should start integrating our work more frequently, ideally every time we achieve a significant progress on a task. This will help keep the project synchronized and detect issues earlier. | We should stop working on separate branches until the very end. Instead, we should use the main branch more frequently to ensure the project stays synchronized and to see how everything is coming together. |
-| Laura Andrea Castrillón Fajardo |  |  |  |
+| Laura Andrea Castrillón Fajardo | I would like to maintain the group’s current communication and work rhythm, as well as the weekly meetings, which have been productive. I also appreciate the division of tasks in the wiki and the team’s punctuality in completing them (after learning the importance of documenting them). | I would like us to improve how functionalities are integrated during development, as it can sometimes be complex. We should also approach requirements in a way that avoids long waits for dependencies, ensuring that one person can handle a complete set of related requirements. | We should stop keeping the code so separated out of fear of breaking the main branch or making it look “messy.” |
 | Laura Restrepo Berrio |  |  |  |
 | Samuel Martínez Arteaga |  |  |  |
 
