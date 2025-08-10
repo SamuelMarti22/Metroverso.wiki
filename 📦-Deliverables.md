@@ -256,7 +256,7 @@ The optimal route from Station A to the destination point is displayed on the ma
 | FR27 | THE system SHOULD display the opening and closing times from the metro system stations. | Should |
 | FR28 | THE system SHOULD display TO the user the services offered by each station. | Should |
 | FR29 | IF the trip stats from a station, THEN THE system SHOULD BE ABLE TO record the exact time start TOWARDS the database.| Should |
-| FR30 | WHEN the user arrives AT the destination station, THE system SHOULD BE ABLE TO record the exact arrival time TOWARDS the database.| Should |
+| FR30 | IF the user arrives at the destination station,THEN THE system SHOULD BE ABLE TO record the exact arrival time TOWARDS the database.| Should |
 | FR31 | THE system SHOULD BE ABLE TO GROUP similar trips (same route) INTO a journey set TO ANALYZE them collectively. | Should |
 | FR32 | THE system SHOULD BE ABLE TO recognize the generated route. | Should |
 | FR33 | THE system COULD identify the available routes BETWEEN an origin station AND a destination station TO show all possible options TO the user. | Could |
