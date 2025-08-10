@@ -56,7 +56,7 @@
     </tr>
     <tr>
       <td>FR05</td>
-      <td>THE system SHALL display to the user IF a transfer is required WHEN calculating the route BETWEEN the selected stations AND the transfer stations.</td>
+      <td>IF a transfer is required when calculating the route BETWEEN the selected stations AND the transfer stations, THE system SHALL display it to the user.</td>
     </tr>
     <tr>
       <td>FR06</td>
