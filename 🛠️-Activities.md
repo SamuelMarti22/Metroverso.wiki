@@ -95,7 +95,7 @@
     </tr>
     <tr>
       <td>FR15</td>
-      <td>THE system SHALL BE ABLE TO identify a point ON the map FROM an input.</td>
+      <td>THE system SHALL identify a point ON the map FROM a user input in the form of coordinates.</td>
     </tr>
     <tr>
       <td>FR16</td>
