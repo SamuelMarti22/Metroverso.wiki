@@ -336,32 +336,32 @@ The optimal route from Station A to the destination point is displayed on the ma
   <tbody>
     <tr>
       <td>DC-01</td>
-      <td>The website shall use Mapbox as the only basemap provider, respecting the account’s monthly limit (50,000 map loads in the free plan).</td>
+      <td>THE website SHALL USE Mapbox as the only basemap provider, WITH validation criteria of a maximum of 50,000 map loads per month in the free plan.</td>
       <td>Implement API key security, monitor map load usage via Mapbox dashboard, set usage alerts.</td>
     </tr>
     <tr>
       <td>DC-02</td>
-      <td>Turf.js version 3.2.x shall be used because it contains required functions that are not available in other versions.</td>
+      <td>Turf.js version 3.2.x SHALL BE USED TO provide required functions that are not available in other versions.</td>
       <td>Lock version in package.json; verify compatibility with Mapbox GL JS.</td>
     </tr>
     <tr>
       <td>DC-03</td>
-      <td>The project shall be deployed from Colombia to a server to be defined, with the Django (PostgreSQL) database hosted on the same server to reduce latency.</td>
+      <td>WHEN the deployment location is defined, THE project SHALL BE DEPLOYED from Colombia to a server, WITH the Django (PostgreSQL) database hosted on the same server TO reduce latency.</td>
       <td>Consider hosting on a local Colombian provider or edge location; ensure server is optimized for PostgreSQL.</td>
     </tr>
     <tr>
       <td>DC-04</td>
-      <td>Precise location data shall not be stored except when required for routing; all data shall be anonymized and deleted within a maximum of 30 days.</td>
+      <td>Precise location data SHALL NOT BE STORED except WHEN required for routing; all data SHALL BE anonymized and deleted WITH validation criteria of a maximum of 30 days.</td>
       <td>Implement data retention policies; use anonymization techniques; schedule automatic deletion jobs.</td>
     </tr>
     <tr>
       <td>DC-05</td>
-      <td>The website shall operate offline by storing the last route and station data in local storage and syncing when connectivity is restored.</td>
+      <td>WHEN connectivity is lost, THE website SHALL OPERATE offline BY storing the last route and station data IN local storage AND syncing WHEN connectivity is restored.</td>
       <td>Use IndexedDB or LocalStorage; implement service workers for offline mode.</td>
     </tr>
     <tr>
       <td>DC-06</td>
-      <td>The website shall be fully usable on both mobile devices and desktop computers, with optimal performance on both.</td>
+      <td>FOR all supported devices, THE website SHALL BE fully usable ON both mobile devices AND desktop computers WITH optimal performance ON both.</td>
       <td>Apply responsive design; test on multiple devices; ensure performance optimization.</td>
     </tr>
   </tbody>
