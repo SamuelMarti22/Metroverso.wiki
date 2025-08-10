@@ -60,7 +60,7 @@
     </tr>
     <tr>
       <td>FR06</td>
-      <td>THE system SHALL identify the station IN WHICH the user must make the transfer.</td>
+      <td>THE system SHALL identify the station in which the user must make the transfer.</td>
     </tr>
     <tr>
       <td>FR07</td>
