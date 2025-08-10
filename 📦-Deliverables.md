@@ -256,29 +256,29 @@ The optimal route from Station A to the destination point is displayed on the ma
 | FR26 | THE system SHOULD BE ABLE TO display an alert notification TO the user IF they are unable TO reach their destination WHEN close TO closing time. | Should |
 | FR27 | THE system SHOULD BE ABLE TO display the opening AND closing times FROM the metro system stations. | Should |
 | FR28 | THE system SHOULD BE ABLE TO display TO the user the services offered BY each station. | Should |
-| FR29 | THE system SHOULD BE ABLE TO automatically record the exact time WHEN the trip starts FROM a station. | Should |
+| FR29 | WHEN the trip starts FROM a station, THE system SHOULD BE ABLE TO AUTOMATICALLY RECORD the exact time. | Should |
 | FR30 | WHEN the user arrives AT the destination station, THE system SHOULD BE ABLE TO record the exact arrival time.
  | Should |
-| FR31 | THE system SHOULD BE ABLE TO group similar trips (same route) AS a journey set TO analyze them collectively. | Should |
+| FR31 | THE system SHOULD BE ABLE TO GROUP similar trips (same route) INTO a journey set TO ANALYZE them collectively. | Should |
 | FR32 | THE system SHOULD BE ABLE TO recognize the generated route. | Should |
 | FR33 | THE system COULD identify the available routes BETWEEN an origin station AND a destination station TO show all possible options TO the user. | Could |
-| FR34 | THE system COULD evaluate each route USING a weighting algorithm TO assess its suitability FROM different criteria. | Could |
-| FR35 | THE system COULD recommend the route WITH the fewest transfers AMONG the available options TO reduce the number FROM line changes. | Could |
+| FR34 | THE system COULD EVALUATE each route BY USING a weighting algorithm TO assess its suitability FROM different criteria. | Could |
+| FR35 | THE system COULD RECOMMEND the route WITH the fewest transfers BETWEEN the available options TO reduce the number OF line changes. | Could |
 | FR36 | THE system COULD recommend the route WITH the lowest estimated cost AMONG the alternatives TO optimize the user's expenses. | Could |
-| FR37 | THE system COULD recommend the route WITH the shortest estimated travel time TO reduce the total duration FROM the journey. | Could |
-| FR38 | THE system COULD calculate the remaining distance TO the destination station WHEN the user is moving ALONG the route TO determine proximity UNDER 20 meters. | Could |
-| FR39 | THE system COULD send a proximity notification IF the distance IS LESS THAN 20 meters TO alert the user FROM arrival. | Could |
+| FR37 | THE system COULD RECOMMEND the route WITH the shortest estimated travel time TO reduce the total duration OF the journey. | Could |
+| FR38 | THE system COULD CALCULATE the remaining distance TO the destination station WHEN the user is moving TOWARDS the route TO determine proximity, WITH validation criteria UNDER 20 meters. | Could |
+| FR39 | THE system COULD SEND a proximity notification IF the distance IS LESS THAN 20 meters TO alert the user BEFORE arrival. | Could |
 
 
 #### 3.2 Usability requirements
 | ID   | Requirement (exact wording) | Priority |
 |------|-----------------------------|----------|
-| UR01 | THE system SHOULD display a visible option TO select the language.  | Should |
-| UR02 | THE interface SHOULD allow the user TO choose BETWEEN at least two options: English AND Spanish TO customize the user experience. | Should |
-| UR03 | THE system SHOULD store the language selection locally TO prevent the user FROM having TO reselect it IN future uses. | Should |
-| UR04 | THE user interface SHOULD update immediately OR after reloading TO display the texts IN the selected language. | Should |
-| UR05 | ALL visible interface elements (buttons, titles, menus, messages, etc.) SHOULD be available IN both English AND Spanish TO ensure consistency IN language switching. | Should |
-| UR06 | IF the user has not selected a language previously, THE system SHOULD display a default language (e.g., Spanish) TO ensure a functional default experience. | Should |
+| UR01 | THE system SHOULD DISPLAY a visible option TO select the language.  | Should |
+| UR02 | THE interface SHOULD ALLOW the user TO CHOOSE BETWEEN at least two options: English AND Spanish TO customize the user experience. | Should |
+| UR03 | IN future uses, THE system SHOULD STORE the language selection locally TO prevent the user FROM having TO reselect it. | Should |
+| UR04 | THE user interface SHOULD UPDATE immediately AFTER reloading TO display the texts IN the selected language. | Should |
+| UR05 | THE system SHOULD MAKE all visible interface elements (buttons, titles, menus, messages, etc.) available IN both English AND Spanish TO ensure consistency IN language switching. | Should |
+| UR06 | IF the user has not selected a language previously, THE system SHOULD DISPLAY a default language (e.g., Spanish) TO ensure a functional default experience. | Should |
 
 #### 3.3 Logical database requirements
 
