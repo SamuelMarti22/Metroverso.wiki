@@ -241,7 +241,7 @@ The optimal route from Station A to the destination point is displayed on the ma
 | FR12 | THE system SHALL be able TO validate that the added location IS WITHIN the range defined ON the map. | Must |
 | FR13 | THE system SHALL notify the user IF AND ONLY IF the added location fails validation. | Must |
 | FR14 | THE system SHALL PROVIDE the user WITH THE ABILITY TO add the destination location. | Must |
-| FR15 | THE system SHALL be able TO identify a point ON the map FROM an input. | Must |
+| FR15 | THE system SHALL identify a point ON the map FROM a user input in the form of coordinates. | Must |
 | FR16 | The system MUST DISPLAY the stations AND routes of the Medellín Metro system organized AS interconnected nodes, ENSURING their correct location. | Must |
 | FR17 | THE system SHOULD be able TO visually represent connections AND transfers BETWEEN lines. | Should |
 | FR18 | WHEN THE system displays the subway map, THEN IT SHOULD present all subway lines IN different colors, SO THAT the user can distinguish them easily. | Should |
