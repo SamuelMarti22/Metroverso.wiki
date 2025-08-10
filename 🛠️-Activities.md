@@ -99,7 +99,7 @@
     </tr>
     <tr>
       <td>FR16</td>
-      <td>THE system SHALL DISPLAY the stations AND routes of the Medellín Metro system organized AS interconnected nodes, ensuring their correct location.</td>
+      <td>THE system SHALL display the stations AND routes of the Medellín Metro system organized AS interconnected nodes, ensuring their location accuracy IS within ±10 meters.</td>
     </tr>
   </tbody>
 </table>
