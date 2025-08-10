@@ -117,107 +117,107 @@
   <tbody>
     <tr>
       <td>FR17</td>
-      <td>THE system SHOULD be able TO visually represent connections AND transfers BETWEEN lines.</td>
+      <td>THE system SHOULD BE ABLE TO visually represent connections AND transfers BETWEEN lines.</td>
     </tr>
     <tr>
       <td>FR18</td>
-      <td>WHEN THE system displays the subway map, THEN IT SHOULD present all subway lines IN different colors, SO THAT the user can distinguish them easily.</td>
+      <td>WHEN THE system displays the subway map, THEN THE system SHOULD present all subway lines IN different colors.</td>
     </tr>
     <tr>
       <td>FR19</td>
-      <td>IF the user accesses the search functionality, THEN THE system SHOULD provide the user WITH THE ABILITY TO input the name OF a station, AND return matching station names FROM the internal database WITHIN 2 seconds.</td>
+      <td>IF the user accesses the search functionality, THEN THE system SHOULD PROVIDE the user WITH THE ABILITY TO input the name FROM a station AND return matching station names FROM the internal database WITHIN 2 seconds.</td>
     </tr>
     <tr>
       <td>FR20</td>
-      <td>THE system SHOULD collect the times BETWEEN stations BASED ON information FROM the nodes.</td>
+      <td>THE system SHOULD collect the times BETWEEN stations FROM the nodes.</td>
     </tr>
     <tr>
       <td>FR21</td>
-      <td>THE system SHOULD calculate the total travel time BASED ON the collection OF time BETWEEN stations.</td>
+      <td>THE system SHOULD calculate the total travel time FROM the collection of times BETWEEN the origin station AND the destination station.</td>
     </tr>
     <tr>
       <td>FR22</td>
-      <td>THE system SHOULD be able TO calculate the trip value BASED ON the selected service value.</td>
+      <td>THE system SHOULD BE ABLE TO calculate the trip value FROM the selected service value.</td>
     </tr>
     <tr>
       <td>FR23</td>
-      <td>THE system SHOULD be able TO display the calculated value.</td>
+      <td>THE system SHOULD BE ABLE TO display the calculated value.</td>
     </tr>
     <tr>
       <td>FR24</td>
-      <td>THE system SHOULD be able TO capture the operating hours FROM the information contained IN the nodes.</td>
+      <td>THE system SHOULD BE ABLE TO capture the operating hours FROM the information contained IN the nodes.</td>
     </tr>
     <tr>
       <td>FR25</td>
-      <td>THE system SHOULD be able TO assess WHETHER the user will be able TO reach all stations BY comparing the estimated travel time FROM the current time.</td>
+      <td>THE system SHOULD BE ABLE TO assess IF the user will be able TO reach all stations BY comparing the estimated travel time WITH the current time.</td>
     </tr>
     <tr>
       <td>FR26</td>
-      <td>THE system SHOULD be able TO display an alert notification TO the user IF they are unable TO reach their destination DUE TO proximity TO closing time.</td>
+      <td>THE system SHOULD BE ABLE TO display an alert notification TO the user IF they are unable TO reach their destination WHEN close TO closing time.</td>
     </tr>
     <tr>
       <td>FR27</td>
-      <td>THE system SHOULD be able TO display the opening AND closing times OF the metro system stations.</td>
+      <td>THE system SHOULD BE ABLE TO display the opening AND closing times FROM the metro system stations.</td>
     </tr>
     <tr>
       <td>FR28</td>
-      <td>THE system SHOULD be able TO display TO the user the services offered BY each station.</td>
+      <td>THE system SHOULD BE ABLE TO display TO the user the services offered BY each station.</td>
     </tr>
     <tr>
       <td>FR29</td>
-      <td>THE system SHOULD be able TO automatically record the exact time WHEN the trip starts FROM a station.</td>
+      <td>THE system SHOULD BE ABLE TO automatically record the exact time WHEN the trip starts FROM a station.</td>
     </tr>
     <tr>
       <td>FR30</td>
-      <td>WHEN the user arrives AT the destination station, THE system SHOULD be able TO record the exact arrival time.</td>
+      <td>WHEN the user arrives AT the destination station, THE system SHOULD BE ABLE TO record the exact arrival time.</td>
     </tr>
     <tr>
       <td>FR31</td>
-      <td>THE system SHOULD be able TO group similar trips (same route) TO analyze them collectively.</td>
+      <td>THE system SHOULD BE ABLE TO group similar trips (same route) AS a journey set TO analyze them collectively.</td>
     </tr>
     <tr>
       <td>FR32</td>
-      <td>THE system SHOULD be able TO recognize the generated route.</td>
+      <td>THE system SHOULD BE ABLE TO recognize the generated route.</td>
     </tr>
     <tr>
       <td>UR01</td>
-      <td>THE system SHOULD display a visible option TO select the language, IN ORDER TO allow the user TO change the application language.</td>
+      <td> THE system SHOULD display a visible option TO select the language.</td>
     </tr>
     <tr>
       <td>UR02</td>
-      <td>THE interface SHOULD allow the user TO choose BETWEEN at least two options: English AND Spanish, IN ORDER TO customize the user experience.</td>
+      <td>THE interface SHOULD allow the user TO choose BETWEEN at least two options: English AND Spanish TO customize the user experience.</td>
     </tr>
     <tr>
       <td>UR03</td>
-      <td>THE system SHOULD store the language selection locally (e.g., IN user preferences OR local memory), IN ORDER TO prevent the user FROM having TO reselect it IN future uses.</td>
+      <td>THE system SHOULD store the language selection locally TO prevent the user FROM having TO reselect it IN future uses.</td>
     </tr>
     <tr>
       <td>UR04</td>
-      <td>THE user interface SHOULD update immediately OR after reloading, IN ORDER TO display the texts IN the selected language.</td>
+      <td>THE user interface SHOULD update immediately OR after reloading TO display the texts IN the selected language.</td>
     </tr>
     <tr>
       <td>UR05</td>
-      <td>ALL visible interface elements (buttons, titles, menus, messages, etc.) SHOULD be available IN both English AND Spanish, IN ORDER TO ensure consistency IN language switching.</td>
+      <td>ALL visible interface elements (buttons, titles, menus, messages, etc.) SHOULD be available IN both English AND Spanish TO ensure consistency IN language switching.</td>
     </tr>
     <tr>
       <td>UR06</td>
-      <td>IF the user has not selected a language previously, THE system SHOULD display a default language (e.g., Spanish), IN ORDER TO ensure a functional default experience.</td>
+      <td>IF the user has not selected a language previously, THE system SHOULD display a default language (e.g., Spanish) TO ensure a functional default experience.</td>
     </tr>
     <tr>
       <td>DBR01</td>
-      <td>THE system SHOULD be able TO save each OF the stations ON the route IN a database.</td>
+      <td>THE system SHOULD BE ABLE TO save each station ON the route IN a database.</td>
     </tr>
     <tr>
       <td>DBR02</td>
-      <td>THE system SHOULD be able TO recognize the most frequented stations ACCORDING TO the number OF times they are repeated IN the different routes created FOR users.</td>
+      <td>THE system SHOULD BE ABLE TO recognize the most frequented stations ACCORDING TO the number FROM times they are repeated IN the different routes created FOR users.</td>
     </tr>
     <tr>
       <td>DBR03</td>
-      <td>THE system SHOULD be able TO store all trip records IN a database.</td>
+      <td>THE system SHOULD BE ABLE TO store all trip records IN a database.</td>
     </tr>
     <tr>
       <td>DBR04</td>
-      <td>THE system SHOULD be able TO group similar trips (same route) TO analyze them collectively.</td>
+      <td>THE system SHOULD BE ABLE TO group similar trips (same route) TO analyze them collectively.</td>
     </tr>
   </tbody>
 </table>
@@ -235,43 +235,44 @@
   <tbody>
     <tr>
       <td>FR33</td>
-      <td>THE system COULD identify the available routes BETWEEN an origin station AND a destination station, IN ORDER TO show all possible options TO the user.</td>
+      <td>THE system COULD identify the available routes BETWEEN an origin station AND a destination station TO show all possible options TO the user.</td>
     </tr>
     <tr>
       <td>FR34</td>
-      <td>THE system COULD evaluate each route USING a weighting algorithm, IN ORDER TO assess its suitability BASED ON different criteria.</td>
+      <td>THE system COULD evaluate each route USING a weighting algorithm TO assess its suitability FROM different criteria.</td>
     </tr>
     <tr>
       <td>FR35</td>
-      <td>THE system COULD recommend the route WITH the fewest transfers AMONG the available options, IN ORDER TO reduce the number OF line changes.</td>
+      <td>THE system COULD recommend the route WITH the fewest transfers AMONG the available options TO reduce the number FROM line changes.</td>
     </tr>
     <tr>
       <td>FR36</td>
-      <td>THE system COULD recommend the route WITH the lowest estimated cost AMONG the alternatives, IN ORDER TO optimize the user's expenses.</td>
+      <td>THE system COULD recommend the route WITH the lowest estimated cost AMONG the alternatives TO optimize the user's expenses.
+</td>
     </tr>
     <tr>
       <td>FR37</td>
-      <td>THE system COULD recommend the route WITH the shortest estimated travel time, IN ORDER TO reduce the total duration OF the journey.</td>
+      <td>THE system COULD recommend the route WITH the shortest estimated travel time TO reduce the total duration FROM the journey.</td>
     </tr>
     <tr>
       <td>FR38</td>
-      <td>THE system COULD calculate the remaining distance TO the destination station WHEN the user is moving ALONG the route, IN ORDER TO determine proximity UNDER 20 meters.</td>
+      <td>THE system COULD calculate the remaining distance TO the destination station WHEN the user is moving ALONG the route TO determine proximity UNDER 20 meters.</td>
     </tr>
     <tr>
       <td>FR39</td>
-      <td>THE system COULD send a proximity notification IF the distance IS LESS THAN 20 meters, IN ORDER TO alert the user OF arrival.</td>
+      <td>THE system COULD send a proximity notification IF the distance IS LESS THAN 20 meters TO alert the user FROM arrival.</td>
     </tr>
     <tr>
       <td>DBR05</td>
-      <td>THE system COULD store the routes entered BY the user IN a database, IN ORDER TO keep a search history.</td>
+      <td>THE system COULD store the routes entered BY the user IN a database TO keep a search history.</td>
     </tr>
     <tr>
       <td>DBR06</td>
-      <td>THE system COULD retrieve previously entered routes FOR a user FROM the database, IN ORDER TO allow later access.</td>
+      <td>THE system COULD retrieve previously entered routes FOR a user FROM the database TO allow later access.</td>
     </tr>
     <tr>
       <td>DBR07</td>
-      <td>THE system COULD display the last three routes entered BY the user, IN ORDER TO provide quick access TO recent history.</td>
+      <td>THE system COULD display the last three routes entered BY the user TO provide quick access TO recent history.</td>
     </tr>
   </tbody>
 </table>
