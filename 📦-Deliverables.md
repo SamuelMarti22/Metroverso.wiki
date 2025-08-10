@@ -292,32 +292,32 @@ The optimal route from Station A to the destination point is displayed on the ma
   <tbody>
     <tr>
       <td>DBR01</td>
-      <td>THE system SHOULD BE ABLE TO save each station ON the route IN a database.</td>
+      <td>THE system SHOULD BE ABLE TO SAVE each station IN the route IN a database.</td>
     </tr>
     <tr>
       <td>DBR02</td>
-      <td>THE system SHOULD BE ABLE TO recognize the most frequented stations ACCORDING TO the number FROM times they are repeated IN the different routes created FOR users.</td>
+      <td>THE system SHOULD BE ABLE TO RECOGNIZE the most frequented stations BASED ON the number OF times they are repeated IN the different routes created FOR users.</td>
     </tr>
     <tr>
       <td>DBR03</td>
-      <td>THE system SHOULD BE ABLE TO store all trip records IN a database.</td>
+      <td>THE system SHOULD BE ABLE TO STORE all trip records IN a database.</td>
     </tr>
     <tr>
       <td>DBR04</td>
-      <td>THE system SHOULD BE ABLE TO group similar trips (same route) TO analyze them collectively.</td>
+      <td>THE system SHOULD BE ABLE TO GROUP similar trips (same route) INTO a set TO analyze them collectively.</td>
     </tr>
     <tr>
       <td>DBR05</td>
-      <td>THE system COULD store the routes entered BY the user IN a database TO keep a search history.
+      <td>THE system COULD STORE the routes entered BY the user IN a database TO keep a search history.
 </td>
     </tr>
     <tr>
       <td>DBR06</td>
-      <td>THE system COULD retrieve previously entered routes FOR a user FROM the database TO allow later access.</td>
+      <td>THE system COULD RETRIEVE previously entered routes BY a user FROM the database TO allow later access.</td>
     </tr>
     <tr>
       <td>DBR07</td>
-      <td>THE system COULD display the last three routes entered BY the user TO provide quick access TO the most recent routes.</td>
+      <td>THE system COULD DISPLAY the last three routes entered BY the user TO provide quick access TO the most recent routes.</td>
     </tr>
   </tbody>
 </table>
