@@ -52,7 +52,7 @@
     </tr>
     <tr>
       <td>FR04</td>
-      <td>IF the user selects an origin point AND a destination point, THEN THE system SHALL CONNECT the corresponding nodes TOWARDS the destination point.</td>
+      <td>IF the user selects an origin point AND a destination point, THEN THE system SHALL CONNECT the corresponding nodes towards the destination point.</td>
     </tr>
     <tr>
       <td>FR05</td>
