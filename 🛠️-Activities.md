@@ -272,7 +272,7 @@
     </tr>
     <tr>
       <td>DBR07</td>
-      <td>THE system COULD display the last three routes entered BY the user TO provide quick access TO recent history.</td>
+      <td>THE system COULD display the last three routes entered BY the user TO provide quick access TO the most recent routes.</td>
     </tr>
   </tbody>
 </table>
