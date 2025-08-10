@@ -374,7 +374,7 @@ https://drive.google.com/file/d/1C-ZYijTa9JiRgdhWQ7E5nCpq2LCB4QHu/view?usp=shari
 | Name | What should we continue to do (best practices)? | What should we start doing (process improvements)? | What should we stop doing (process problems and bottlenecks)? |
 |------|-------------------------------------------------|----------------------------------------------------|---------------------------------------------------------------|
 | David Gutierrez Leal |  |  |  |
-| Johan Samuel Rico Nivia |  |  |  |
+| Johan Samuel Rico Nivia | We should continue maintaining good communication and dividing the requirements clearly. Our weekly meetings have been very effective. | We should start integrating our work more frequently, ideally every time we achieve a significant progress on a task. This will help keep the project synchronized and detect issues earlier. | We should stop working on separate branches until the very end. Instead, we should use the main branch more frequently to ensure the project stays synchronized and to see how everything is coming together. |
 | Laura Andrea Castrillón Fajardo |  |  |  |
 | Laura Restrepo Berrio |  |  |  |
 | Samuel Martínez Arteaga |  |  |  |
