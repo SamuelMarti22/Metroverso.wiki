@@ -273,12 +273,12 @@ The optimal route from Station A to the destination point is displayed on the ma
 #### 3.2 Usability requirements
 | ID   | Requirement (exact wording) | Priority |
 |------|-----------------------------|----------|
-| UR01 | THE system SHOULD display a visible option TO select the language, IN ORDER TO allow the user TO change the application language. | Should |
-| UR02 | THE interface SHOULD allow the user TO choose BETWEEN at least two options: English AND Spanish, IN ORDER TO customize the user experience. | Should |
-| UR03 | THE system SHOULD store the language selection locally (e.g., IN user preferences OR local memory), IN ORDER TO prevent the user FROM having TO reselect it IN future uses. | Should |
-| UR04 | THE user interface SHOULD update immediately OR after reloading, IN ORDER TO display the texts IN the selected language. | Should |
-| UR05 | ALL visible interface elements (buttons, titles, menus, messages, etc.) SHOULD be available IN both English AND Spanish, IN ORDER TO ensure consistency IN language switching. | Should |
-| UR06 | IF the user has not selected a language previously, THE system SHOULD display a default language (e.g., Spanish), IN ORDER TO ensure a functional default experience. | Should |
+| UR01 | THE system SHOULD display a visible option TO select the language.  | Should |
+| UR02 | THE interface SHOULD allow the user TO choose BETWEEN at least two options: English AND Spanish TO customize the user experience. | Should |
+| UR03 | THE system SHOULD store the language selection locally TO prevent the user FROM having TO reselect it IN future uses. | Should |
+| UR04 | THE user interface SHOULD update immediately OR after reloading TO display the texts IN the selected language. | Should |
+| UR05 | ALL visible interface elements (buttons, titles, menus, messages, etc.) SHOULD be available IN both English AND Spanish TO ensure consistency IN language switching. | Should |
+| UR06 | IF the user has not selected a language previously, THE system SHOULD display a default language (e.g., Spanish) TO ensure a functional default experience. | Should |
 
 #### 3.3 Logical database requirements
 
@@ -292,31 +292,32 @@ The optimal route from Station A to the destination point is displayed on the ma
   <tbody>
     <tr>
       <td>DBR01</td>
-      <td>The system should be able to save each of the stations on the route in a database.</td>
+      <td>THE system SHOULD BE ABLE TO save each station ON the route IN a database.</td>
     </tr>
     <tr>
       <td>DBR02</td>
-      <td>The system should be able to recognize the most frequented stations according to the number of times they are repeated in the different routes created for users.</td>
+      <td>THE system SHOULD BE ABLE TO recognize the most frequented stations ACCORDING TO the number FROM times they are repeated IN the different routes created FOR users.</td>
     </tr>
     <tr>
       <td>DBR03</td>
-      <td>The system should be able to store all trip records in a database.</td>
+      <td>THE system SHOULD BE ABLE TO store all trip records IN a database.</td>
     </tr>
     <tr>
       <td>DBR04</td>
-      <td>The system should be able to group similar trips (same route) to analyze them collectively.</td>
+      <td>THE system SHOULD BE ABLE TO group similar trips (same route) TO analyze them collectively.</td>
     </tr>
     <tr>
       <td>DBR05</td>
-      <td>The system could store the routes entered by the user in a database, in order to keep a search history.</td>
+      <td>THE system COULD store the routes entered BY the user IN a database TO keep a search history.
+</td>
     </tr>
     <tr>
       <td>DBR06</td>
-      <td>The system could retrieve previously entered routes for a user from the database, in order to allow later access.</td>
+      <td>THE system COULD retrieve previously entered routes FOR a user FROM the database TO allow later access.</td>
     </tr>
     <tr>
       <td>DBR07</td>
-      <td>The system could display the last three routes entered by the user, in order to provide quick access to recent history.</td>
+      <td>THE system COULD display the last three routes entered BY the user TO provide quick access TO the most recent routes.</td>
     </tr>
   </tbody>
 </table>
