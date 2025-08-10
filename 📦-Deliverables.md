@@ -233,8 +233,7 @@ The optimal route from Station A to the destination point is displayed on the ma
 | FR04 | IF the user selects an origin point and a destination point, THEN THE system SHALL CONNECT the corresponding nodes TOWARDS the destination point. | Must |
 | FR05 | IF a transfer is required when calculating the route BETWEEN the selected stations AND the transfer stations, THE system SHALL display it to the user. | Must |
 | FR06 | THE system SHALL identify the station in which the user must make the transfer. | Must |
-| FR07 | THE system SHALL PROVIDE the user WITH THE ABILITY TO access information on how to make the transfer in a clear and intuitive manner to guide them.
- | Must |
+| FR07 | THE system SHALL PROVIDE the user WITH THE ABILITY TO access information on how to make the transfer in a clear and intuitive manner to guide them.| Must |
 | FR08 | IF selecting a route INVOLVES more than one transfer, THEN THE system SHALL display all transfer stations IN ORDER. | Must |
 | FR09 | THE system SHALL BE ABLE TO identify the user FROM GPS TO monitor real-time movement ON the map. | Must |
 | FR10 | THE system SHALL PROVIDE the user WITH THE ABILITY TO select one station FROM the three closest stations. | Must |
@@ -257,8 +256,7 @@ The optimal route from Station A to the destination point is displayed on the ma
 | FR27 | THE system SHOULD BE ABLE TO display the opening AND closing times FROM the metro system stations. | Should |
 | FR28 | THE system SHOULD BE ABLE TO display TO the user the services offered BY each station. | Should |
 | FR29 | WHEN the trip starts FROM a station, THE system SHOULD BE ABLE TO AUTOMATICALLY RECORD the exact time. | Should |
-| FR30 | WHEN the user arrives AT the destination station, THE system SHOULD BE ABLE TO record the exact arrival time.
- | Should |
+| FR30 | WHEN the user arrives AT the destination station, THE system SHOULD BE ABLE TO record the exact arrival time.| Should |
 | FR31 | THE system SHOULD BE ABLE TO GROUP similar trips (same route) INTO a journey set TO ANALYZE them collectively. | Should |
 | FR32 | THE system SHOULD BE ABLE TO recognize the generated route. | Should |
 | FR33 | THE system COULD identify the available routes BETWEEN an origin station AND a destination station TO show all possible options TO the user. | Could |
