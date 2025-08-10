@@ -43,7 +43,8 @@
     </tr>
     <tr>
       <td>FR02</td>
-      <td>The system SHALL PROVIDE the user WITH an interactive map of Medellín that is visible, navigable, AND loads correctly.</td>
+      <td>FR02 THE system SHALL PROVIDE the user WITH THE ABILITY TO VIEW an interactive map of Medellín THAT IS visible, navigable, AND loads correctly.
+</td>
     </tr>
     <tr>
       <td>FR03</td>
