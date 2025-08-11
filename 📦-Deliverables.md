@@ -227,7 +227,7 @@ The optimal route from Station A to the destination point is displayed on the ma
 
 | ID   | Requirement (exact wording) | Priority |
 |------|-----------------------------|----------|
-| FR01 |  IF the user selects origin and destination points, THEN THE system SHALL PROVIDE the user WITH THE ABILITY TO visualize the selected points ON THE map. | Must |
+| FR01 |  IF the user selects origin and destination points, THEN THE system SHALL PROVIDE the user WITH THE ABILITY TO visualize the selected points on THE map. | Must |
 | FR02 | THE system SHALL PROVIDE the user WITH THE ABILITY TO view an interactive map of Medellín that is visible, navigable, and loads correctly.| Must |
 | FR03 | IF the destination point is not a metro system station,THEN THE system SHALL add the nearest station to the routing BETWEEN the origin AND destination points. | Must |
 | FR04 | IF the user selects an origin point and a destination point, THEN THE system SHALL connect the corresponding nodes towards the destination point.| Must |
