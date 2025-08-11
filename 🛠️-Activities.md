@@ -39,11 +39,11 @@
   <tbody>
     <tr>
       <td>FR01</td>
-      <td>IF the user selects origin and destination points, THEN THE system SHALL PROVIDE the user WITH THE ABILITY TO visualize the selected points ON THE map.</td>
+      <td>IF the user selects origin and destination points, THEN THE system SHALL PROVIDE the user WITH THE ABILITY TO visualize the selected points on THE map.</td>
     </tr>
     <tr>
       <td>FR02</td>
-      <td>FR02 THE system SHALL PROVIDE the user WITH THE ABILITY TO view an interactive map of Medellín THAT IS visible, navigable, AND loads correctly.
+      <td>THE system SHALL PROVIDE the user WITH THE ABILITY TO view an interactive map of Medellín that is visible, navigable, and loads correctly.
 </td>
     </tr>
     <tr>
