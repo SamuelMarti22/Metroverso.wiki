@@ -294,7 +294,7 @@ The optimal route from Station A to the destination point is displayed on the ma
     </tr>
     <tr>
       <td>DBR02</td>
-      <td>THE system SHOULD BE ABLE TO recognize the most frequented stations according to the number of times they are repeated in the different routes created FOR users.</td>
+      <td>THE system SHOULD BE ABLE TO recognize the most frequented stations according to the number of times they are repeated in the different routes created for users.</td>
     </tr>
     <tr>
       <td>DBR03</td>
