@@ -273,10 +273,10 @@ The optimal route from Station A to the destination point is displayed on the ma
 |------|-----------------------------|----------|
 | UR01 | THE system SHOULD DISPLAY a visible option TO select the language.  | Should |
 | UR02 | THE interface SHOULD ALLOW the user TO CHOOSE BETWEEN at least two options: English AND Spanish TO customize the user experience. | Should |
-| UR03 | IN future uses, THE system SHOULD STORE the language selection locally TO prevent the user FROM having TO reselect it. | Should |
-| UR04 | THE user interface SHOULD UPDATE immediately AFTER reloading TO display the texts IN the selected language. | Should |
-| UR05 | THE system SHOULD MAKE all visible interface elements (buttons, titles, menus, messages, etc.) available IN both English AND Spanish TO ensure consistency IN language switching. | Should |
-| UR06 | IF the user has not selected a language previously, THE system SHOULD DISPLAY a default language (e.g., Spanish) TO ensure a functional default experience. | Should |
+| UR03 | THE system SHOULD store the language selection locally to prevent the user from having to reselect it in future uses. | Should |
+| UR04 | THE user interface SHOULD update immediately or after reloading to display the texts in the selected language. | Should |
+| UR05 | The system SHOULD provide all visible interface elements (buttons, titles, menus, messages, etc.) WITH THE ABILITY TO be available in both English and Spanish to ensure consistency in language switching. | Should |
+| UR06 | IF the user has not selected a language previously,THEN THE system SHOULD display a default language (e.g., Spanish) to ensure a functional default experience. | Should |
 
 #### 3.3 Logical database requirements
 
@@ -290,32 +290,32 @@ The optimal route from Station A to the destination point is displayed on the ma
   <tbody>
     <tr>
       <td>DBR01</td>
-      <td>THE system SHOULD BE ABLE TO SAVE each station IN the route IN a database.</td>
+      <td>THE system SHOULD BE ABLE TO save each station on the route in a database.</td>
     </tr>
     <tr>
       <td>DBR02</td>
-      <td>THE system SHOULD BE ABLE TO RECOGNIZE the most frequented stations BASED ON the number OF times they are repeated IN the different routes created FOR users.</td>
+      <td>THE system SHOULD BE ABLE TO recognize the most frequented stations according to the number of times they are repeated in the different routes created FOR users.</td>
     </tr>
     <tr>
       <td>DBR03</td>
-      <td>THE system SHOULD BE ABLE TO STORE all trip records IN a database.</td>
+      <td>THE system SHOULD BE ABLE TO store all trip records in a database.</td>
     </tr>
     <tr>
       <td>DBR04</td>
-      <td>THE system SHOULD BE ABLE TO GROUP similar trips (same route) INTO a set TO analyze them collectively.</td>
+      <td>THE system SHOULD BE ABLE TO group similar trips (same route) to analyze them collectively.</td>
     </tr>
     <tr>
       <td>DBR05</td>
-      <td>THE system COULD STORE the routes entered BY the user IN a database TO keep a search history.
+      <td>THE system COULD store the routes entered by the user in a database to keep a search history.
 </td>
     </tr>
     <tr>
       <td>DBR06</td>
-      <td>THE system COULD RETRIEVE previously entered routes BY a user FROM the database TO allow later access.</td>
+      <td>THE system COULD retrieve previously entered routes for a user from the database to allow later access.</td>
     </tr>
     <tr>
       <td>DBR07</td>
-      <td>THE system COULD DISPLAY the last three routes entered BY the user TO provide quick access TO the most recent routes.</td>
+      <td>THE system COULD display the last three routes entered by the user to provide quick access to the most recent routes.</td>
     </tr>
   </tbody>
 </table>
