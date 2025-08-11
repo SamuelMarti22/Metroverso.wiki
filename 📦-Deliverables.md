@@ -227,45 +227,48 @@ The optimal route from Station A to the destination point is displayed on the ma
 
 | ID   | Requirement (exact wording) | Priority |
 |------|-----------------------------|----------|
-| FR01 | IF the user selects origin and destination points, THEN THE system SHALL PROVIDE the user WITH THE ABILITY TO visualize the selected points on the map. | Must |
-| FR02 | FR02 THE system SHALL PROVIDE the user WITH THE ABILITY TO view an interactive map of Medellín that is visible, navigable, and loads correctly.| Must |
-| FR03 | IF the destination point is not a metro system station,THEN THE system SHALL add the nearest station to the routing BETWEEN the origin AND destination points.  | Must |
-| FR04 | IF the user selects an origin point and a destination point, THEN THE system SHALL connect the corresponding nodes towards the destination point. | Must |
-| FR05 | IF a transfer is required when calculating the route BETWEEN the selected stations AND the transfer stations,THEN THE system SHALL display it to the user. | Must |
+| FR01 |  IF the user selects origin and destination points, THEN THE system SHALL PROVIDE the user WITH THE ABILITY TO visualize the selected points ON THE map. | Must |
+| FR02 | THE system SHALL PROVIDE the user WITH THE ABILITY TO view an interactive map of Medellín that is visible, navigable, and loads correctly.| Must |
+| FR03 | IF the destination point is not a metro system station,THEN THE system SHALL add the nearest station to the routing BETWEEN the origin AND destination points. 
+  | Must |
+| FR04 | IF the user selects an origin point and a destination point, THEN THE system SHALL connect the corresponding nodes towards the destination point.
+ | Must |
+| FR05 | IF a transfer is required when calculating the route BETWEEN the selected stations AND the transfer stations, THE system SHALL display it to the user. | Must |
 | FR06 | THE system SHALL identify the station in which the user must make the transfer. | Must |
 | FR07 | THE system SHALL PROVIDE the user WITH THE ABILITY TO access information on how to make the transfer in a clear and intuitive manner to guide them.| Must |
-| FR08 | IF selecting a route involves more than one transfer, THEN THE system SHALL display all transfer stations IN ORDER. | Must |
-| FR09 | THE system SHALL BE ABLE TO identify the user FROM GPS TO monitor real-time movement ON the map. | Must |
-| FR10 | THE system SHALL PROVIDE the user WITH THE ABILITY TO select one station from the three closest stations. | Must |
-| FR11 | THE system SHALL calculate the three nearest stations from the user's location. | Must |
-| FR12 | THE system SHALL validate that the added location is within the range defined ON the map. | Must |
+| FR08 | IF selecting a route involves more than one transfer, THEN THE system SHALL display all transfer stations in order. | Must |
+| FR09 | THE system SHALL BE ABLE TO identify the user using GPS to monitor real-time movement ON the map. | Must |
+| FR10 | THE system SHALL PROVIDE the user WITH THE ABILITY TO select one station out of THE three closest stations. | Must |
+| FR11 | THE system SHALL BE ABLE TO calculate the three nearest stations based on the user's location. | Must |
+| FR12 | THE system SHALL BE ABLE TO validate that the added location is within the range defined on the map. | Must |
 | FR13 | THE system SHALL notify the user IF AND ONLY IF the added location fails validation. | Must |
 | FR14 | THE system SHALL PROVIDE the user WITH THE ABILITY TO add the destination location. | Must |
-| FR15 | THE system SHALL identify a point ON the map FROM a user input in the form of coordinates. | Must |
-| FR16 | THE system SHALL display the stations and routes of the Medellín Metro system organized as interconnected nodes, ensuring their location accuracy IS within ±10 meters. | Must |
-| FR17 | THE system SHOULD visually represent connections and transfers between lines. | Should |
-| FR18 | IF THE system displays the subway map, THEN THE system SHOULD present all subway lines in different colors. | Should |
-| FR19 | IF the user accesses the search functionality, THEN THE system SHOULD PROVIDE the user WITH THE ABILITY TO input the name from a station and return matching station names FROM the internal database within 2 seconds. | Should |
-| FR20 | THE system SHOULD collect the times between stations from the nodes. | Should |
-| FR21 | THE system SHOULD calculate the total travel time from the collection of times BETWEEN the origin station AND the destination station. | Should |
-| FR22 | THE system SHOULD calculate the trip value from the selected service value. | Should |
-| FR23 | THE system SHOULD display the calculated value. | Should |
-| FR24 | THE system SHOULD capture the operating hours FROM the information contained IN the nodes. | Should |
-| FR25 | THE system SHOULD assess if the user will be able TO reach all stations BY comparing the estimated travel time WITH the current time. | Should |
-| FR26 |If the user unable to reach their destination when close to closing time, THEN THE system SHOULD display an alert notification.| Should |
-| FR27 | THE system SHOULD display the opening and closing times from the metro system stations. | Should |
-| FR28 | THE system SHOULD display TO the user the services offered by each station. | Should |
-| FR29 | IF the trip stats from a station, THEN THE system SHOULD BE ABLE TO record the exact time start TOWARDS the database.| Should |
-| FR30 | IF the user arrives at the destination station,THEN THE system SHOULD BE ABLE TO record the exact arrival time TOWARDS the database.| Should |
-| FR31 | THE system SHOULD BE ABLE TO GROUP similar trips (same route) INTO a journey set TO ANALYZE them collectively. | Should |
+| FR15 | THE system SHALL identify a point on the map by interpreting a user-provided input in the form of coordinates. | Must |
+| FR16 | THE system SHALL display the stations and routes of the Medellín Metro system organized as interconnected nodes, ensuring their location accuracy is within ±10 meters. | Must |
+| FR17 | THE system SHOULD BE ABLE TO visually represent connections and transfers between lines. | Should |
+| FR18 | IF the subway map is displayed, THEN THE system SHALL present all subway lines in different colors. | Should |
+| FR19 | IF the user accesses the search functionality, THEN THE system SHOULD PROVIDE the user WITH THE ABILITY TO input the name of a station and return matching station names from the internal database within 2 seconds. | Should |
+| FR20 | THE system SHOULD collect the times between stations using the nodes. | Should |
+| FR21 | THE system SHOULD calculate the total travel time based on the collection of times BETWEEN the origin station AND the destination station. | Should |
+| FR22 | THE system SHOULD BE ABLE TO calculate the trip value from the selected service value. | Should |
+| FR23 | THE system SHOULD BE ABLE TO display the calculated value. | Should |
+| FR24 | THE system SHOULD BE ABLE TO capture the operating hours from the information contained in the nodes. | Should |
+| FR25 | THE system SHOULD BE ABLE TO determine whether the user can reach all stations by comparing the estimated travel time with the current time. | Should |
+| FR26 |IF the user is unable to reach their destination near closing time, THEN the system SHALL display an alert notification to the user.| Should |
+| FR27 | THE system SHOULD BE ABLE TO display the opening and closing times from the metro system stations. | Should |
+| FR28 | THE system SHOULD BE ABLE TO display to the user the services offered by each station. | Should |
+| FR29 | THE system SHOULD BE ABLE TO automatically record the exact time when the trip starts at a station.| Should |
+| FR30 | IF the user arrives at the destination station,THEN THE system SHOULD BE ABLE TO record the exact arrival time.| Should |
+| FR31 | THE system SHOULD BE ABLE TO group similar trips (same route) as a journey set to analyze them collectively.
+ | Should |
 | FR32 | THE system SHOULD BE ABLE TO recognize the generated route. | Should |
-| FR33 | THE system COULD identify the available routes BETWEEN an origin station AND a destination station TO show all possible options TO the user. | Could |
-| FR34 | THE system COULD EVALUATE each route BY USING a weighting algorithm TO assess its suitability FROM different criteria. | Could |
-| FR35 | THE system COULD RECOMMEND the route WITH the fewest transfers BETWEEN the available options TO reduce the number OF line changes. | Could |
-| FR36 | THE system COULD recommend the route WITH the lowest estimated cost AMONG the alternatives TO optimize the user's expenses. | Could |
-| FR37 | THE system COULD RECOMMEND the route WITH the shortest estimated travel time TO reduce the total duration OF the journey. | Could |
-| FR38 | THE system COULD CALCULATE the remaining distance TO the destination station WHEN the user is moving TOWARDS the route TO determine proximity, WITH validation criteria UNDER 20 meters. | Could |
-| FR39 | THE system COULD SEND a proximity notification IF the distance IS LESS THAN 20 meters TO alert the user BEFORE arrival. | Could |
+| FR33 | THE system COULD identify the available routes BETWEEN an origin station AND a destination station to show all possible options to the user. | Could |
+| FR34 | THE system COULD evaluate each route using a weighting algorithm to assess its suitability from different criteria.| Could |
+| FR35 | THE system COULD recommend the route with the fewest transfers among the available options to minimize the number of line changes. | Could |
+| FR36 | THE system COULD recommend the route with the lowest estimated cost among the alternatives to optimize the user's expenses. | Could |
+| FR37 | THE system COULD recommend the route with the shortest estimated travel time to reduce the total duration from the journey. | Could |
+| FR38 | THE system COULD calculate the remaining distance to the destination station when the user is moving along the route. | Could |
+| FR39 | IF the distance is less than 20 meters, THEN the system COULD send a proximity notification to alert the user of arrival. | Could |
 
 
 #### 3.2 Usability requirements
