@@ -48,11 +48,11 @@
     </tr>
     <tr>
       <td>FR03</td>
-      <td>IF the destination point is not a metro system station,THEN THE system SHALL add the nearest station TO the routing BETWEEN the origin AND destination points.</td>
+      <td>IF the destination point is not a metro system station,THEN THE system SHALL add the nearest station to the routing BETWEEN the origin AND destination points.</td>
     </tr>
     <tr>
       <td>FR04</td>
-      <td>IF the user selects an origin point and a destination point, THEN THE system SHALL CONNECT the corresponding nodes towards the destination point.</td>
+      <td>IF the user selects an origin point and a destination point, THEN THE system SHALL connect the corresponding nodes towards the destination point.</td>
     </tr>
     <tr>
       <td>FR05</td>
@@ -68,23 +68,23 @@
     </tr>
     <tr>
       <td>FR08</td>
-      <td>IF selecting a route INVOLVES more than one transfer, THEN THE system SHALL display all transfer stations IN ORDER.</td>
+      <td>IF selecting a route involves more than one transfer, THEN THE system SHALL display all transfer stations in order.</td>
     </tr>
     <tr>
       <td>FR09</td>
-      <td>THE system SHALL BE ABLE TO identify the user FROM GPS TO monitor real-time movement ON the map.</td>
+      <td>THE system SHALL BE ABLE TO identify the user using GPS to monitor real-time movement ON the map.</td>
     </tr>
     <tr>
       <td>FR10</td>
-      <td>THE system SHALL PROVIDE the user WITH THE ABILITY TO select one station FROM the three closest stations.</td>
+      <td>THE system SHALL PROVIDE the user WITH THE ABILITY TO select one station out of THE three closest stations.</td>
     </tr>
     <tr>
       <td>FR11</td>
-      <td>THE system SHALL BE ABLE TO calculate the three nearest stations FROM the user's location.</td>
+      <td>THE system SHALL BE ABLE TO calculate the three nearest stations based on the user's location.</td>
     </tr>
     <tr>
       <td>FR12</td>
-      <td>THE system SHALL BE ABLE TO validate that the added location IS within the range defined ON the map.</td>
+      <td>THE system SHALL BE ABLE TO validate that the added location is within the range defined on the map.</td>
     </tr>
     <tr>
       <td>FR13</td>
@@ -96,11 +96,11 @@
     </tr>
     <tr>
       <td>FR15</td>
-      <td>THE system SHALL identify a point ON the map FROM a user input in the form of coordinates.</td>
+      <td>THE system SHALL identify a point on the map by interpreting a user-provided input in the form of coordinates.</td>
     </tr>
     <tr>
       <td>FR16</td>
-      <td>THE system SHALL display the stations AND routes of the Medellín Metro system organized AS interconnected nodes, ensuring their location accuracy IS within ±10 meters.</td>
+      <td>THE system SHALL display the stations and routes of the Medellín Metro system organized as interconnected nodes, ensuring their location accuracy is within ±10 meters.</td>
     </tr>
   </tbody>
 </table>
@@ -118,27 +118,27 @@
   <tbody>
     <tr>
       <td>FR17</td>
-      <td>THE system SHOULD BE ABLE TO visually represent connections AND transfers BETWEEN lines.</td>
+      <td>THE system SHOULD BE ABLE TO visually represent connections and transfers between lines.</td>
     </tr>
     <tr>
       <td>FR18</td>
-      <td>WHEN THE system displays the subway map, THEN THE system SHOULD present all subway lines IN different colors.</td>
+      <td>IF the subway map is displayed, THEN THE system SHALL present all subway lines in different colors.</td>
     </tr>
     <tr>
       <td>FR19</td>
-      <td>IF the user accesses the search functionality, THEN THE system SHOULD PROVIDE the user WITH THE ABILITY TO input the name FROM a station AND return matching station names FROM the internal database WITHIN 2 seconds.</td>
+      <td>IF the user accesses the search functionality, THEN THE system SHOULD PROVIDE the user WITH THE ABILITY TO input the name of a station and return matching station names from the internal database within 2 seconds.</td>
     </tr>
     <tr>
       <td>FR20</td>
-      <td>THE system SHOULD collect the times BETWEEN stations FROM the nodes.</td>
+      <td>THE system SHOULD collect the times between stations using the nodes.</td>
     </tr>
     <tr>
       <td>FR21</td>
-      <td>THE system SHOULD calculate the total travel time FROM the collection of times BETWEEN the origin station AND the destination station.</td>
+      <td>THE system SHOULD calculate the total travel time based on the collection of times BETWEEN the origin station AND the destination station.</td>
     </tr>
     <tr>
       <td>FR22</td>
-      <td>THE system SHOULD BE ABLE TO calculate the trip value FROM the selected service value.</td>
+      <td>THE system SHOULD BE ABLE TO calculate the trip value from the selected service value.</td>
     </tr>
     <tr>
       <td>FR23</td>
@@ -146,35 +146,35 @@
     </tr>
     <tr>
       <td>FR24</td>
-      <td>THE system SHOULD BE ABLE TO capture the operating hours FROM the information contained IN the nodes.</td>
+      <td>THE system SHOULD BE ABLE TO capture the operating hours from the information contained in the nodes.</td>
     </tr>
     <tr>
       <td>FR25</td>
-      <td>THE system SHOULD BE ABLE TO assess IF the user will be able TO reach all stations BY comparing the estimated travel time WITH the current time.</td>
+      <td>THE system SHOULD BE ABLE TO determine whether the user can reach all stations by comparing the estimated travel time with the current time.</td>
     </tr>
     <tr>
       <td>FR26</td>
-      <td>THE system SHOULD BE ABLE TO display an alert notification TO the user IF they are unable TO reach their destination WHEN close TO closing time.</td>
+      <td>IF the user is unable to reach their destination near closing time, THEN the system SHALL display an alert notification to the user.</td>
     </tr>
     <tr>
       <td>FR27</td>
-      <td>THE system SHOULD BE ABLE TO display the opening AND closing times FROM the metro system stations.</td>
+      <td>THE system SHOULD BE ABLE TO display the opening and closing times from the metro system stations.</td>
     </tr>
     <tr>
       <td>FR28</td>
-      <td>THE system SHOULD BE ABLE TO display TO the user the services offered BY each station.</td>
+      <td>THE system SHOULD BE ABLE TO display to the user the services offered by each station.</td>
     </tr>
     <tr>
       <td>FR29</td>
-      <td>THE system SHOULD BE ABLE TO automatically record the exact time WHEN the trip starts FROM a station.</td>
+      <td>THE system SHOULD BE ABLE TO automatically record the exact time when the trip starts at a station.</td>
     </tr>
     <tr>
       <td>FR30</td>
-      <td>WHEN the user arrives AT the destination station, THE system SHOULD BE ABLE TO record the exact arrival time.</td>
+      <td>IF the user arrives at the destination station,THEN THE system SHOULD BE ABLE TO record the exact arrival time.</td>
     </tr>
     <tr>
       <td>FR31</td>
-      <td>THE system SHOULD BE ABLE TO group similar trips (same route) AS a journey set TO analyze them collectively.</td>
+      <td>THE system SHOULD BE ABLE TO group similar trips (same route) as a journey set to analyze them collectively.</td>
     </tr>
     <tr>
       <td>FR32</td>
@@ -236,7 +236,7 @@
   <tbody>
     <tr>
       <td>FR33</td>
-      <td>THE system COULD identify the available routes BETWEEN an origin station AND a destination station TO show all possible options TO the user.</td>
+      <td>THE system COULD identify the available routes BETWEEN an origin station AND a destination station to show all possible options to the user.</td>
     </tr>
     <tr>
       <td>FR34</td>
