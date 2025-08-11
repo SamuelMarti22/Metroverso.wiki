@@ -229,10 +229,8 @@ The optimal route from Station A to the destination point is displayed on the ma
 |------|-----------------------------|----------|
 | FR01 |  IF the user selects origin and destination points, THEN THE system SHALL PROVIDE the user WITH THE ABILITY TO visualize the selected points ON THE map. | Must |
 | FR02 | THE system SHALL PROVIDE the user WITH THE ABILITY TO view an interactive map of Medellín that is visible, navigable, and loads correctly.| Must |
-| FR03 | IF the destination point is not a metro system station,THEN THE system SHALL add the nearest station to the routing BETWEEN the origin AND destination points. 
-  | Must |
-| FR04 | IF the user selects an origin point and a destination point, THEN THE system SHALL connect the corresponding nodes towards the destination point.
- | Must |
+| FR03 | IF the destination point is not a metro system station,THEN THE system SHALL add the nearest station to the routing BETWEEN the origin AND destination points. | Must |
+| FR04 | IF the user selects an origin point and a destination point, THEN THE system SHALL connect the corresponding nodes towards the destination point.| Must |
 | FR05 | IF a transfer is required when calculating the route BETWEEN the selected stations AND the transfer stations, THE system SHALL display it to the user. | Must |
 | FR06 | THE system SHALL identify the station in which the user must make the transfer. | Must |
 | FR07 | THE system SHALL PROVIDE the user WITH THE ABILITY TO access information on how to make the transfer in a clear and intuitive manner to guide them.| Must |
@@ -259,8 +257,7 @@ The optimal route from Station A to the destination point is displayed on the ma
 | FR28 | THE system SHOULD BE ABLE TO display to the user the services offered by each station. | Should |
 | FR29 | THE system SHOULD BE ABLE TO automatically record the exact time when the trip starts at a station.| Should |
 | FR30 | IF the user arrives at the destination station,THEN THE system SHOULD BE ABLE TO record the exact arrival time.| Should |
-| FR31 | THE system SHOULD BE ABLE TO group similar trips (same route) as a journey set to analyze them collectively.
- | Should |
+| FR31 | THE system SHOULD BE ABLE TO group similar trips (same route) as a journey set to analyze them collectively.| Should |
 | FR32 | THE system SHOULD BE ABLE TO recognize the generated route. | Should |
 | FR33 | THE system COULD identify the available routes BETWEEN an origin station AND a destination station to show all possible options to the user. | Could |
 | FR34 | THE system COULD evaluate each route using a weighting algorithm to assess its suitability from different criteria.| Could |
