@@ -190,35 +190,35 @@
     </tr>
     <tr>
       <td>UR03</td>
-      <td>THE system SHOULD store the language selection locally TO prevent the user FROM having TO reselect it IN future uses.</td>
+      <td>THE system SHOULD store the language selection locally to prevent the user from having to reselect it in future uses.</td>
     </tr>
     <tr>
       <td>UR04</td>
-      <td>THE user interface SHOULD update immediately OR after reloading TO display the texts IN the selected language.</td>
+      <td>THE user interface SHOULD update immediately or after reloading to display the texts in the selected language.</td>
     </tr>
     <tr>
       <td>UR05</td>
-      <td>ALL visible interface elements (buttons, titles, menus, messages, etc.) SHOULD be available IN both English AND Spanish TO ensure consistency IN language switching.</td>
+      <td>The system SHOULD provide all visible interface elements (buttons, titles, menus, messages, etc.) WITH THE ABILITY TO be available in both English and Spanish to ensure consistency in language switching.</td>
     </tr>
     <tr>
       <td>UR06</td>
-      <td>IF the user has not selected a language previously, THE system SHOULD display a default language (e.g., Spanish) TO ensure a functional default experience.</td>
+      <td>IF the user has not selected a language previously,THEN THE system SHOULD display a default language (e.g., Spanish) to ensure a functional default experience.</td>
     </tr>
     <tr>
       <td>DBR01</td>
-      <td>THE system SHOULD BE ABLE TO save each station ON the route IN a database.</td>
+      <td>THE system SHOULD BE ABLE TO save each station on the route in a database.</td>
     </tr>
     <tr>
       <td>DBR02</td>
-      <td>THE system SHOULD BE ABLE TO recognize the most frequented stations ACCORDING TO the number FROM times they are repeated IN the different routes created FOR users.</td>
+      <td>THE system SHOULD BE ABLE TO recognize the most frequented stations according to the number of times they are repeated in the different routes created for users.</td>
     </tr>
     <tr>
       <td>DBR03</td>
-      <td>THE system SHOULD BE ABLE TO store all trip records IN a database.</td>
+      <td>THE system SHOULD BE ABLE TO store all trip records in a database.</td>
     </tr>
     <tr>
       <td>DBR04</td>
-      <td>THE system SHOULD BE ABLE TO group similar trips (same route) TO analyze them collectively.</td>
+      <td>THE system SHOULD BE ABLE TO group similar trips (same route) to analyze them collectively.</td>
     </tr>
   </tbody>
 </table>
