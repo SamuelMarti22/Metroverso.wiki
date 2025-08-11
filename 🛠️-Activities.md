@@ -240,40 +240,40 @@
     </tr>
     <tr>
       <td>FR34</td>
-      <td>THE system COULD evaluate each route USING a weighting algorithm TO assess its suitability FROM different criteria.</td>
+      <td>THE system COULD evaluate each route using a weighting algorithm to assess its suitability from different criteria.</td>
     </tr>
     <tr>
       <td>FR35</td>
-      <td>THE system COULD recommend the route WITH the fewest transfers AMONG the available options TO reduce the number FROM line changes.</td>
+      <td>THE system COULD recommend the route with the fewest transfers among the available options to minimize the number of line changes.</td>
     </tr>
     <tr>
       <td>FR36</td>
-      <td>THE system COULD recommend the route WITH the lowest estimated cost AMONG the alternatives TO optimize the user's expenses.
+      <td>THE system COULD recommend the route with the lowest estimated cost among the alternatives to optimize the user's expenses.
 </td>
     </tr>
     <tr>
       <td>FR37</td>
-      <td>THE system COULD recommend the route WITH the shortest estimated travel time TO reduce the total duration FROM the journey.</td>
+      <td>THE system COULD recommend the route with the shortest estimated travel time to reduce the total duration from the journey.</td>
     </tr>
     <tr>
       <td>FR38</td>
-      <td>THE system COULD calculate the remaining distance TO the destination station WHEN the user is moving ALONG the route TO determine proximity UNDER 20 meters.</td>
+      <td>THE system COULD calculate the remaining distance to the destination station when the user is moving along the route.</td>
     </tr>
     <tr>
       <td>FR39</td>
-      <td>THE system COULD send a proximity notification IF the distance IS LESS THAN 20 meters TO alert the user FROM arrival.</td>
+      <td>IF the distance is less than 20 meters, THEN the system COULD send a proximity notification to alert the user of arrival.</td>
     </tr>
     <tr>
       <td>DBR05</td>
-      <td>THE system COULD store the routes entered BY the user IN a database TO keep a search history.</td>
+      <td>THE system COULD store the routes entered by the user in a database to keep a search history.</td>
     </tr>
     <tr>
       <td>DBR06</td>
-      <td>THE system COULD retrieve previously entered routes FOR a user FROM the database TO allow later access.</td>
+      <td>THE system COULD retrieve previously entered routes for a user from the database to allow later access.</td>
     </tr>
     <tr>
       <td>DBR07</td>
-      <td>THE system COULD display the last three routes entered BY the user TO provide quick access TO the most recent routes.</td>
+      <td>THE system COULD display the last three routes entered by the user to provide quick access to the most recent routes.</td>
     </tr>
   </tbody>
 </table>
