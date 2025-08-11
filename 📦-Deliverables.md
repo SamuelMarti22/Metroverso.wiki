@@ -257,8 +257,8 @@ The optimal route from Station A to the destination point is displayed on the ma
 | FR28 | THE system SHOULD display to the user the services offered by each station. | Should |
 | FR29 | THE system SHOULD BE ABLE TO record the exact time when the trip starts at a station TOWARDS the database.| Should |
 | FR30 | IF the user arrives at the destination station,THEN THE system SHOULD BE ABLE TO record the exact arrival time TOWARDS the database.| Should |
-| FR31 | THE system SHOULD BE ABLE TO group similar trips (same route) as a journey set to analyze them collectively.| Should |
-| FR32 | THE system SHOULD BE ABLE TO recognize the generated route. | Should |
+| FR31 | THE system SHOULD group similar trips (same route) as a journey set to analyze them collectively.| Should |
+| FR32 | THE system SHOULD recognize the generated route. | Should |
 | FR33 | THE system COULD identify the available routes BETWEEN an origin station AND a destination station to show all possible options to the user. | Could |
 | FR34 | THE system COULD evaluate each route using a weighting algorithm to assess its suitability from different criteria.| Could |
 | FR35 | THE system COULD recommend the route with the fewest transfers among the available options to minimize the number of line changes. | Could |
@@ -271,8 +271,8 @@ The optimal route from Station A to the destination point is displayed on the ma
 #### 3.2 Usability requirements
 | ID   | Requirement (exact wording) | Priority |
 |------|-----------------------------|----------|
-| UR01 | THE system SHOULD DISPLAY a visible option TO select the language.  | Should |
-| UR02 | THE interface SHOULD ALLOW the user TO CHOOSE BETWEEN at least two options: English AND Spanish TO customize the user experience. | Should |
+| UR01 | THE system SHOULD display a visible option to select the language.  | Should |
+| UR02 | THE interface SHOULD allow the user to choose BETWEEN at least two options: English AND Spanish to customize the user experience. | Should |
 | UR03 | THE system SHOULD store the language selection locally to prevent the user from having to reselect it in future uses. | Should |
 | UR04 | THE user interface SHOULD update immediately or after reloading to display the texts in the selected language. | Should |
 | UR05 | The system SHOULD provide all visible interface elements (buttons, titles, menus, messages, etc.) WITH THE ABILITY TO be available in both English and Spanish to ensure consistency in language switching. | Should |
@@ -290,28 +290,28 @@ The optimal route from Station A to the destination point is displayed on the ma
   <tbody>
     <tr>
       <td>DBR01</td>
-      <td>THE system SHOULD BE ABLE TO save each station on the route in a database.</td>
+      <td>THE system SHOULD BE ABLE TO save each station on the route TOWARDS a database.</td>
     </tr>
     <tr>
       <td>DBR02</td>
-      <td>THE system SHOULD BE ABLE TO recognize the most frequented stations according to the number of times they are repeated in the different routes created for users.</td>
+      <td>THE system SHOULD recognize the most frequented stations according to the number of times they are repeated in the different routes created for users.</td>
     </tr>
     <tr>
       <td>DBR03</td>
-      <td>THE system SHOULD BE ABLE TO store all trip records in a database.</td>
+      <td>THE system SHOULD BE ABLE TO store all trip records TOWARDS a database.</td>
     </tr>
     <tr>
       <td>DBR04</td>
-      <td>THE system SHOULD BE ABLE TO group similar trips (same route) to analyze them collectively.</td>
+      <td>THE system SHOULD group similar trips (same route) to analyze them collectively.</td>
     </tr>
     <tr>
       <td>DBR05</td>
-      <td>THE system COULD store the routes entered by the user in a database to keep a search history.
+      <td>THE system COULD BE ABLE TO store the routes entered by the user TOWARDS a database to keep a search history.
 </td>
     </tr>
     <tr>
       <td>DBR06</td>
-      <td>THE system COULD retrieve previously entered routes for a user from the database to allow later access.</td>
+      <td>THE system COULD BE ABLE TO retrieve previously entered routes for a user FROM the database to allow later access.</td>
     </tr>
     <tr>
       <td>DBR07</td>
@@ -334,32 +334,32 @@ The optimal route from Station A to the destination point is displayed on the ma
   <tbody>
     <tr>
       <td>DC-01</td>
-      <td>THE website SHALL USE Mapbox as the only basemap provider, WITH validation criteria of a maximum of 50,000 map loads per month in the free plan.</td>
+      <td>THE website SHALL use Mapbox as the only basemap provider, WITH validation criteria of a maximum of 50,000 map loads per month in the free plan.</td>
       <td>Implement API key security, monitor map load usage via Mapbox dashboard, set usage alerts.</td>
     </tr>
     <tr>
       <td>DC-02</td>
-      <td>Turf.js version 3.2.x SHALL BE USED TO provide required functions that are not available in other versions.</td>
+      <td>Turf.js version 3.2.x SHALL provide required functions that are not available in other versions.</td>
       <td>Lock version in package.json; verify compatibility with Mapbox GL JS.</td>
     </tr>
     <tr>
       <td>DC-03</td>
-      <td>WHEN the deployment location is defined, THE project SHALL BE DEPLOYED from Colombia to a server, WITH the Django (PostgreSQL) database hosted on the same server TO reduce latency.</td>
+      <td>AFTER the deployment location is defined, THE project SHALL be deployed from Colombia to a server, with the Django (PostgreSQL) database hosted on the same server to reduce latency.</td>
       <td>Consider hosting on a local Colombian provider or edge location; ensure server is optimized for PostgreSQL.</td>
     </tr>
     <tr>
       <td>DC-04</td>
-      <td>Precise location data SHALL NOT BE STORED except WHEN required for routing; all data SHALL BE anonymized and deleted WITH validation criteria of a maximum of 30 days.</td>
+      <td>IF precise location data is required for routing,THEN THE system SHALL STORE it</td>
       <td>Implement data retention policies; use anonymization techniques; schedule automatic deletion jobs.</td>
     </tr>
     <tr>
       <td>DC-05</td>
-      <td>WHEN connectivity is lost, THE website SHALL OPERATE offline BY storing the last route and station data IN local storage AND syncing WHEN connectivity is restored.</td>
+      <td>IF connectivity is lost, THEN THE website SHALL operate offline by storing the last route and station data in local storage and syncing when connectivity is restored.</td>
       <td>Use IndexedDB or LocalStorage; implement service workers for offline mode.</td>
     </tr>
     <tr>
       <td>DC-06</td>
-      <td>FOR all supported devices, THE website SHALL BE fully usable ON both mobile devices AND desktop computers WITH optimal performance ON both.</td>
+      <td>THE website SHALL be fully usable on both mobile devices and desktop computers with optimal performance on both.</td>
       <td>Apply responsive design; test on multiple devices; ensure performance optimization.</td>
     </tr>
   </tbody>
