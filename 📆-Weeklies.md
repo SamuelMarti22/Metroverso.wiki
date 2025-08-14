@@ -47,7 +47,7 @@ In the meeting, the final points for the presentation of the first delivery were
 |----------------------------------|----------------------------------------|----------------------------------------|---------------------------------------|
 | **David Gutierrez Leal**         |       I completed the development of the feature that guides users on how to correctly perform a station transfer and updated the style of the route presentation.                                |          I haven’t encountered any difficulties this week.           | This week, I was assigned the role of Scrum Master. I plan to continue following the best practices established by our previous Scrum Master and to further research the responsibilities of this role so I can provide the greatest possible value to the team.  |
 | **Johan Samuel Rico Nivia**      |  |  | |
-| **Laura Andrea Castrillón Fajardo** |  | | |
+| **Laura Andrea Castrillón Fajardo** |I finished the features defined for this sprint and we combined the features done by the team, first in test and then in the main branch.  |Because we used a bad practice for the separation of branches/jobs doing the merge we had conflicts. |For this week we plan the development of the next sprint. |
 | **Laura Restrepo Berrio**        |  |  | |
 | **Samuel Martínez Arteaga**      |  |  | |
 
