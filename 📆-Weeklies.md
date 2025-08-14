@@ -45,7 +45,7 @@ In the meeting, the final points for the presentation of the first delivery were
 
 | Member                           | What work did you complete last week? | Are you facing any problems or issues? | What have you planned for this week? |
 |----------------------------------|----------------------------------------|----------------------------------------|---------------------------------------|
-| **David Gutierrez Leal**         |       I completed the development of the feature that guides users on how to correctly perform a station transfer and updated the style of the route presentation.                                |          I haven’t encountered any difficulties this week.           |   |
+| **David Gutierrez Leal**         |       I completed the development of the feature that guides users on how to correctly perform a station transfer and updated the style of the route presentation.                                |          I haven’t encountered any difficulties this week.           | This week, I was assigned the role of Scrum Master. I plan to continue following the best practices established by our previous Scrum Master and to further research the responsibilities of this role so I can provide the greatest possible value to the team.  |
 | **Johan Samuel Rico Nivia**      |  |  | |
 | **Laura Andrea Castrillón Fajardo** |  | | |
 | **Laura Restrepo Berrio**        |  |  | |
