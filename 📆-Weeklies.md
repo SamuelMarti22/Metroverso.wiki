@@ -45,7 +45,7 @@ In the meeting, the final points for the presentation of the first delivery were
 
 | Member                           | What work did you complete last week? | Are you facing any problems or issues? | What have you planned for this week? |
 |----------------------------------|----------------------------------------|----------------------------------------|---------------------------------------|
-| **David Gutierrez Leal**         |                                       |                     |   |
+| **David Gutierrez Leal**         |       I completed the development of the feature that guides users on how to correctly perform a station transfer and updated the style of the route presentation.                                |          I haven’t encountered any difficulties this week.           |   |
 | **Johan Samuel Rico Nivia**      |  |  | |
 | **Laura Andrea Castrillón Fajardo** |  | | |
 | **Laura Restrepo Berrio**        |  |  | |
