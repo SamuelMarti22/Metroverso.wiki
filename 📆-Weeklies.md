@@ -38,4 +38,18 @@ The team also reviewed the progress on Delivery 1, which is scheduled to be revi
 | **Samuel Martínez Arteaga**      |I finished most of my assigned requirements, moving them to the testing phase, and worked quite a bit on the delivery.|This week I didn't have any major difficulties.|This week I plan to definitively implement the functionalities to the main, so that they are 100% in the project. In addition, I plan to start and make significant progress on my last functionality.|
 
 
+## Weekly 3: 05 Agu 2025
+During the team's weekly meeting, each member presented and explained the functionalities they have been developing, in order to discuss how to integrate them and address any issues encountered, with the goal of solving them collaboratively.
+
+The team also reviewed the progress on Delivery 1, which is scheduled to be reviewed by the monitor on Wednesday.
+
+| Member                           | What work did you complete last week? | Are you facing any problems or issues? | What have you planned for this week? |
+|----------------------------------|----------------------------------------|----------------------------------------|---------------------------------------|
+| **David Gutierrez Leal**         |                                       |                     |   |
+| **Johan Samuel Rico Nivia**      |  |  | |
+| **Laura Andrea Castrillón Fajardo** |  | | |
+| **Laura Restrepo Berrio**        |  |  | |
+| **Samuel Martínez Arteaga**      |  |  | |
+
+
 
