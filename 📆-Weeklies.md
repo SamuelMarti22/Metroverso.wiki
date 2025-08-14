@@ -41,7 +41,7 @@ The team also reviewed the progress on Delivery 1, which is scheduled to be revi
 ## Weekly 4: 13 Agu 2025
 In the meeting, the final points for the presentation of the first delivery were reviewed, the division of the presentation was defined, and the decision on the new Scrum Master was made.
 
-The team also reviewed the progress on Delivery 1, which is scheduled to be reviewed by the monitor on Wednesday.
+
 
 | Member                           | What work did you complete last week? | Are you facing any problems or issues? | What have you planned for this week? |
 |----------------------------------|----------------------------------------|----------------------------------------|---------------------------------------|
