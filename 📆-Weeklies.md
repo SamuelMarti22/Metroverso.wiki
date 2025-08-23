@@ -58,7 +58,7 @@ In this weekly meeting, we reviewed the requirements we had in order to select t
 
 | Member  | What have you planned for this week?             |
 |---------|--------------------------------------------------|
-| **David Gutierrez Leal** |                                                |
+| **David Gutierrez Leal** |                This week, I plan to start reviewing and working on the requirements assigned to me for this sprint, as well as taking an initial look at Deliverable 2.                                |
 | **Johan Samuel Rico Nivia**  | I plan to start implementing the language configuration features and work on organizing the code developed so far.                                                |
 | **Laura Andrea Castrillón Fajardo** | After defining the requirements for this sprint, I will begin to implement them, prioritizing the one that was left unfinished in the last sprint (Visualization of the connection of source and destination nodes)     |
 | **Laura Restrepo Berrio** |   |
