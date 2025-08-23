@@ -60,7 +60,7 @@ In this weekly meeting, we reviewed the requirements we had in order to select t
 |---------|--------------------------------------------------|
 | **David Gutierrez Leal** |                                                |
 | **Johan Samuel Rico Nivia**  |                                                |
-| **Laura Andrea Castrillón Fajardo** |      |
+| **Laura Andrea Castrillón Fajardo** | After defining the requirements for this sprint, I will begin to implement them, prioritizing the one that was left unfinished in the last sprint (Visualization of the connection of source and destination nodes)     |
 | **Laura Restrepo Berrio** |   |
 | **Samuel Martínez Arteaga** |  |
 
