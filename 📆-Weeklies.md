@@ -62,7 +62,7 @@ In this weekly meeting, we reviewed the requirements we had in order to select t
 | **Johan Samuel Rico Nivia**  |                                                |
 | **Laura Andrea Castrillón Fajardo** | After defining the requirements for this sprint, I will begin to implement them, prioritizing the one that was left unfinished in the last sprint (Visualization of the connection of source and destination nodes)     |
 | **Laura Restrepo Berrio** |   |
-| **Samuel Martínez Arteaga** |  |
+| **Samuel Martínez Arteaga** |After defining the requirements that each of us will develop in the sprint, and having done a little reflection on things to change, I will begin to implement my new functionalities, improving the route weights, taking into account time and not distance (because different transports have different speeds).|
 
 
 
