@@ -56,13 +56,13 @@ In this weekly meeting, we reviewed the requirements we had in order to select t
 
 
 
-| Member                           | What work did you complete last week? | Are you facing any problems or issues? | What have you planned for this week? |
-|----------------------------------|----------------------------------------|----------------------------------------|---------------------------------------|
-| **David Gutierrez Leal**         |                                      |                     |   |
-| **Johan Samuel Rico Nivia**      |  |  |  |
-| **Laura Andrea Castrillón Fajardo** |  | |
-| **Laura Restrepo Berrio**        |  |  |   |
-| **Samuel Martínez Arteaga**      |  |  | |
+| Member  | What have you planned for this week?             |
+|---------|--------------------------------------------------|
+| **David Gutierrez Leal** |                                                |
+| **Johan Samuel Rico Nivia**  |                                                |
+| **Laura Andrea Castrillón Fajardo** |      |
+| **Laura Restrepo Berrio** |   |
+| **Samuel Martínez Arteaga** |  |
 
 
 
