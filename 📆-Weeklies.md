@@ -51,5 +51,18 @@ In the meeting, the final points for the presentation of the first delivery were
 | **Laura Restrepo Berrio**        | I completed the implementation of the functions assigned to me and improved the CSS to enhance the interface’s appearance and consistency. I also supported the integration process with the main branch to ensure everything worked smoothly. | I did not encounter significant problems |  Continue with the development of new functionalities for the next sprint, maintain regular integration with the main branch, and collaborate closely with the team to ensure a smooth workflow |
 | **Samuel Martínez Arteaga**      | This week I finished the routing process and the input of the start location and end location via a button. | The most complicated part this week was the transfers, fixing them at low level, but I managed to overcome that difficulty. | For next week we are going, as a team, to define the objectives and requirements to develop during the next sprint.|
 
+## Weekly 5: 22 Agu 2025
+In this weekly meeting, we reviewed the requirements we had in order to select those that we are going to develop for Sprint 2. Likewise, the corresponding requirements were assigned to each team member, and we also took a quick look at the content of Deliverable 2.
+
+
+
+| Member                           | What work did you complete last week? | Are you facing any problems or issues? | What have you planned for this week? |
+|----------------------------------|----------------------------------------|----------------------------------------|---------------------------------------|
+| **David Gutierrez Leal**         |                                      |                     |   |
+| **Johan Samuel Rico Nivia**      |  |  |  |
+| **Laura Andrea Castrillón Fajardo** |  | |
+| **Laura Restrepo Berrio**        |  |  |   |
+| **Samuel Martínez Arteaga**      |  |  | |
+
 
 
