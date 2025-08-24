@@ -61,7 +61,7 @@ In this weekly meeting, we reviewed the requirements we had in order to select t
 | **David Gutierrez Leal** |                This week, I plan to start reviewing and working on the requirements assigned to me for this sprint, as well as taking an initial look at Deliverable 2.                                |
 | **Johan Samuel Rico Nivia**  | I plan to start implementing the language configuration features and work on organizing the code developed so far.                                                |
 | **Laura Andrea Castrillón Fajardo** | After defining the requirements for this sprint, I will begin to implement them, prioritizing the one that was left unfinished in the last sprint (Visualization of the connection of source and destination nodes)     |
-| **Laura Restrepo Berrio** |   |
+| **Laura Restrepo Berrio** | This week, I plan to continue working on the implementation of the functionalities assigned to me for this sprint. I will also focus on improving the interface design and ensuring that my contributions are regularly integrated into the main branch to avoid delays or conflicts.  |
 | **Samuel Martínez Arteaga** |After defining the requirements that each of us will develop in the sprint, and having done a little reflection on things to change, I will begin to implement my new functionalities, improving the route weights, taking into account time and not distance (because different transports have different speeds).|
 
 
