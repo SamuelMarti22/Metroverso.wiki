@@ -257,15 +257,14 @@ The optimal route from Station A to the destination point is displayed on the ma
 | FR28 | THE system SHOULD display to the user the services offered by each station. | Should |
 | FR29 | THE system SHOULD BE ABLE TO record the exact time when the trip starts at a station TOWARDS the database.| Should |
 | FR30 | IF the user arrives at the destination station,THEN THE system SHOULD BE ABLE TO record the exact arrival time TOWARDS the database.| Should |
-| FR31 | THE system SHOULD group similar trips (same route) as a journey set to analyze them collectively.| Should |
-| FR32 | THE system SHOULD recognize the generated route. | Should |
-| FR33 | THE system COULD identify the available routes BETWEEN an origin station AND a destination station to show all possible options to the user. | Could |
-| FR34 | THE system COULD evaluate each route using a weighting algorithm to assess its suitability from different criteria.| Could |
-| FR35 | THE system COULD recommend the route with the fewest transfers among the available options to minimize the number of line changes. | Could |
-| FR36 | THE system COULD recommend the route with the lowest estimated cost among the alternatives to optimize the user's expenses. | Could |
-| FR37 | THE system COULD recommend the route with the shortest estimated travel time to reduce the total duration from the journey. | Could |
-| FR38 | THE system COULD calculate the remaining distance to the destination station when the user is moving along the route. | Could |
-| FR39 | IF the distance is less than 20 meters, THEN the system COULD send a proximity notification to alert the user of arrival. | Could |
+| FR31 | THE system SHOULD recognize the generated route. | Should |
+| FR32 | THE system COULD identify the available routes BETWEEN an origin station AND a destination station to show all possible options to the user. | Could |
+| FR33 | THE system COULD evaluate each route using a weighting algorithm to assess its suitability from different criteria.| Could |
+| FR34 | THE system COULD recommend the route with the fewest transfers among the available options to minimize the number of line changes. | Could |
+| FR35 | THE system COULD recommend the route with the lowest estimated cost among the alternatives to optimize the user's expenses. | Could |
+| FR36 | THE system COULD recommend the route with the shortest estimated travel time to reduce the total duration from the journey. | Could |
+| FR37 | THE system COULD calculate the remaining distance to the destination station when the user is moving along the route. | Could |
+| FR38 | IF the distance is less than 20 meters, THEN the system COULD send a proximity notification to alert the user of arrival. | Could |
 
 
 #### 3.2 Usability requirements
