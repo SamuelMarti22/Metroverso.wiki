@@ -65,7 +65,7 @@ In this weekly meeting, we reviewed the requirements we had in order to select t
 | **Samuel Martínez Arteaga**       | We successfully completed the delivery of Sprint 1.  | I did not have any issues.   |  After defining the requirements that each of us will develop in the sprint, and having done a little reflection on things to change, I will begin to implement my new functionalities, improving the route weights, taking into account time and not distance (because different transports have different speeds).
 
 ## Weekly 6: 29 Agu 2025
-.
+During this week, the prioritized requirements for the sprint were reorganized. A first version of the architecture diagrams (physical, component, and data model) was developed. Additionally, the decision was made to partition the existing application in the project into several applications to improve maintainability and scalability.
 
 
 
