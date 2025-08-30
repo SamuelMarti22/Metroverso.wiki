@@ -282,7 +282,7 @@
 
 
 
-### Components (in proccess)
+### Components 
 
 
 
@@ -295,6 +295,6 @@
 
 
 
-### Data (in proccess)
+### Data 
 
 <img width="881" height="492" alt="image" src="https://github.com/user-attachments/assets/0a7d7953-552c-4e66-a21a-846080a909a1" />
