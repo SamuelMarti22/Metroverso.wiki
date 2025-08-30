@@ -343,3 +343,5 @@ UR05: Proveer todos los elementos de la interfaz (botones, títulos, menús, men
 UR06: Mostrar un idioma predeterminado si el usuario no ha hecho una selección previa.
 
 ### Data (in proccess)
+
+<img width="881" height="492" alt="image" src="https://github.com/user-attachments/assets/0a7d7953-552c-4e66-a21a-846080a909a1" />
