@@ -288,11 +288,7 @@
 
 Components (it needs to be mounted on the chart)
 
-<img width="558" height="443" alt="image" src="https://github.com/user-attachments/assets/6f92f272-5b2b-44bc-95e1-2e3398381725" />
-
-<img width="558" height="443" alt="image" src="https://github.com/user-attachments/assets/145ae89c-2e10-4d12-8e72-30f4e12109e1" />
-
-<img width="556" height="566" alt="image" src="https://github.com/user-attachments/assets/8e3e0a92-8ab6-4f47-96d0-c93bcbc284b5" />
+<img width="1647" height="1063" alt="image" src="https://github.com/user-attachments/assets/0ca2ce7c-a3d8-4cd6-8138-0804b9a527dc" />
 
 
 ### Data (in proccess)
