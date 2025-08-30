@@ -64,5 +64,18 @@ In this weekly meeting, we reviewed the requirements we had in order to select t
 | **Laura Restrepo Berrio**         | We successfully completed the delivery of Sprint 1. |         No major issues.                      |   This week, I plan to continue working on the implementation of the functionalities assigned to me for this sprint. I will also focus on improving the interface design and ensuring that my contributions are regularly integrated into the main branch to avoid delays or conflicts.                                                    |
 | **Samuel Martínez Arteaga**       | We successfully completed the delivery of Sprint 1.  | I did not have any issues.   |  After defining the requirements that each of us will develop in the sprint, and having done a little reflection on things to change, I will begin to implement my new functionalities, improving the route weights, taking into account time and not distance (because different transports have different speeds).
 
+## Weekly 6: 29 Agu 2025
+.
+
+
+
+| Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**          |                                                                  |                                                                                |
+| **Johan Samuel Rico Nivia**       |   |                                                                  |                                                      | 
+| **Laura Andrea Castrillón Fajardo** |                                                                         |                                                                                                  |
+| **Laura Restrepo Berrio**         | |                          |                                                       |
+| **Samuel Martínez Arteaga**       |   |    |  
+
 
 
