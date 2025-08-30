@@ -278,17 +278,20 @@
 ## Deployment, Components, and Data models
 ### Deployment (in proccess)
 
-<img width="717" height="672" alt="image" src="https://github.com/user-attachments/assets/b1d9c0b4-076d-4768-9f21-e7c73fd4636f" />
-<img width="717" height="672" alt="image" src="https://github.com/user-attachments/assets/99211ec3-0248-42a7-9da4-9ca60271ef15" />
+
 
 
 ### Components (in proccess)
 
-<img width="1220" height="785" alt="image" src="https://github.com/user-attachments/assets/7576baf5-c86d-43f2-963b-b383ca7a916f" />
 
-Components (it needs to be mounted on the chart)
 
 <img width="1647" height="1063" alt="image" src="https://github.com/user-attachments/assets/0ca2ce7c-a3d8-4cd6-8138-0804b9a527dc" />
+<img width="1738" height="885" alt="image" src="https://github.com/user-attachments/assets/ae635ebd-9d94-47c8-88a5-0654453d353b" />
+<img width="1728" height="898" alt="image" src="https://github.com/user-attachments/assets/2cfa27af-5bb5-4545-8bca-eaace8b368cd" />
+<img width="1072" height="921" alt="image" src="https://github.com/user-attachments/assets/cdcceed1-754f-404f-a6aa-20683de5427c" />
+<img width="1332" height="930" alt="image" src="https://github.com/user-attachments/assets/9facf2f9-5099-4130-9c69-ecf54918c576" />
+
+
 
 
 ### Data (in proccess)
