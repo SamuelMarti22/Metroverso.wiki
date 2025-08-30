@@ -276,8 +276,9 @@
 </table>
 
 ## Deployment, Components, and Data models
-### Deployment (in proccess)
+### Deployment
 
+<img width="1783" height="881" alt="image" src="https://github.com/user-attachments/assets/17ae9ee1-2a66-4873-9287-18b0ca1f60ea" />
 
 
 
