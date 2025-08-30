@@ -278,7 +278,8 @@
 ## Deployment, Components, and Data models
 ### Deployment (in proccess)
 
-<img width="1731" height="672" alt="image" src="https://github.com/user-attachments/assets/c8c579ce-892d-46c9-8116-c12e3ea40c84" />
+<img width="717" height="672" alt="image" src="https://github.com/user-attachments/assets/b1d9c0b4-076d-4768-9f21-e7c73fd4636f" />
+<img width="717" height="672" alt="image" src="https://github.com/user-attachments/assets/99211ec3-0248-42a7-9da4-9ca60271ef15" />
 
 
 ### Components (in proccess)
