@@ -173,11 +173,8 @@
       <td>IF the user arrives at the destination station,THEN THE system SHOULD BE ABLE TO record the exact arrival time.</td>
     </tr>
     <tr>
-      <td>FR31</td>
-      <td>THE system SHOULD BE ABLE TO group similar trips (same route) as a journey set to analyze them collectively.</td>
-    </tr>
     <tr>
-      <td>FR32</td>
+      <td>FR31</td>
       <td>THE system SHOULD BE ABLE TO recognize the generated route.</td>
     </tr>
     <tr>
@@ -235,32 +232,32 @@
   </thead>
   <tbody>
     <tr>
-      <td>FR33</td>
+      <td>FR32</td>
       <td>THE system COULD identify the available routes BETWEEN an origin station AND a destination station to show all possible options to the user.</td>
     </tr>
     <tr>
-      <td>FR34</td>
+      <td>FR33</td>
       <td>THE system COULD evaluate each route using a weighting algorithm to assess its suitability from different criteria.</td>
     </tr>
     <tr>
-      <td>FR35</td>
+      <td>FR34</td>
       <td>THE system COULD recommend the route with the fewest transfers among the available options to minimize the number of line changes.</td>
     </tr>
     <tr>
-      <td>FR36</td>
+      <td>FR35</td>
       <td>THE system COULD recommend the route with the lowest estimated cost among the alternatives to optimize the user's expenses.
 </td>
     </tr>
     <tr>
-      <td>FR37</td>
+      <td>FR36</td>
       <td>THE system COULD recommend the route with the shortest estimated travel time to reduce the total duration from the journey.</td>
     </tr>
     <tr>
-      <td>FR38</td>
+      <td>FR37</td>
       <td>THE system COULD calculate the remaining distance to the destination station when the user is moving along the route.</td>
     </tr>
     <tr>
-      <td>FR39</td>
+      <td>FR38</td>
       <td>IF the distance is less than 20 meters, THEN the system COULD send a proximity notification to alert the user of arrival.</td>
     </tr>
     <tr>
