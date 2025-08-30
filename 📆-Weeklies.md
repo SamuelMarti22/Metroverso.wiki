@@ -71,11 +71,11 @@ During this week, the prioritized requirements for the sprint were reorganized. 
 
 | Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
 |------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **David Alejandro Gutiérrez Leal**          |                                                                  |                                                                                |
+| **David Alejandro Gutiérrez Leal**          |    Completing a requirement is taking me more work than I thought it would, as is fully understanding the diagrams.                                                                               |                                                                                |
 | **Johan Samuel Rico Nivia**       | I researched how to implement language support using a tool called Gettext and created a first functional version on a new branch. | No, everything is ok. | I will continue working on this, focusing on implementing translations for the map interface. | 
 | **Laura Andrea Castrillón Fajardo** |I started with my requirements defined for this sprint and with the development of the diagrams together with the team. |        Completing a requirement is taking me more work than I thought it would, as is fully understanding the diagrams.                                                                                          |Fulfill that requirement and complete the diagram.
-| **Laura Restrepo Berrio**         | |                          |                                                       |
-| **Samuel Martínez Arteaga**       |   |    |  
+| **Laura Restrepo Berrio**         |I started with my requirements defined for this sprint and with the development of the diagrams together with the team.  |                          |                                                       |Fulfill that requirement and complete the diagram.
+| **Samuel Martínez Arteaga**       |   Completing a requirement is taking me more work than I thought it would, as is fully understanding the diagrams.                 |    |  Fulfill that requirement and complete the diagram.
 
 
 
