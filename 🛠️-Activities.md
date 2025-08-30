@@ -285,62 +285,12 @@
 
 Components (it needs to be mounted on the chart)
 
-1. Interfaz y acciones del usuario
-FR01: Permitir al usuario seleccionar un punto de origen y un punto de destino
-FR02: Visualizar un mapa interactivo (claro, navegable con las ubicaciones correctas) de medellín 
-FR05-FR08: Mostrar transferencias de forma clara e intuitiva (Camino o color diferentes) Depende de FR06
-FR07: Mostrar Información util sobre como hacer la de transferencia
-FR10: Seleccionar un punto de los 3 puntos más cercanos Depende de FR11
-FR13: Notificar al usuario si es invalida su ubicacion
-FR14: Permitir al usuario ingresar el punto de destino 
-FR16: Mostrar todas las lineas del metro
-FR19: Permitir al usuario ingresar un destino por su nombre
-FR23: Mostrar el valor calculado del viaje.
-FR26: Mostrar una notificación de alerta si el usuario no puede llegar a su destino cerca de la hora de cierre.
-FR27: Mostrar los horarios de apertura y cierre de las estaciones del sistema de metro.
-FR28: Mostrar al usuario los servicios disponibles en cada estación.
-FR31: Reconocer la ruta generada
-FR34: Recomendar la ruta con menos transferencias (Depende 33)
-FR36: Recomendar la ruta con menos tiempo (Depende 33)
-FR38: Si la persona está a menos de 20 metros, enviarle una notificación de proximidad 
+<img width="558" height="443" alt="image" src="https://github.com/user-attachments/assets/6f92f272-5b2b-44bc-95e1-2e3398381725" />
 
-2. Enrutamiento
-FR04: Crear la ruta entre el punto de origen y el punto de destino Depende FR01
-FR03: Identificar que los puntos seleccionados por el usuario estén dentro del rango
-FR06: Identificar transferencias
-FR09: Identificar ubicación del usuario desde un GPS
-FR11: Calcular 3 puntos más cercanos desde la ubicacion del usuario
-FR12: Validar que la ubicacion del usuario este dentro del rango 
-FR15: Identificar el punto de destino ingresado por el usuario
-FR20: Recopilar los tiempos de viaje entre estaciones utilizando los nodos.
-FR21: Calcular el tiempo total de viaje entre estación de origen y destino a partir de los tiempos parciales.
-FR22: Calcular el valor del viaje según el servicio seleccionado.
-FR24: Capturar los horarios de operación a partir de la información contenida en los nodos.
-FR25: Determinar si el usuario puede llegar a todas las estaciones comparando el tiempo estimado de viaje con la hora actual.
-FR32: Identificar todas las rutas posibles para ir del lugar de inicio al lugar de destino
-FR33: Evaluar las rutas posibles con un algoritmo de pesos desde diferentes criterios (
-FR37: THE system COULD calculate the remaining distance to the destination station when the user is moving along the route.
+<img width="558" height="443" alt="image" src="https://github.com/user-attachments/assets/145ae89c-2e10-4d12-8e72-30f4e12109e1" />
 
-3. Gestión de Bases de datos
+<img width="556" height="566" alt="image" src="https://github.com/user-attachments/assets/8e3e0a92-8ab6-4f47-96d0-c93bcbc284b5" />
 
-DBR01 El sistema deberá ser capaz de guardar cada estación de la ruta en una base de datos.
-DBR04 El sistema deberá ser capaz de agrupar viajes similares (misma ruta) para analizarlos colectivamente.
-DBR02 El sistema deberá ser capaz de reconocer las estaciones más frecuentadas de acuerdo con la cantidad de veces que se repiten en las diferentes rutas creadas por los usuarios.
-DBR03 – Almacenar todos los registros de viajes en una base de datos.
-DBR07 - THE system COULD display the last three routes entered by the user to provide quick access to the most recent routes.
-DBR06 - THE system COULD retrieve previously entered routes for a user from the database to allow later access.
-DBR05 - THE system COULD store the routes entered by the user in a database to keep a search history.
-FR29: Registrar automáticamente la hora exacta de inicio del viaje en una estación.
-FR30: Registrar automáticamente la hora exacta de llegada a la estación de destino.
-
-
-4. Accesibilidad
-UR01: Mostrar una opción visible para seleccionar el idioma.
-UR02: Permitir al usuario elegir entre al menos dos opciones de idioma: Español e Inglés.
-UR03: Guardar la selección de idioma localmente para que no sea necesario volver a configurarla.
-UR04: Actualizar la interfaz inmediatamente al seleccionar el idioma o al recargar.
-UR05: Proveer todos los elementos de la interfaz (botones, títulos, menús, mensajes, etc.) en ambos idiomas.
-UR06: Mostrar un idioma predeterminado si el usuario no ha hecho una selección previa.
 
 ### Data (in proccess)
 
