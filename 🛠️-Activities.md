@@ -276,5 +276,8 @@
 </table>
 
 ## Deployment, Components, and Data models
-Mapa provicional
+### Deployment (in proccess)
 <img width="1448" height="679" alt="image" src="https://github.com/user-attachments/assets/a6855f81-fe3c-4547-bb7c-8dab06da8f80" />
+### Components (in proccess)
+
+### Data (in proccess)
