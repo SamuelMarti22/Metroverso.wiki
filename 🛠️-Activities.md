@@ -118,63 +118,55 @@
   <tbody>
     <tr>
       <td>FR17</td>
-      <td>THE system SHOULD BE ABLE TO visually represent connections and transfers between lines.</td>
-    </tr>
-    <tr>
-      <td>FR18</td>
-      <td>IF the subway map is displayed, THEN THE system SHALL present all subway lines in different colors.</td>
-    </tr>
-    <tr>
-      <td>FR19</td>
       <td>IF the user accesses the search functionality, THEN THE system SHOULD PROVIDE the user WITH THE ABILITY TO input the name of a station and return matching station names from the internal database within 2 seconds.</td>
     </tr>
     <tr>
-      <td>FR20</td>
+      <td>FR18</td>
       <td>THE system SHOULD collect the times between stations using the nodes.</td>
     </tr>
     <tr>
-      <td>FR21</td>
+      <td>FR19</td>
       <td>THE system SHOULD calculate the total travel time based on the collection of times BETWEEN the origin station AND the destination station.</td>
     </tr>
     <tr>
-      <td>FR22</td>
+      <td>FR20</td>
       <td>THE system SHOULD BE ABLE TO calculate the trip value from the selected service value.</td>
     </tr>
     <tr>
-      <td>FR23</td>
+      <td>FR21</td>
       <td>THE system SHOULD BE ABLE TO display the calculated value.</td>
     </tr>
     <tr>
-      <td>FR24</td>
+      <td>FR22</td>
       <td>THE system SHOULD BE ABLE TO capture the operating hours from the information contained in the nodes.</td>
     </tr>
     <tr>
-      <td>FR25</td>
+      <td>FR23</td>
       <td>THE system SHOULD BE ABLE TO determine whether the user can reach all stations by comparing the estimated travel time with the current time.</td>
     </tr>
     <tr>
-      <td>FR26</td>
+      <td>FR24</td>
       <td>IF the user is unable to reach their destination near closing time, THEN the system SHALL display an alert notification to the user.</td>
     </tr>
     <tr>
-      <td>FR27</td>
+      <td>FR25</td>
       <td>THE system SHOULD BE ABLE TO display the opening and closing times from the metro system stations.</td>
     </tr>
     <tr>
-      <td>FR28</td>
+      <td>FR26</td>
       <td>THE system SHOULD BE ABLE TO display to the user the services offered by each station.</td>
     </tr>
     <tr>
-      <td>FR29</td>
+      <td>FR27</td>
       <td>THE system SHOULD BE ABLE TO automatically record the exact time when the trip starts at a station.</td>
     </tr>
     <tr>
-      <td>FR30</td>
+      <td>FR28</td>
       <td>IF the user arrives at the destination station,THEN THE system SHOULD BE ABLE TO record the exact arrival time.</td>
     </tr>
     <tr>
     <tr>
-      <td>FR31</td>
+      <td>FR29</td>
       <td>THE system SHOULD BE ABLE TO recognize the generated route.</td>
     </tr>
     <tr>
@@ -232,32 +224,32 @@
   </thead>
   <tbody>
     <tr>
-      <td>FR32</td>
+      <td>FR30</td>
       <td>THE system COULD identify the available routes BETWEEN an origin station AND a destination station to show all possible options to the user.</td>
     </tr>
     <tr>
-      <td>FR33</td>
+      <td>FR31</td>
       <td>THE system COULD evaluate each route using a weighting algorithm to assess its suitability from different criteria.</td>
     </tr>
     <tr>
-      <td>FR34</td>
+      <td>FR32</td>
       <td>THE system COULD recommend the route with the fewest transfers among the available options to minimize the number of line changes.</td>
     </tr>
     <tr>
-      <td>FR35</td>
+      <td>FR33</td>
       <td>THE system COULD recommend the route with the lowest estimated cost among the alternatives to optimize the user's expenses.
 </td>
     </tr>
     <tr>
-      <td>FR36</td>
+      <td>FR34</td>
       <td>THE system COULD recommend the route with the shortest estimated travel time to reduce the total duration from the journey.</td>
     </tr>
     <tr>
-      <td>FR37</td>
+      <td>FR35</td>
       <td>THE system COULD calculate the remaining distance to the destination station when the user is moving along the route.</td>
     </tr>
     <tr>
-      <td>FR38</td>
+      <td>FR36</td>
       <td>IF the distance is less than 20 meters, THEN the system COULD send a proximity notification to alert the user of arrival.</td>
     </tr>
     <tr>
