@@ -248,7 +248,7 @@ The optimal route from Station A to the destination point is displayed on the ma
 | FR19 | THE system SHOULD calculate the total travel time based on the collection of times BETWEEN the origin station AND the destination station. | Should |
 | FR20 | THE system SHOULD calculate the trip value from the selected service value. | Should |
 | FR21 | THE system SHOULD display the calculated value. | Should |
-| FR22 | THE system SHOULD capture the operating hours from the information contained in the nodes. | Should |
+| FR22 | IF the Metro system is operating, THEN THE system SHOULD inform the user by displaying the status as “Operating.” | Should |
 | FR23 | THE system SHOULD determine whether the user can reach all stations by comparing the estimated travel time with the current time. | Should |
 | FR24 |IF the user is unable to reach their destination near closing time, THEN THE system SHALL display an alert notification to the user.| Should |
 | FR25 | THE system SHOULD display the opening and closing times from the metro system stations. | Should |
