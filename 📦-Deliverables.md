@@ -230,7 +230,7 @@ The optimal route from Station A to the destination point is displayed on the ma
 | FR01 |  IF the user selects origin and destination points, THEN THE system SHALL PROVIDE the user WITH THE ABILITY TO visualize the selected points on THE map. | Must |
 | FR02 | THE system SHALL PROVIDE the user WITH THE ABILITY TO view an interactive map of Medellín that is visible, navigable, and loads correctly.| Must |
 | FR03 | IF the destination point is not a metro system station,THEN THE system SHALL add the nearest station to the routing BETWEEN the origin AND destination points. | Must |
-| FR04 | IF the user selects an origin point and a destination point, THEN THE system SHALL connect the corresponding nodes towards the destination point.| Must |
+| FR04 | IF the user selects an origin point and a destination point, THEN THE system SHALL connect the corresponding nodes starting from the origin point towards the destination point.| Must |
 | FR05 | IF a transfer is required when calculating the route BETWEEN the selected stations AND the transfer stations, THE system SHALL display it to the user. | Must |
 | FR06 | THE system SHALL identify the station in which the user must make the transfer. | Must |
 | FR07 | THE system SHALL PROVIDE the user WITH THE ABILITY TO access information on how to make the transfer in a clear and intuitive manner to guide them.| Must |
