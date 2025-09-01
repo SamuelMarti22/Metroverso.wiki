@@ -138,7 +138,7 @@
     </tr>
     <tr>
       <td>FR22</td>
-      <td>THE system SHOULD BE ABLE TO capture the operating hours from the information contained in the nodes.</td>
+      <td>IF the Metro system is operating, THEN THE system SHOULD inform the user by displaying the status as “Operating.”  </td>
     </tr>
     <tr>
       <td>FR23</td>
