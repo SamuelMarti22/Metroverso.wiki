@@ -402,8 +402,7 @@ https://drive.google.com/file/d/1C-ZYijTa9JiRgdhWQ7E5nCpq2LCB4QHu/view?usp=shari
 
 #### Languaje selection (UR01–UR06):
 
-<img width="1713" height="800" alt="image" src="https://github.com/user-attachments/assets/6a273c27-ac04-421f-b1b5-40aca6628fe0" />
-
-<img width="1707" height="915" alt="image" src="https://github.com/user-attachments/assets/e8ac1b4f-d488-46eb-8900-413cb0eacaaf" />
-<img width="1711" height="913" alt="image" src="https://github.com/user-attachments/assets/f74e3e2d-4df0-4ee8-ae9f-d7b63603cb97" />
+<img width="1713" height="600" alt="image" src="https://github.com/user-attachments/assets/6a273c27-ac04-421f-b1b5-40aca6628fe0" />
+<img width="1707" height="605" alt="image" src="https://github.com/user-attachments/assets/e8ac1b4f-d488-46eb-8900-413cb0eacaaf" />
+<img width="1711" height="613" alt="image" src="https://github.com/user-attachments/assets/f74e3e2d-4df0-4ee8-ae9f-d7b63603cb97" />
 
