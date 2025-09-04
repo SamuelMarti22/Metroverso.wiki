@@ -407,20 +407,20 @@ https://drive.google.com/file/d/1C-ZYijTa9JiRgdhWQ7E5nCpq2LCB4QHu/view?usp=shari
 <img width="1720" height="613" alt="image" src="https://github.com/user-attachments/assets/f74e3e2d-4df0-4ee8-ae9f-d7b63603cb97" />
 
 #### Map and route display (FR04, FR16, FR29):
-<img width="1706" height="915" alt="image" src="https://github.com/user-attachments/assets/b0f077b2-ca04-4f5e-81ed-4980637f81c0" />
-<img width="1705" height="916" alt="image" src="https://github.com/user-attachments/assets/4f72727e-9636-4adc-8d0d-9e6ca90ab1cd" />
-<img width="1606" height="972" alt="image" src="https://github.com/user-attachments/assets/c844a26c-4630-47ba-80f5-55da6721fbe2" />
+<img width="1706" height="615" alt="image" src="https://github.com/user-attachments/assets/b0f077b2-ca04-4f5e-81ed-4980637f81c0" />
+<img width="1705" height="616" alt="image" src="https://github.com/user-attachments/assets/4f72727e-9636-4adc-8d0d-9e6ca90ab1cd" />
+<img width="1606" height="672" alt="image" src="https://github.com/user-attachments/assets/c844a26c-4630-47ba-80f5-55da6721fbe2" />
 
 #### Schedules and operating status (FR22, FR25):
-<img width="1710" height="913" alt="image" src="https://github.com/user-attachments/assets/08dd5c50-723d-443a-b9d5-7b80ef7d60b5" />
-<img width="1707" height="914" alt="image" src="https://github.com/user-attachments/assets/c663f8da-6aa4-4e98-8a95-c7ca5a90ee57" />
+<img width="1710" height="613" alt="image" src="https://github.com/user-attachments/assets/08dd5c50-723d-443a-b9d5-7b80ef7d60b5" />
+<img width="1707" height="614" alt="image" src="https://github.com/user-attachments/assets/c663f8da-6aa4-4e98-8a95-c7ca5a90ee57" />
 
 #### Travel time calculation (FR18, FR19, FR20, FR21, FR27):
-<img width="1789" height="873" alt="image" src="https://github.com/user-attachments/assets/3da20c88-c4c2-4391-9fe0-d253593c82b4" />
-<img width="1606" height="972" alt="image" src="https://github.com/user-attachments/assets/e3b82b69-6812-4ff3-be5f-ee740badd8aa" />
+<img width="1789" height="673" alt="image" src="https://github.com/user-attachments/assets/3da20c88-c4c2-4391-9fe0-d253593c82b4" />
+<img width="1606" height="672" alt="image" src="https://github.com/user-attachments/assets/e3b82b69-6812-4ff3-be5f-ee740badd8aa" />
 
 #### Preventive door closure alert (FR23, FR24):
-<img width="1789" height="873" alt="image" src="https://github.com/user-attachments/assets/a49a13ba-ba17-407c-b7a2-746b1bb6a0cf" />
+<img width="1789" height="673" alt="image" src="https://github.com/user-attachments/assets/a49a13ba-ba17-407c-b7a2-746b1bb6a0cf" />
 
 
 
