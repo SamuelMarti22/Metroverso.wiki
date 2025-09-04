@@ -162,7 +162,7 @@
     </tr>
     <tr>
       <td>FR28</td>
-      <td>IF the user arrives at the destination station, THEN THE system SHALL record both the trip start time and the exact arrival time in the database.</td>
+      <td>IF the user arrives at the destination station, THEN THE system SHOULD record both the trip start time and the exact arrival time in the database.</td>
     </tr>
     <tr>
     <tr>
