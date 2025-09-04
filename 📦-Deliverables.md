@@ -7,6 +7,8 @@
 
 ---
 
+<details>
+  <summary>Deliverable 1: Project definition and Software Requirements Specification</summary>
 ## Deliverable 1: Project definition and Software Requirements Specification
 
 ### 1. Introduction
@@ -376,4 +378,6 @@ https://drive.google.com/file/d/1C-ZYijTa9JiRgdhWQ7E5nCpq2LCB4QHu/view?usp=shari
 | Laura Andrea Castrillón Fajardo | I would like to maintain the group’s current communication and work rhythm, as well as the weekly meetings, which have been productive. I also appreciate the division of tasks in the wiki and the team’s punctuality in completing them (after learning the importance of documenting them). | I would like us to improve how functionalities are integrated during development, as it can sometimes be complex. We should also approach requirements in a way that avoids long waits for dependencies, ensuring that one person can handle a complete set of related requirements. | We should stop keeping the code so separated out of fear of breaking the main branch or making it look “messy.” |
 | Laura Restrepo Berrio |We should continue with the good communication we’ve maintained, as well as the weekly meetings that have helped us stay aligned. I also appreciate the collaborative way of approaching problems and supporting each other when tasks get complex.  |We should start integrating functionalities more frequently during development, instead of leaving integration to the very end. This will allow us to detect issues earlier and ensure that dependencies between tasks don’t slow down the process.  |  We should avoid working in isolation on separate branches for too long, as this has negatively impacted integration. It’s better to integrate with more confidence and communication so we can move faster and detect problems early.|
 | Samuel Martínez Arteaga |I really liked the communication, the weekly sessions and the way we are working, in constant communication and mutual support.|We should start separating functions better, trying to make sure that one person's work doesn't depend so much on another's. We should also start updating the mainframe more frequently.|Start updating the main more, without so much fear of breaking things, but rather have a little more communication to put that fear aside, and start implementing the functionalities more quickly and efficiently.|
+
+</details>
 
