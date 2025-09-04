@@ -388,7 +388,7 @@ https://drive.google.com/file/d/1C-ZYijTa9JiRgdhWQ7E5nCpq2LCB4QHu/view?usp=shari
 
 #### 1.1 Deployment Diagram
 
-<img width="1525" height="887" alt="imagen" src="https://github.com/user-attachments/assets/37627c17-93ab-4f82-aaca-302b328def61" />
+<img width="1539" height="869" alt="imagen" src="https://github.com/user-attachments/assets/c6afe9af-dba6-4e58-9ce1-0015fd30567e" />
 
 #### 1.2 Component Diagram
 
