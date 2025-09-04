@@ -388,11 +388,11 @@ https://drive.google.com/file/d/1C-ZYijTa9JiRgdhWQ7E5nCpq2LCB4QHu/view?usp=shari
 
 #### 1.1 Deployment Diagram
 
-<img width="1539" height="869" alt="imagen" src="https://github.com/user-attachments/assets/c6afe9af-dba6-4e58-9ce1-0015fd30567e" />
+<img width="1539" height="769" alt="imagen" src="https://github.com/user-attachments/assets/c6afe9af-dba6-4e58-9ce1-0015fd30567e" />
 
 #### 1.2 Component Diagram
 
-<img width="1920" height="950" alt="image" src="https://github.com/user-attachments/assets/b81c744c-f218-4e03-a77e-c2d82642e779" />
+<img width="1920" height="750" alt="image" src="https://github.com/user-attachments/assets/b81c744c-f218-4e03-a77e-c2d82642e779" />
 
 #### 1.3  Data Model
 
