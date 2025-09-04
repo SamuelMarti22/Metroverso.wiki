@@ -16,6 +16,8 @@
 
 #### 1.1 Product Perspective
 
+<img width="1525" height="887" alt="imagen" src="https://github.com/user-attachments/assets/1e1b00c4-5411-46fd-8296-a097bb74bfa0" />
+
 MetroVerso is a standalone web application focused on improving the user experience of the Medellín Metro system by providing route planning and station information. Although it currently functions independently, it is conceptually part of a broader transportation information ecosystem. In future iterations, it could integrate with existing transit data platforms or city mobility systems to enhance its features.
 
 At this stage, MetroVerso is not embedded in a larger system, and it does not depend on external components to function. All required functionalities are self-contained within the system. However, the system has been designed with modularity in mind, allowing for future connections through defined system interfaces, should integration with larger systems become necessary.
