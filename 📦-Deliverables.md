@@ -382,3 +382,10 @@ https://drive.google.com/file/d/1C-ZYijTa9JiRgdhWQ7E5nCpq2LCB4QHu/view?usp=shari
 
 </details>
 
+## Deliverable 2: Project definition and Software Requirements Specification
+
+### 1. Architecture & Data
+
+#### 1.1 Deployment Diagram
+
+
