@@ -253,7 +253,7 @@ The optimal route from Station A to the destination point is displayed on the ma
 | FR24 |IF the user is unable to reach their destination near closing time, THEN THE system SHALL display an alert notification to the user.| Should |
 | FR25 | THE system SHOULD display the opening and closing times from the metro system stations. | Should |
 | FR26 | THE system SHOULD display to the user the services offered by each station. | Should |
-| FR27 | FIX| Should |
+| FR27 | IF the user presses the "Start Trip" button, THEN THE system SHOULD determine whether the user can reach the selected destination on time.| Should |
 | FR28 | IF the user arrives at the destination station, THEN THE system SHOULD record both the trip start time and the exact arrival time in the database| Should |
 | FR29 | THE system SHOULD recognize the generated route. | Should |
 | FR30 | THE system COULD identify the available routes BETWEEN an origin station AND a destination station to show all possible options to the user. | Could |
