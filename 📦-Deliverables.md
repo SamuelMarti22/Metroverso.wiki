@@ -394,5 +394,7 @@ https://drive.google.com/file/d/1C-ZYijTa9JiRgdhWQ7E5nCpq2LCB4QHu/view?usp=shari
 
 <img width="1920" height="1002" alt="image" src="https://github.com/user-attachments/assets/b81c744c-f218-4e03-a77e-c2d82642e779" />
 
+#### 1.2  Data Model
+
 <img width="1291" height="705" alt="imagen" src="https://github.com/user-attachments/assets/1e115228-3802-4b20-b77a-70894828d6cd" />
 
