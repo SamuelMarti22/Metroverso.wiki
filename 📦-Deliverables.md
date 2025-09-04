@@ -398,7 +398,12 @@ https://drive.google.com/file/d/1C-ZYijTa9JiRgdhWQ7E5nCpq2LCB4QHu/view?usp=shari
 
 <img width="1291" height="705" alt="imagen" src="https://github.com/user-attachments/assets/1e115228-3802-4b20-b77a-70894828d6cd" />
 
+### 2.  Mockups
 
-<img width="1713" height="911" alt="image" src="https://github.com/user-attachments/assets/6a273c27-ac04-421f-b1b5-40aca6628fe0" />
+#### Languaje selection (UR01–UR06):
+
+<img width="1713" height="800" alt="image" src="https://github.com/user-attachments/assets/6a273c27-ac04-421f-b1b5-40aca6628fe0" />
 
 <img width="1707" height="915" alt="image" src="https://github.com/user-attachments/assets/e8ac1b4f-d488-46eb-8900-413cb0eacaaf" />
+<img width="1711" height="913" alt="image" src="https://github.com/user-attachments/assets/f74e3e2d-4df0-4ee8-ae9f-d7b63603cb97" />
+
