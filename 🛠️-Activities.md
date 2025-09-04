@@ -158,7 +158,7 @@
     </tr>
     <tr>
       <td>FR27</td>
-      <td>FIX.</td>
+      <td>IF the user presses the "Start Trip" button, THEN THE system SHOULD determine whether the user can reach the selected destination on time.</td>
     </tr>
     <tr>
       <td>FR28</td>
