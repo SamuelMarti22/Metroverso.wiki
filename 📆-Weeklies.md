@@ -78,7 +78,7 @@ During this week, the prioritized requirements for the sprint were reorganized. 
 | **Samuel Martínez Arteaga**       |   Completing a requirement is taking me more work than I thought it would, as is fully understanding the diagrams.                 |  No, everything is ok.    |  Fulfill that requirement and complete the diagram.
 
 ## Weekly 7: 04 Sep 2025
-During this week, we week.
+during this meeting...
 
 
 
