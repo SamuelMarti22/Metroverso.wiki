@@ -415,7 +415,7 @@ https://drive.google.com/file/d/1C-ZYijTa9JiRgdhWQ7E5nCpq2LCB4QHu/view?usp=shari
 <img width="1710" height="613" alt="image" src="https://github.com/user-attachments/assets/08dd5c50-723d-443a-b9d5-7b80ef7d60b5" />
 <img width="1707" height="614" alt="image" src="https://github.com/user-attachments/assets/c663f8da-6aa4-4e98-8a95-c7ca5a90ee57" />
 
-#### Travel time calculation (FR18, FR19, FR20, FR21, FR27):
+#### Travel time calculation (FR18, FR19, FR27):
 <img width="1789" height="673" alt="image" src="https://github.com/user-attachments/assets/3da20c88-c4c2-4391-9fe0-d253593c82b4" />
 <img width="1606" height="672" alt="image" src="https://github.com/user-attachments/assets/e3b82b69-6812-4ff3-be5f-ee740badd8aa" />
 
