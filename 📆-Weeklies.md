@@ -84,7 +84,7 @@ During this week, we week.
 
 | Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
 |------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **David Alejandro Gutiérrez Leal**          |           |                                  |
+| **David Alejandro Gutiérrez Leal**          |    This week, I completed the mockups that reflect the requirements to be developed during this second sprint, as well as my assigned requirements for this sprint.       |                                  |
 | **Johan Samuel Rico Nivia**       |  |  |  | 
 | **Laura Andrea Castrillón Fajardo** | |                                                                                                  |
 | **Laura Restrepo Berrio**         |  |                            |       
