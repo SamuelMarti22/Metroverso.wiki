@@ -77,5 +77,18 @@ During this week, the prioritized requirements for the sprint were reorganized. 
 | **Laura Restrepo Berrio**         |I started with my requirements defined for this sprint and with the development of the diagrams together with the team.  |         No, everything is ok.                   |       Fulfill that requirement and complete the diagram.
 | **Samuel Martínez Arteaga**       |   Completing a requirement is taking me more work than I thought it would, as is fully understanding the diagrams.                 |  No, everything is ok.    |  Fulfill that requirement and complete the diagram.
 
+## Weekly 7: 04 Sep 2025
+During this week, we week.
+
+
+
+| Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**          |           |                                  |
+| **Johan Samuel Rico Nivia**       |  |  |  | 
+| **Laura Andrea Castrillón Fajardo** | |                                                                                                  |
+| **Laura Restrepo Berrio**         |  |                            |       
+| **Samuel Martínez Arteaga**       |                    |     |  
+
 
 
