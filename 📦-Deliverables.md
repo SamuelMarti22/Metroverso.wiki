@@ -391,6 +391,15 @@ https://drive.google.com/file/d/1C-ZYijTa9JiRgdhWQ7E5nCpq2LCB4QHu/view?usp=shari
 <img width="1539" height="769" alt="imagen" src="https://github.com/user-attachments/assets/c6afe9af-dba6-4e58-9ce1-0015fd30567e" />
 
 #### 1.2 Component Diagram
+The MetroversoApp component centralizes the management of the application’s main functionalities, encompassing the user interface, route processing, and data management.
+
+- The user interface: includes accessibility options such as language change and persistence, as well as the display of real-time information (interactive maps, notifications, schedules, and operational status).
+
+- The system functionalities: allow the calculation of optimal routes, display of travel times, recommendation of alternatives, validation of locations through GPS, and sending of notifications related to proximity or station closures.
+
+- The data management: ensures the storage and retrieval of relevant information such as generated routes, frequently used stations, search history, and services available at each station.
+
+In this way, all requirements (functional, user, and database) are integrated into a single component, since they depend on each other to provide a consistent and efficient user experience.
 
 <img width="1920" height="750" alt="image" src="https://github.com/user-attachments/assets/b81c744c-f218-4e03-a77e-c2d82642e779" />
 
