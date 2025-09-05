@@ -86,7 +86,7 @@ during this meeting...
 |------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **David Alejandro Gutiérrez Leal**          |    This week, I completed the mockups that reflect the requirements to be developed during this second sprint, as well as my assigned requirements for this sprint.       |   I had a few complications when developing the mockups, and I also had problems mixing code I had worked on with code created by my colleagues.                               |Select the next scrum master, contribute to the video production, and prepare for next week's pitch presentation.
 | **Johan Samuel Rico Nivia**       |  |  |  | 
-| **Laura Andrea Castrillón Fajardo** | |                                                                                                  |
+| **Laura Andrea Castrillón Fajardo** | Complete the functionality of painting the routes and we will complete the component diagram.|  Yes, by painting the transfers that the route had and fully understanding the analysis of the diagrams, especially the component diagram.                                                                                     |Finish another of my functionalities and define requirements for the next sprint.
 | **Laura Restrepo Berrio**         |  |                            |       
 | **Samuel Martínez Arteaga**       |                    |     |  
 
