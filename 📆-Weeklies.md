@@ -78,7 +78,7 @@ During this week, the prioritized requirements for the sprint were reorganized. 
 | **Samuel Martínez Arteaga**       |   Completing a requirement is taking me more work than I thought it would, as is fully understanding the diagrams.                 |  There aren't any major problem.    |  Fulfill that requirement and complete the development diagram.
 
 ## Weekly 7: 04 Sep 2025
-during this meeting...
+During this weekly meeting, we planned how to record the pitch for the upcoming delivery and reviewed all our progress, both in the submission and in the development of requirements. This allowed us to align as a team and define our next steps moving forward.
 
 
 
