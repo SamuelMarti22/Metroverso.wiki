@@ -433,4 +433,4 @@ In this way, all requirements (functional, user, and database) are integrated in
 
 ### 4. Video
 
-
+https://drive.google.com/file/d/1Z_GT3sTOu2riactQKTEN7OpNk_R4FNGx/view?usp=sharing 
