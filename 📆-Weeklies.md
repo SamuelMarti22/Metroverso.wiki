@@ -89,3 +89,15 @@ During this weekly meeting, we planned how to record the pitch for the upcoming 
 | **Laura Andrea Castrillón Fajardo** | Completed the functionality of painting the routes and we will complete the component diagram.|  Yes, by painting the transfers that the route had and fully understanding the analysis of the diagrams, especially the component diagram.                                                                                     |Finish another of my functionalities and define requirements for the next sprint.
 | **Laura Restrepo Berrio**         | Last week, I worked on researching how to implement the assigned requirements and designed the database diagram to better organize the information, considering that the database will be implemented in SQLite. |       So far, I haven’t encountered major issues, but I need to keep reviewing how to structure the tables and their relationships to meet the requirements for storing and analyzing routes.                     | This week, I plan to start implementing the database-related requirements (DBR01–DBR04) in SQLite, creating the tables and testing initial queries to ensure the structure works well with the system.      
 | **Samuel Martínez Arteaga**       | This week I changed the weighting system, taking the time spent as the actual weight for the graph. I also finished the development diagram with the corrections indicated by the professor.      | There were not any major problems    | For the next week I'm planing finish my last requirement, and adjust minor details on the routing algorithm  
+
+## Weekly 8: 11 Sep 2025
+During this weekly meeting, we officially started planning the next sprint. We discussed the distribution of requirements among team members, ensuring that the workload is balanced and aligned with each person’s strengths. This session helped us define clear responsibilities and establish the priorities for the upcoming development cycle.
+
+
+| Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**          |         |           |
+| **Johan Samuel Rico Nivia**       |  | | | 
+| **Laura Andrea Castrillón Fajardo** | |        |
+| **Laura Restrepo Berrio**         |  |                          |      
+| **Samuel Martínez Arteaga**       |      |    | 
