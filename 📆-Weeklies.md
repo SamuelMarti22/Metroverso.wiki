@@ -98,6 +98,6 @@ During this weekly meeting, we officially started planning the next sprint. We d
 |------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **David Alejandro Gutiérrez Leal**          | I completed my Sprint 2 tasks, fixing minor bugs.        | I'm not having any problems at the moment.          |I plan to start analyzing my assigned requirements for this sprint.
 | **Johan Samuel Rico Nivia**       |  | | | 
-| **Laura Andrea Castrillón Fajardo** | |        |
+| **Laura Andrea Castrillón Fajardo** |I completed my requirements from the last sprint, while recognizing areas for improvement. |  I have had problems mapping the transfers between lines.      |I will start with the requirement related to tracking the user along the route.
 | **Laura Restrepo Berrio**         |  |                          |      
 | **Samuel Martínez Arteaga**       |I finished my requirements of the Sprint 2, fixing minor details  |  I have to fix something with the routing algorithm, but is not a big trouble  | I will finish those minor fixes, and begin with my requirements of the Sprint 3
