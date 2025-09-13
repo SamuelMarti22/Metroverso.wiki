@@ -96,7 +96,7 @@ During this weekly meeting, we officially started planning the next sprint. We d
 
 | Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
 |------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **David Alejandro Gutiérrez Leal**          | I completed my Sprint 2 tasks, fixing minor bugs.        | I'm not having any problems at the moment.          |I plan to start analyzing my assigned requirements for this sprint
+| **David Alejandro Gutiérrez Leal**          | I completed my Sprint 2 tasks, fixing minor bugs.        | I'm not having any problems at the moment.          |I plan to start analyzing my assigned requirements for this sprint.
 | **Johan Samuel Rico Nivia**       |  | | | 
 | **Laura Andrea Castrillón Fajardo** | |        |
 | **Laura Restrepo Berrio**         |  |                          |      
