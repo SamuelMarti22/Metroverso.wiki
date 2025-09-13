@@ -100,4 +100,4 @@ During this weekly meeting, we officially started planning the next sprint. We d
 | **Johan Samuel Rico Nivia**       |  | | | 
 | **Laura Andrea Castrillón Fajardo** | |        |
 | **Laura Restrepo Berrio**         |  |                          |      
-| **Samuel Martínez Arteaga**       |      |    | 
+| **Samuel Martínez Arteaga**       |I finished my requeriments of the Sprint 2, fixing minor details  |  I have to fix something with the routing algorithm, but is not a big trouble  | I will finish those minor fixes, and begin with my requeriments of the Sprint 3
