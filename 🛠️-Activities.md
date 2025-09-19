@@ -170,6 +170,11 @@
       <td>THE system SHOULD BE ABLE TO recognize the generated route.</td>
     </tr>
     <tr>
+      <td>FR30</td>
+      <td>THE system SHOULD BE ABLE TO group similar trips (same route) as a journey set,
+so that they can be analyzed collectively and patterns can be identified.</td>
+    </tr>
+    <tr>
       <td>UR01</td>
       <td> THE system SHOULD display a visible option TO select the language.</td>
     </tr>
