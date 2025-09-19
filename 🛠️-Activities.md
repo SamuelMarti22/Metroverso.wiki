@@ -175,6 +175,15 @@
 so that they can be analyzed collectively and patterns can be identified.</td>
     </tr>
     <tr>
+      <td>FR31</td>
+      <td>THE system SHOULD BE ABLE TO visually represent connections and transfers between lines,
+ensuring that users can clearly identify where transfers are possible within the Medellín Metro network.</td>
+    </tr>
+      <td>FR32</td>
+      <td>IF the subway map is displayed, THEN THE system SHALL present all subway lines in different colors,
+ensuring that each line is visually distinguishable for easier navigation.</td>
+    </tr>
+    <tr>
       <td>UR01</td>
       <td> THE system SHOULD display a visible option TO select the language.</td>
     </tr>
