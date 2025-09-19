@@ -225,11 +225,11 @@
   <tbody>
     <tr>
       <td>FR30</td>
-      <td>THE system COULD identify the available routes BETWEEN an origin station AND a destination station to show all possible options to the user.</td>
+      <td>THE system COULD identify all possible routes between an origin and a destination station, and evaluate them using a weighting algorithm that considers different criteria to determine the best option</td>
     </tr>
     <tr>
       <td>FR31</td>
-      <td>THE system COULD evaluate each route using a weighting algorithm to assess its suitability from different criteria.</td>
+      <td>THE system COULD calculate routes based on place searches, determining the path from the selected location.</td>
     </tr>
     <tr>
       <td>FR32</td>
@@ -253,16 +253,32 @@
       <td>IF the distance is less than 20 meters, THEN the system COULD send a proximity notification to alert the user of arrival.</td>
     </tr>
     <tr>
+      <td>FR37</td>
+      <td>THE system COULD display routes with improved visual details, including stations and transfers clearly.</td>
+    </tr>
+    <tr>
+      <td>US05</td>
+      <td>The system COULD allow users to authenticate through a login and manage their account to access personalized functionalities.</td>
+    </tr>
+    <tr>
+      <td>US06</td>
+      <td>THE system COULD allow users to post points of interest near stations within a community blog.</td>
+    </tr>
+    <tr>
+      <td>US07</td>
+      <td>THE system COULD allow users to share routes and general-interest comments in a community blog.</td>
+    </tr>
+    <tr>
       <td>DBR05</td>
       <td>THE system COULD store the routes entered by the user in a database to keep a search history.</td>
     </tr>
     <tr>
       <td>DBR06</td>
-      <td>THE system COULD retrieve previously entered routes for a user from the database to allow later access.</td>
+      <td>THE system COULD retrieve previously entered routes from the database and display the three most recent ones to provide quick access to the user’s search history.</td>
     </tr>
     <tr>
       <td>DBR07</td>
-      <td>THE system COULD display the last three routes entered by the user to provide quick access to the most recent routes.</td>
+      <td>THE database COULD save the date of the route and only keep routes from the last month.</td>
     </tr>
   </tbody>
 </table>
