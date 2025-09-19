@@ -101,3 +101,14 @@ During this weekly meeting, we officially started planning the next sprint. We d
 | **Laura Andrea Castrillón Fajardo** |I completed my requirements from the last sprint, while recognizing areas for improvement. |  I have had problems mapping the transfers between lines.      |I will start with the requirement related to tracking the user along the route.
 | **Laura Restrepo Berrio**         | Last week, I worked on the database design, creating the models and preparing a test data file in Json to validate the structure.  |    Not at the moment, although I still need to ensure the database integrates correctly with the rest of the system.                      |      This week, I plan to focus on implementing the user-related requirements, starting with the database in SQLite. My goal is to set up the schema and prepare the necessary queries for handling users within the system.
 | **Samuel Martínez Arteaga**       |I finished my requirements of the Sprint 2, fixing minor details  |  I have to fix something with the routing algorithm, but is not a big trouble  | I will finish those minor fixes, and begin with my requirements of the Sprint 3
+
+## Weekly 9: 19 Sep 2025
+
+
+| Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal** |  | |
+| **Johan Samuel Rico Nivia**       |  |  | 
+| **Laura Andrea Castrillón Fajardo** | | |
+| **Laura Restrepo Berrio**         |  |  |
+| **Samuel Martínez Arteaga**       |  |  | 
