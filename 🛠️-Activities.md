@@ -257,15 +257,15 @@
       <td>THE system COULD display routes with improved visual details, including stations and transfers clearly.</td>
     </tr>
     <tr>
-      <td>US05</td>
+      <td>UR07</td>
       <td>The system COULD allow users to authenticate through a login and manage their account to access personalized functionalities.</td>
     </tr>
     <tr>
-      <td>US06</td>
+      <td>UR08</td>
       <td>THE system COULD allow users to post points of interest near stations within a community blog.</td>
     </tr>
     <tr>
-      <td>US07</td>
+      <td>UR09</td>
       <td>THE system COULD allow users to share routes and general-interest comments in a community blog.</td>
     </tr>
     <tr>
