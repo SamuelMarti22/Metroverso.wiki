@@ -103,6 +103,7 @@ During this weekly meeting, we officially started planning the next sprint. We d
 | **Samuel Martínez Arteaga**       |I finished my requirements of the Sprint 2, fixing minor details  |  I have to fix something with the routing algorithm, but is not a big trouble  | I will finish those minor fixes, and begin with my requirements of the Sprint 3
 
 ## Weekly 9: 19 Sep 2025
+During this weekly meeting, we began the execution of Sprint 3. We reviewed the requirements assigned last week, clarified pending tasks, and defined how we will approach their development. The team also discussed strategies for improving integration and ensuring that functionalities related to users, routes, and data management advance consistently throughout the sprint.
 
 
 | Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
@@ -110,5 +111,5 @@ During this weekly meeting, we officially started planning the next sprint. We d
 | **David Alejandro Gutiérrez Leal** |  | |
 | **Johan Samuel Rico Nivia**       |  |  | 
 | **Laura Andrea Castrillón Fajardo** | | |
-| **Laura Restrepo Berrio**         |  |  |
+| **Laura Restrepo Berrio**         | Last week, I participated in sprint planning, reviewed in detail the requirements assigned to me, and thought about how to integrate them with the existing system. I also worked on initial ideas for the blog and login logic. | Yes, the main issue is defining the user logic: how registration, login, and the relationship with blog posts will be managed. I need to better structure this before moving forward with the implementation. | This week, I will begin implementing my requirements: the login and user management system, and the blog where users can publish points of interest and routes near the stations.
 | **Samuel Martínez Arteaga**       |  |  | 
