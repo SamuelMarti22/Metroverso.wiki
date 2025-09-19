@@ -238,36 +238,36 @@ ensuring that each line is visually distinguishable for easier navigation.</td>
   </thead>
   <tbody>
     <tr>
-      <td>FR31</td>
+      <td>FR33</td>
       <td>THE system COULD identify all possible routes between an origin and a destination station, and evaluate them using a weighting algorithm that considers different criteria to determine the best option</td>
     </tr>
     <tr>
-      <td>FR32</td>
+      <td>FR34</td>
       <td>THE system COULD calculate routes based on place searches, determining the path from the selected location.</td>
     </tr>
     <tr>
-      <td>FR33</td>
+      <td>FR35</td>
       <td>THE system COULD recommend the route with the fewest transfers among the available options to minimize the number of line changes.</td>
     </tr>
     <tr>
-      <td>FR34</td>
+      <td>FR36</td>
       <td>THE system COULD recommend the route with the lowest estimated cost among the alternatives to optimize the user's expenses.
 </td>
     </tr>
     <tr>
-      <td>FR35</td>
+      <td>FR37</td>
       <td>THE system COULD recommend the route with the shortest estimated travel time to reduce the total duration from the journey.</td>
     </tr>
     <tr>
-      <td>FR36</td>
+      <td>FR38</td>
       <td>THE system COULD calculate the remaining distance to the destination station when the user is moving along the route.</td>
     </tr>
     <tr>
-      <td>FR37</td>
+      <td>FR39</td>
       <td>IF the distance is less than 20 meters, THEN the system COULD send a proximity notification to alert the user of arrival.</td>
     </tr>
     <tr>
-      <td>FR38</td>
+      <td>FR40</td>
       <td>THE system COULD display routes with improved visual details, including stations and transfers clearly.</td>
     </tr>
     <tr>
