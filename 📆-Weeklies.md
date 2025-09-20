@@ -110,6 +110,6 @@ During this weekly meeting, we began the execution of Sprint 3. We reviewed the 
 |------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **David Alejandro Gutiérrez Leal** |  | |
 | **Johan Samuel Rico Nivia**       |  |  | 
-| **Laura Andrea Castrillón Fajardo** | | |
+| **Laura Andrea Castrillón Fajardo** |Last week, I began researching the geolocation API, which is essential for the proper fulfillment of a requirement. | |
 | **Laura Restrepo Berrio**         | Last week, I participated in sprint planning, reviewed in detail the requirements assigned to me, and thought about how to integrate them with the existing system. I also worked on initial ideas for the blog and login logic. | Yes, the main issue is defining the user logic: how registration, login, and the relationship with blog posts will be managed. I need to better structure this before moving forward with the implementation. | This week, I will begin implementing my requirements: the login and user management system, and the blog where users can publish points of interest and routes near the stations.
 | **Samuel Martínez Arteaga**       |  |  | 
