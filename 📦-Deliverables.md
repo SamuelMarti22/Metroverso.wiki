@@ -1,9 +1,9 @@
 # Deliverables
 
-1. [Deliverable 1: Project definition and Software Requirements Specification](#)
-2. [Deliverable 2: Solution design and Functionality preview](#)
-3. [Deliverable 3: MVP](#)
-4. [Deliverable 4: MVP + Documentation](#)
+1. [Deliverable 1: Project definition and Software Requirements Specification](#deliverable-1-project-definition-and-software-requirements-specification)
+2. [Deliverable 2: Solution design and Functionality preview](#deliverable-2-solution-design-and-functionality-preview)
+3. [Deliverable 3: MVP](#deliverable-3-mvp)
+4. [Deliverable 4: MVP + Documentation](#deliverable-4-mvp--documentation)
 
 ---
 
@@ -440,9 +440,6 @@ https://drive.google.com/file/d/1Z_GT3sTOu2riactQKTEN7OpNk_R4FNGx/view?usp=shari
 
 </details>
 
-<details>
-  <summary>Deliverable 3: MVP</summary>
-
 ## Deliverable 3: MVP
 
 ### 1. Architecture & Data
@@ -456,5 +453,3 @@ https://drive.google.com/file/d/1Z_GT3sTOu2riactQKTEN7OpNk_R4FNGx/view?usp=shari
 ### 2. Corporate Image
 
 ### 4. Video
-
-</details>
