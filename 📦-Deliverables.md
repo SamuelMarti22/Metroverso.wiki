@@ -434,3 +434,17 @@ In this way, all requirements (functional, user, and database) are integrated in
 ### 4. Video
 
 https://drive.google.com/file/d/1Z_GT3sTOu2riactQKTEN7OpNk_R4FNGx/view?usp=sharing 
+
+## Deliverable 3: MVP
+
+### 1. Architecture & Data
+
+#### 1.1 Deployment Diagram
+
+#### 1.2 Component Diagram
+
+#### 1.3  Data Model
+
+### 2. Corporate Image
+
+### 4. Video
