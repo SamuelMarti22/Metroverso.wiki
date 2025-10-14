@@ -382,6 +382,9 @@ https://drive.google.com/file/d/1C-ZYijTa9JiRgdhWQ7E5nCpq2LCB4QHu/view?usp=shari
 
 </details>
 
+<details>
+  <summary>Deliverable 2: Project definition and Software Requirements Specification</summary>
+
 ## Deliverable 2: Project definition and Software Requirements Specification
 
 ### 1. Architecture & Data
@@ -435,6 +438,11 @@ In this way, all requirements (functional, user, and database) are integrated in
 
 https://drive.google.com/file/d/1Z_GT3sTOu2riactQKTEN7OpNk_R4FNGx/view?usp=sharing 
 
+</details>
+
+<details>
+  <summary>Deliverable 3: MVP</summary>
+
 ## Deliverable 3: MVP
 
 ### 1. Architecture & Data
@@ -448,3 +456,5 @@ https://drive.google.com/file/d/1Z_GT3sTOu2riactQKTEN7OpNk_R4FNGx/view?usp=shari
 ### 2. Corporate Image
 
 ### 4. Video
+
+</details>
