@@ -446,15 +446,50 @@ https://drive.google.com/file/d/1Z_GT3sTOu2riactQKTEN7OpNk_R4FNGx/view?usp=shari
 
 #### 1.1 Deployment Diagram
 
+![Imagen de WhatsApp 2025-10-15 a las 22 48 58_1ee0245e](https://github.com/user-attachments/assets/09412cea-2899-4b10-85dd-001b370b388f)
+
+**Changes made from the previous diagram:**
+
+* _**Added new tables:**_ auth_user, BlogPost, PointOfInterest, and StationService to the SQLite database.
+
+* Added the copy library to the project environment.
+
+* Included the new external component TomTom in the client layer.
+
+* Maintained HTML connections between client and server.
+
+* Updated structure to explicitly display execution environments and internal project dependencies.
+
 #### 1.2 Component Diagram
 <img width="1910" height="941" alt="Component Diagram" src="https://github.com/user-attachments/assets/3e8a0946-eb53-485b-a0cc-33985c55f9de" />
 
 Link to the miro for greater clarity https://miro.com/app/board/uXjVJOkFCqI=/?share_link_id=972159236972
 
+The component diagram shows the modular structure of the MetroVersoApp system, highlighting the dependencies between different project modules.
+During this sprint, the core architecture was preserved while new functional requirements were integrated to handle blog posts, points of interest, and station services.
 
 #### 1.3  Data Model
 
 <img width="1789" height="673" alt="Diagrama ER de DBMS (notación UML)" src="https://github.com/user-attachments/assets/9dd36efb-4ee9-4f9d-bb6d-83858a08cd84" />
+
+
+
+
+**Changes made from the previous model:**
+
+* _**New auth_User table:**_ handles authentication with credentials, status, and registration dates, integrated with Django’s user system.
+
+* _**New BlogPost table:**_ stores posts of type route or comment, linked to users and shared routes.
+
+* _**New PointOfInterest table:**_ stores data about locations near stations, classified by category and distance.
+
+* _**New StationService table:**_ manages services at each station (type, description, hours, floor, notes).
+
+* Added time fields (start_time, end_time) to the Route table to record travel duration.
+
+* Expanded the perfil field in User to include values such as Frecuente, AdultoMayor, Estudiantil, PcD.
+
+* All foreign key relationships were adjusted to ensure referential integrity between users, routes, and stations.
 
 ### 2. Corporate Image
 
