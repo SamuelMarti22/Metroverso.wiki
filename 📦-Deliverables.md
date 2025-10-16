@@ -447,6 +447,10 @@ https://drive.google.com/file/d/1Z_GT3sTOu2riactQKTEN7OpNk_R4FNGx/view?usp=shari
 #### 1.1 Deployment Diagram
 
 #### 1.2 Component Diagram
+<img width="1910" height="941" alt="Component Diagram" src="https://github.com/user-attachments/assets/3e8a0946-eb53-485b-a0cc-33985c55f9de" />
+
+Link to the miro for greater clarity https://miro.com/app/board/uXjVJOkFCqI=/?share_link_id=972159236972
+
 
 #### 1.3  Data Model
 
