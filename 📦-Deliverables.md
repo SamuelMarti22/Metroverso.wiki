@@ -501,6 +501,8 @@ During this sprint, the core architecture was preserved while new functional req
 
 _'El Metro en tus manos'_
 
+_'The Metro in your hands'_
+
 #### Color Palette
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/8c6e32d2-28e4-46b1-a8bb-60a015f3fa14" />
