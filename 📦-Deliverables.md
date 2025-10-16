@@ -458,4 +458,29 @@ Link to the miro for greater clarity https://miro.com/app/board/uXjVJOkFCqI=/?sh
 
 ### 2. Corporate Image
 
+#### Logo
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/d8d51e3b-689f-44f8-92cc-37cc866a8455" />
+
+#### Slogan
+
+_'El Metro en tus manos'_
+
+#### Color Palette
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/8c6e32d2-28e4-46b1-a8bb-60a015f3fa14" />
+
+- #0F1B26
+- #194159
+- #4189A6
+- #68A672
+- #F2EDE4
+
+#### Integration of Brand Identity
+
+The integration of the brand identity can be observed in the interface through the use of the color palette.
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/82cd8fbc-9535-48c4-be5a-3b517ba683b4" />
+
+
 ### 4. Video
