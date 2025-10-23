@@ -149,3 +149,14 @@ During this weekly meeting, we concluded Sprint 3, reviewing the final progress 
 | **Laura Restrepo Berrio**         | This week, I implemented the services and points of interest, connecting them to the database and displaying them on the map through popups from station data. It was a challenging task, but I managed to make it fully functional. I also improved user authentication and registration. | The only pending task is the blog for users, which I couldn’t complete within this sprint. | I plan to finish the blog functionality during the next sprint and refine the interface to make the map and user sections more cohesive.
 | **Samuel Martínez Arteaga**       |I finished adjusting visual details of the application | No major difficulty | I plan to do all the planning for the next sprint, and take on the role of scrum master, recognizing my responsibilities and organizing the team in the best way possible.
 
+
+## Weekly 13: 23 Oct 2025
+This weekly meeting, we planned the final features to work on during this final sprint. We noticed that the MVP is already complete, and we only have two features left in the backlog, so the planning focused on finishing those features and finalizing details, primarily related to user experience and data analysis.
+
+| Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal** | | |
+| **Johan Samuel Rico Nivia**       | | |
+| **Laura Andrea Castrillón Fajardo** | | | 
+| **Laura Restrepo Berrio**         | | |
+| **Samuel Martínez Arteaga**       | | | 
