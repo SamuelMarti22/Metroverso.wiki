@@ -157,6 +157,6 @@ This weekly meeting, we planned the final features to work on during this final 
 |------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **David Alejandro Gutiérrez Leal** |Last week, we completed Sprint 3, and I contributed to the development of existing features. | I didn’t face any issues.|This week, I plan to start working on my assigned features for this sprint and take an initial look at the fourth deliverable.
 | **Johan Samuel Rico Nivia**       | | |
-| **Laura Andrea Castrillón Fajardo** | | | 
+| **Laura Andrea Castrillón Fajardo** |This week we reviewed the improvements we will be working on in the sprint. | No, I didn't have any problems. |I will work on the improvements assigned for this sprint.  
 | **Laura Restrepo Berrio**         | | |
 | **Samuel Martínez Arteaga**       | | | 
