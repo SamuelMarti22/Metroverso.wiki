@@ -159,4 +159,4 @@ This weekly meeting, we planned the final features to work on during this final 
 | **Johan Samuel Rico Nivia**       | | |
 | **Laura Andrea Castrillón Fajardo** |This week we reviewed the improvements we will be working on in the sprint. | No, I didn't have any problems. |I will work on the improvements assigned for this sprint.  
 | **Laura Restrepo Berrio**         | | |
-| **Samuel Martínez Arteaga**       | | | 
+| **Samuel Martínez Arteaga**       | After evaluating and distributing the remaining work, I started with the last functionalities I have left, starting with filtering routes with the lowest price.|I realized that it is a filtering which is not so easy, because it is not a graph criterion in the route generation script. | This week I plan to completely finish my functionality, finding the most optimal way to fulfill it.
