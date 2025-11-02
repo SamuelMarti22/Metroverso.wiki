@@ -170,5 +170,5 @@ In this weekly update, we simply talk about the progress we've made and what we 
 | **David Alejandro Gutiérrez Leal** | | |
 | **Johan Samuel Rico Nivia**       | I spent the week reviewing the application and analyzing its current behavior to better understand where improvements can be made. | No, I didn’t face any issues. | Next week, I will focus on testing the application to ensure the existing features work correctly and to identify potential bugs or usability issues. 
 | **Laura Andrea Castrillón Fajardo** | | |
-| **Laura Restrepo Berrio**         | | | 
+| **Laura Restrepo Berrio**         | I continued developing the user blog started last sprint, connecting posts with user profiles. | Some issues with post loading and data display. | I plan to keep improving the blog features and work on their integration with authentication and the database.
 | **Samuel Martínez Arteaga**       | I've been reviewing the user experience, looking at aspects to improve in order to have a more usable application. | No, I've been working comfortably| I plan to finish all of my functionalities and polish the little details.
