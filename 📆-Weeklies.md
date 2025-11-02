@@ -160,3 +160,15 @@ This weekly meeting, we planned the final features to work on during this final 
 | **Laura Andrea Castrillón Fajardo** |This week we reviewed the improvements we will be working on in the sprint. | No, I didn't have any problems. |I will work on the improvements assigned for this sprint.  
 | **Laura Restrepo Berrio**         |Last week, I finished implementing the services and points of interest, which required adding interactive pop-ups linked to stations in the database. Although it was challenging, they are now functioning correctly. | No issues at the moment.| For this sprint, I will focus on completing the development of the community blog, which allows users to share routes and points of interest. This feature was started in the previous sprint, and now I will work on integrating it fully with the user system
 | **Samuel Martínez Arteaga**       | After evaluating and distributing the remaining work, I started with the last functionalities I have left, starting with filtering routes with the lowest price.|I realized that it is a filtering which is not so easy, because it is not a graph criterion in the route generation script. | This week I plan to completely finish my functionality, finding the most optimal way to fulfill it.
+
+
+## Weekly 14: 11 Nov 2025
+In this weekly update, we simply talk about the progress we've made and what we still need to do, with a bit of emphasis on data analysis.
+
+| Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal** | | |
+| **Johan Samuel Rico Nivia**       | | | 
+| **Laura Andrea Castrillón Fajardo** | | |
+| **Laura Restrepo Berrio**         | | | 
+| **Samuel Martínez Arteaga**       | I've been reviewing the user experience, looking at aspects to improve in order to have a more usable application. | No, I've been working comfortably| I plan to finish all of my functionalities and polish the little details.
