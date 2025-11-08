@@ -535,35 +535,35 @@ https://www.youtube.com/watch?v=Z93bzf61onw
 
 | Requirement identifier | Requirement Description | Developed (Yes / No) | Sprint |
 |------------------------|--------------------------|----------------------|---------|
-| FR01 | IF the user selects origin and destination points, THEN THE system SHALL PROVIDE the user WITH THE ABILITY TO visualize the selected points on THE map. | Yes |  |
-| FR02 | THE system SHALL PROVIDE the user WITH THE ABILITY TO view an interactive map of Medellín that is visible, navigable, and loads correctly. | Yes |  |
-| FR03 | IF the destination point is not a metro system station,THEN THE system SHALL add the nearest station to the routing BETWEEN the origin AND destination points. | Yes |  |
-| FR04 | IF the user selects an origin point and a destination point, THEN THE system SHALL connect the corresponding nodes starting from the origin point towards the destination point. | Yes |  |
-| FR05 | IF a transfer is required when calculating the route BETWEEN the selected stations AND the transfer stations, THE system SHALL display it to the user. | Yes |  |
-| FR06 | THE system SHALL identify the station in which the user must make the transfer. | Yes |  |
-| FR07 | THE system SHALL PROVIDE the user WITH THE ABILITY TO access information on how to make the transfer in a clear and intuitive manner to guide them. | Yes |  |
-| FR08 | IF selecting a route involves more than one transfer, THEN THE system SHALL display all transfer stations in order. | Yes |  |
-| FR09 | THE system SHALL identify the user using GPS to monitor real-time movement ON the map. | Yes |  |
-| FR10 | THE system SHALL PROVIDE the user WITH THE ABILITY TO select one station out of THE three closest stations. | Yes |  |
-| FR11 | THE system SHALL calculate the three nearest stations based on the user's location. | Yes |  |
-| FR12 | THE system SHALL validate that the added location is within the range defined on the map. | Yes |  |
-| FR13 | THE system SHALL notify the user IF AND ONLY IF the added location fails validation. | Yes |  |
-| FR14 | THE system SHALL PROVIDE the user WITH THE ABILITY TO add the destination location. | Yes |  |
-| FR15 | THE system SHALL identify a point on the map by interpreting a user-provided input in the form of coordinates. | Yes |  |
-| FR16 | THE system SHALL display the stations and routes of the Medellín Metro system organized as interconnected nodes, ensuring their location accuracy is within ±10 meters. | Yes |  |
-| FR17 | IF the user accesses the search functionality, THEN THE system SHOULD PROVIDE the user WITH THE ABILITY TO input the name of a station and return matching station names from the internal database within 2 seconds. | Yes |  |
-| FR18 | THE system SHOULD collect the times between stations using the nodes. | Yes |  |
-| FR19 | THE system SHOULD calculate the total travel time based on the collection of times BETWEEN the origin station AND the destination station. | Yes |  |
-| FR20 | THE system SHOULD calculate the trip value from the selected service value. | Yes |  |
-| FR21 | THE system SHOULD display the calculated value. | Yes |  |
-| FR22 | IF the Metro system is operating, THEN THE system SHOULD inform the user by displaying the status as “Operating.” | Yes |  |
-| FR23 | THE system SHOULD determine whether the user can reach all stations by comparing the estimated travel time with the current time. | Yes |  |
-| FR24 | IF the user is unable to reach their destination near closing time, THEN THE system SHALL display an alert notification to the user. | Yes |  |
-| FR25 | THE system SHOULD display the opening and closing times from the metro system stations. | Yes |  |
-| FR26 | THE system SHOULD display to the user the services offered by each station. | Yes |  |
-| FR27 | IF the user presses the "Start Trip" button, THEN THE system SHOULD determine whether the user can reach the selected destination on time. | Yes |  |
-| FR28 | IF the user arrives at the destination station, THEN THE system SHOULD record both the trip start time and the exact arrival time in the database | Yes |  |
-| FR29 | THE system SHOULD recognize the generated route. | Yes |  |
+| FR01 | IF the user selects origin and destination points, THEN THE system SHALL PROVIDE the user WITH THE ABILITY TO visualize the selected points on THE map. | Yes | Sprint 1 |
+| FR02 | THE system SHALL PROVIDE the user WITH THE ABILITY TO view an interactive map of Medellín that is visible, navigable, and loads correctly. | Yes | Sprint 1 |
+| FR03 | IF the destination point is not a metro system station,THEN THE system SHALL add the nearest station to the routing BETWEEN the origin AND destination points. | Yes | Sprint 1 |
+| FR04 | IF the user selects an origin point and a destination point, THEN THE system SHALL connect the corresponding nodes starting from the origin point towards the destination point. | Yes | Sprint 1-2 |
+| FR05 | IF a transfer is required when calculating the route BETWEEN the selected stations AND the transfer stations, THE system SHALL display it to the user. | Yes | Sprint 1 |
+| FR06 | THE system SHALL identify the station in which the user must make the transfer. | Yes | Sprint 1 |
+| FR07 | THE system SHALL PROVIDE the user WITH THE ABILITY TO access information on how to make the transfer in a clear and intuitive manner to guide them. | Yes | Sprint 1 |
+| FR08 | IF selecting a route involves more than one transfer, THEN THE system SHALL display all transfer stations in order. | Yes | Sprint 1 |
+| FR09 | THE system SHALL identify the user using GPS to monitor real-time movement ON the map. | Yes | Sprint 1 |
+| FR10 | THE system SHALL PROVIDE the user WITH THE ABILITY TO select one station out of THE three closest stations. | Yes | Sprint 1-2 |
+| FR11 | THE system SHALL calculate the three nearest stations based on the user's location. | Yes | Sprint 1 |
+| FR12 | THE system SHALL validate that the added location is within the range defined on the map. | Yes | Sprint 1 |
+| FR13 | THE system SHALL notify the user IF AND ONLY IF the added location fails validation. | Yes | Sprint 1 |
+| FR14 | THE system SHALL PROVIDE the user WITH THE ABILITY TO add the destination location. | Yes | Sprint 1 |
+| FR15 | THE system SHALL identify a point on the map by interpreting a user-provided input in the form of coordinates. | Yes | Sprint 1 |
+| FR16 | THE system SHALL display the stations and routes of the Medellín Metro system organized as interconnected nodes, ensuring their location accuracy is within ±10 meters. | Yes | Sprint 1-2 |
+| FR17 | IF the user accesses the search functionality, THEN THE system SHOULD PROVIDE the user WITH THE ABILITY TO input the name of a station and return matching station names from the internal database within 2 seconds. | Yes | Sprint 2 |
+| FR18 | THE system SHOULD collect the times between stations using the nodes, ensuring that the travel time data is consistent with the actual Metro network. | Yes | Sprint 2 |
+| FR19 | THE system SHOULD calculate the total travel time based on the collection of times BETWEEN the origin station AND the destination station. | Yes | Sprint 2 |
+| FR20 | THE system SHOULD calculate the trip value from the selected service value. | Yes | Sprint 3 |
+| FR21 | THE system SHOULD display the calculated value. | Yes | Sprint 3 |
+| FR22 | IF the Metro system is operating, THEN THE system SHOULD inform the user by displaying the status as “Operating.” | Yes | Sprint 2 |
+| FR23 | THE system SHOULD determine whether the user can reach all stations by comparing the estimated travel time with the current time. | Yes | Sprint 2 |
+| FR24 | IF the user is unable to reach their destination near closing time, THEN THE system SHALL display an alert notification to the user. | Yes | Sprint 2 |
+| FR25 | THE system SHOULD display the opening and closing times from the metro system stations. | Yes | Sprint 2 |
+| FR26 | THE system SHOULD display to the user the services offered by each station. | Yes | Sprint 3 |
+| FR27 | IF the user presses the "Start Trip" button, THEN THE system SHOULD determine whether the user can reach the selected destination on time. | Yes | Sprint 2 |
+| FR28 | IF the user arrives at the destination station, THEN THE system SHOULD record both the trip start time and the exact arrival time in the database | Yes | Sprint 3 |
+| FR29 | THE system SHOULD recognize the generated route. | Yes | Sprint 2 |
 | FR30 | THE system COULD identify the available routes BETWEEN an origin station AND a destination station to show all possible options to the user. | Yes |  |
 | FR31 | THE system COULD evaluate each route using a weighting algorithm to assess its suitability from different criteria. | Yes |  |
 | FR32 | THE system COULD recommend the route with the fewest transfers among the available options to minimize the number of line changes. | Yes |  |
