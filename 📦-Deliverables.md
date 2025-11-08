@@ -579,13 +579,13 @@ https://www.youtube.com/watch?v=Z93bzf61onw
 | UR04 | THE user interface SHOULD update immediately or after reloading to display the texts in the selected language. | Yes |  |
 | UR05 | The system SHOULD provide all visible interface elements (buttons, titles, menus, messages, etc.) WITH THE ABILITY TO be available in both English and Spanish to ensure consistency in language switching. | Yes |  |
 | UR06 | IF the user has not selected a language previously,THEN THE system SHOULD display a default language (e.g., Spanish) to ensure a functional default experience. | Yes |  |
-| DBR01 | THE system SHOULD BE ABLE TO save each station on the route TOWARDS a database. | Yes | Sprint-2 |
-| DBR02 | THE system SHOULD recognize the most frequented stations according to the number of times they are repeated in the different routes created for users. | Yes | Sprint-2 |
-| DBR03 | THE system SHOULD BE ABLE TO store all trip records TOWARDS a database. | Yes | Sprint-2 |
-| DBR04 | THE system SHOULD group similar trips (same route) to analyze them collectively. | Yes | Sprint-2 |
-| DBR05 | THE system COULD BE ABLE TO store the routes entered by the user TOWARDS a database to keep a search history. | Yes | Sprint-2 |
-| DBR06 | THE system COULD BE ABLE TO retrieve previously entered routes for a user FROM the database to allow later access. | Yes | Sprint-3 |
-| DBR07 | THE system COULD store the date of each route in the database, keeping only routes from the last month, and display the last three routes entered by the user to provide quick access to the most recent routes. | Yes | Sprint-3 |
+| DBR01 | THE system SHOULD BE ABLE TO save each station on the route TOWARDS a database. | Yes | Sprint 2 |
+| DBR02 | THE system SHOULD recognize the most frequented stations according to the number of times they are repeated in the different routes created for users. | Yes | Sprint 2 |
+| DBR03 | THE system SHOULD BE ABLE TO store all trip records TOWARDS a database. | Yes | Sprint 2 |
+| DBR04 | THE system SHOULD group similar trips (same route) to analyze them collectively. | Yes | Sprint 2 |
+| DBR05 | THE system COULD BE ABLE TO store the routes entered by the user TOWARDS a database to keep a search history. | Yes | Sprint 2 |
+| DBR06 | THE system COULD BE ABLE TO retrieve previously entered routes for a user FROM the database to allow later access. | Yes | Sprint 3 |
+| DBR07 | THE system COULD store the date of each route in the database, keeping only routes from the last month, and display the last three routes entered by the user to provide quick access to the most recent routes. | Yes | Sprint 3 |
 
 
 
