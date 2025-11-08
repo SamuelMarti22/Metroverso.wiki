@@ -178,7 +178,7 @@ In this weekly meeting, we discussed the final status of the project, what we ac
 
 | Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
 |------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **David Alejandro Gutiérrez Leal** | | |
+| **David Alejandro Gutiérrez Leal** | Last week, I began working on the final project deliverable, focusing on progressing with my assigned section|I didn’t encounter any problems or difficulties this week. |This week, I plan to finish my part of the final deliverable, carry out the data analysis, and collaborate with my teammates wherever they may need support.
 | **Johan Samuel Rico Nivia**       | | | 
 | **Laura Andrea Castrillón Fajardo** | | |
 | **Laura Restrepo Berrio**         | | | 
