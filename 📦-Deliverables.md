@@ -564,15 +564,18 @@ https://www.youtube.com/watch?v=Z93bzf61onw
 | FR27 | IF the user presses the "Start Trip" button, THEN THE system SHOULD determine whether the user can reach the selected destination on time. | Yes | Sprint 2 |
 | FR28 | IF the user arrives at the destination station, THEN THE system SHOULD record both the trip start time and the exact arrival time in the database | Yes | Sprint 3 |
 | FR29 | THE system SHOULD recognize the generated route. | Yes | Sprint 2 |
-| FR30 | THE system COULD identify the available routes BETWEEN an origin station AND a destination station to show all possible options to the user. | Yes |  |
-| FR31 | THE system COULD evaluate each route using a weighting algorithm to assess its suitability from different criteria. | Yes |  |
-| FR32 | THE system COULD recommend the route with the fewest transfers among the available options to minimize the number of line changes. | Yes |  |
-| FR33 | THE system COULD recommend the route with the lowest estimated cost among the alternatives to optimize the user's expenses. | Yes |  |
-| FR34 | THE system COULD recommend the route with the shortest estimated travel time to reduce the total duration from the journey. | Yes |  |
-| FR35 | THE system COULD calculate the remaining distance to the destination station when the user is moving along the route. | Yes |  |
-| FR36 | IF the distance is less than 20 meters, THEN the system COULD send a proximity notification to alert the user of arrival. | Yes |  |
-| FR37 |  | Yes |  |
-| FR37 |  | Yes |  |
+| FR30 | THE system SHOULD BE ABLE TO visually represent connections and transfers between lines | Yes | Sprint 2 |
+| FR31 | IF the subway map is displayed, THEN THE system SHALL present all subway lines in different colors, ensuring that each line is visually distinguishable for easier navigation. | Yes | Sprint 2 |
+| FR32 | THE system COULD identify all possible routes between an origin and a destination station, and evaluate them using a weighting algorithm that considers different criteria to determine the best option. | Yes | Sprint 3 |
+| FR33 | THE system COULD calculate routes based on place searches, determining the path from the selected location. | Yes | Sprint 3 |
+| FR34 | THE system COULD recommend the route with the fewest transfers among the available options to minimize the number of line changes. | Yes | Sprint 3 |
+| FR35 | THE system COULD recommend the route with the lowest estimated cost among the alternatives to optimize the user's expenses. | Yes | Sprint 4 |
+| FR36 | THE system COULD recommend the route with the shortest estimated travel time to reduce the total duration of the journey. | Yes | Sprint 3 |
+| FR37 | THE system COULD calculate the remaining distance to the destination station when the user is moving along the route. | Yes | Sprint 3 |
+| FR38 | IF the distance is less than 20 meters, THEN the system COULD send a proximity notification to alert the user of arrival. | Yes | Sprint 3 |
+| FR39 |  | Yes |  |
+| FR40 |  | Yes |  |
+| FR41 | THE system COULD display routes with improved visual details, including stations and transfers clearly. | Yes | Sprint 3 |
 | UR01 | THE system SHOULD display a visible option to select the language. | Yes | Sprint 2 |
 | UR02 | THE interface SHOULD allow the user to choose BETWEEN at least two options: English AND Spanish to customize the user experience. | Yes | Sprint 2 |
 | UR03 | THE system SHOULD store the language selection locally to prevent the user from having to reselect it in future uses. | Yes | Sprint 2 |
