@@ -573,8 +573,8 @@ https://www.youtube.com/watch?v=Z93bzf61onw
 | FR36 | THE system COULD recommend the route with the shortest estimated travel time to reduce the total duration of the journey. | Yes | Sprint 3 |
 | FR37 | THE system COULD calculate the remaining distance to the destination station when the user is moving along the route. | Yes | Sprint 3 |
 | FR38 | IF the distance is less than 20 meters, THEN the system COULD send a proximity notification to alert the user of arrival. | Yes | Sprint 3 |
-| FR39 |  | Yes |  |
-| FR40 |  | Yes |  |
+| FR39 | THE system COULD allow the user to set the destination by placing and adjusting a marker on the map | Yes | Sprint 4 |
+| FR40 | THE system COULD use the user's current GPS location as the starting point of the trip when no departure station is manually selected, enabling accurate and effortless trip initiation. | Yes | Sprint 4 |
 | FR41 | THE system COULD display routes with improved visual details, including stations and transfers clearly. | Yes | Sprint 3 |
 | UR01 | THE system SHOULD display a visible option to select the language. | Yes | Sprint 2 |
 | UR02 | THE interface SHOULD allow the user to choose BETWEEN at least two options: English AND Spanish to customize the user experience. | Yes | Sprint 2 |
