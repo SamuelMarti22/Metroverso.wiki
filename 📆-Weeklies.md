@@ -162,7 +162,7 @@ This weekly meeting, we planned the final features to work on during this final 
 | **Samuel Martínez Arteaga**       | After evaluating and distributing the remaining work, I started with the last functionalities I have left, starting with filtering routes with the lowest price.|I realized that it is a filtering which is not so easy, because it is not a graph criterion in the route generation script. | This week I plan to completely finish my functionality, finding the most optimal way to fulfill it.
 
 
-## Weekly 14: 11 Nov 2025
+## Weekly 14: 01 Nov 2025
 In this weekly update, we simply talk about the progress we've made and what we still need to do, with a bit of emphasis on data analysis.
 
 | Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
