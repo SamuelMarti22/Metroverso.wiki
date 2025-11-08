@@ -535,11 +535,11 @@ https://www.youtube.com/watch?v=Z93bzf61onw
 
 ### 2. System design
 
-### 2.1. Deployment View
+#### 2.1. Deployment View
 
-### 2.2. Implementation View
+#### 2.2. Implementation View
 
-### 2.3. Data Model
+#### 2.3. Data Model
 
 ### 3. Usability analysis
 
