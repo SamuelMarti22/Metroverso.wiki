@@ -573,12 +573,15 @@ https://www.youtube.com/watch?v=Z93bzf61onw
 | FR36 | IF the distance is less than 20 meters, THEN the system COULD send a proximity notification to alert the user of arrival. | Yes |  |
 | FR37 |  | Yes |  |
 | FR37 |  | Yes |  |
-| UR01 | THE system SHOULD display a visible option to select the language. | Yes |  |
-| UR02 | THE interface SHOULD allow the user to choose BETWEEN at least two options: English AND Spanish to customize the user experience. | Yes |  |
-| UR03 | THE system SHOULD store the language selection locally to prevent the user from having to reselect it in future uses. | Yes |  |
-| UR04 | THE user interface SHOULD update immediately or after reloading to display the texts in the selected language. | Yes |  |
-| UR05 | The system SHOULD provide all visible interface elements (buttons, titles, menus, messages, etc.) WITH THE ABILITY TO be available in both English and Spanish to ensure consistency in language switching. | Yes |  |
-| UR06 | IF the user has not selected a language previously,THEN THE system SHOULD display a default language (e.g., Spanish) to ensure a functional default experience. | Yes |  |
+| UR01 | THE system SHOULD display a visible option to select the language. | Yes | Sprint 2 |
+| UR02 | THE interface SHOULD allow the user to choose BETWEEN at least two options: English AND Spanish to customize the user experience. | Yes | Sprint 2 |
+| UR03 | THE system SHOULD store the language selection locally to prevent the user from having to reselect it in future uses. | Yes | Sprint 2 |
+| UR04 | THE user interface SHOULD update immediately or after reloading to display the texts in the selected language. | Yes | Sprint 2 |
+| UR05 | The system SHOULD provide all visible interface elements (buttons, titles, menus, messages, etc.) WITH THE ABILITY TO be available in both English and Spanish to ensure consistency in language switching. | Yes | Sprint 2 |
+| UR06 | IF the user has not selected a language previously,THEN THE system SHOULD display a default language (e.g., Spanish) to ensure a functional default experience. | Yes | Sprint 2 |
+| UR07 | The system COULD allow users to authenticate through a login and manage their account to access personalized functionalities. | Yes | Sprint 3 |
+| UR08 | THE system COULD allow users to post points of interest near stations within a community blog. | Yes | Sprint 3 |
+| UR09 | THE system COULD allow users to share routes and general-interest comments in a community blog. | Yes | Sprint 4 |
 | DBR01 | THE system SHOULD BE ABLE TO save each station on the route TOWARDS a database. | Yes | Sprint 2 |
 | DBR02 | THE system SHOULD recognize the most frequented stations according to the number of times they are repeated in the different routes created for users. | Yes | Sprint 2 |
 | DBR03 | THE system SHOULD BE ABLE TO store all trip records TOWARDS a database. | Yes | Sprint 2 |
