@@ -172,3 +172,14 @@ In this weekly update, we simply talk about the progress we've made and what we 
 | **Laura Andrea Castrillón Fajardo** |This sprint performs hotfixes related to destination inputs and route painting. |I didn't have any problems. |I will begin reviewing points for data analysis.
 | **Laura Restrepo Berrio**         | I continued developing the user blog started last sprint, connecting posts with user profiles. | Some issues with post loading and data display. | I plan to keep improving the blog features and work on their integration with authentication and the database.
 | **Samuel Martínez Arteaga**       | I've been reviewing the user experience, looking at aspects to improve in order to have a more usable application. | No, I've been working comfortably| I plan to finish all of my functionalities and polish the little details.
+
+## Weekly 15: 08 Nov 2025
+In this weekly meeting, we discussed the final status of the project, what we accomplished, what we still need to improve, and reviewed everything we've achieved throughout the semester, recognizing the great value and quality of the project we've created. This will help us prepare to deliver the best possible presentation. Finally, we divided up the points for the final deliverable.
+
+| Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal** | | |
+| **Johan Samuel Rico Nivia**       | | | 
+| **Laura Andrea Castrillón Fajardo** | | |
+| **Laura Restrepo Berrio**         | | | 
+| **Samuel Martínez Arteaga**       | I finished all my assigned features, creating new hotfixes that we saw were necessary throughout the week.| I haven't had any problems this week. | This week I plan to finish the hotfixes, small details, and the deliverable in the best way possible, as well as prepare myself a lot for the final presentation.
