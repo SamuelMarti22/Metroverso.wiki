@@ -528,3 +528,21 @@ The integration of the brand identity can be observed in the interface through t
 https://www.youtube.com/watch?v=Z93bzf61onw
 
 </details>
+
+##Deliverable 4: MVP + Documentation
+
+### 1. Project requirements
+
+### 2. System design
+
+### 2.1. Deployment View
+
+### 2.2. Implementation View
+
+### 2.3. Data Model
+
+### 3. Usability analysis
+
+### 5. Video
+
+### 7. Sprint Review
