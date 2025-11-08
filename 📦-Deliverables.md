@@ -440,6 +440,9 @@ https://drive.google.com/file/d/1Z_GT3sTOu2riactQKTEN7OpNk_R4FNGx/view?usp=shari
 
 </details>
 
+<details>
+  <summary>Deliverable 3: MVP</summary>
+
 ## Deliverable 3: MVP
 
 ### 1. Architecture & Data
@@ -523,3 +526,5 @@ The integration of the brand identity can be observed in the interface through t
 ### 4. Video
 
 https://www.youtube.com/watch?v=Z93bzf61onw
+
+</details>
