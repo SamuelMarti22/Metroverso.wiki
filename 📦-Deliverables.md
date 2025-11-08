@@ -535,58 +535,57 @@ https://www.youtube.com/watch?v=Z93bzf61onw
 
 | Requirement identifier | Requirement Description | Developed (Yes / No) | Sprint |
 |------------------------|--------------------------|----------------------|---------|
-| FR01 |  | Yes |  |
-| FR02 |  | Yes |  |
-| FR03 |  | Yes |  |
-| FR04 |  | Yes |  |
-| FR05 |  | Yes |  |
-| FR06 |  | Yes |  |
-| FR07 |  | Yes |  |
-| FR08 |  | Yes |  |
-| FR09 |  | Yes |  |
-| FR10 |  | Yes |  |
-| FR11 |  | Yes |  |
-| FR12 |  | Yes |  |
-| FR13 |  | Yes |  |
-| FR14 |  | Yes |  |
-| FR15 |  | Yes |  |
-| FR16 |  | Yes |  |
-| FR17 |  | Yes |  |
-| FR18 |  | Yes |  |
-| FR19 |  | Yes |  |
-| FR20 |  | Yes |  |
-| FR21 |  | Yes |  |
-| FR22 |  | Yes |  |
-| FR23 |  | Yes |  |
-| FR24 |  | Yes |  |
-| FR25 |  | Yes |  |
-| FR26 |  | Yes |  |
-| FR27 |  | Yes |  |
-| FR28 |  | Yes |  |
-| FR29 |  | Yes |  |
-| FR30 |  | Yes |  |
-| FR31 |  | Yes |  |
-| FR32 |  | Yes |  |
-| FR33 |  | Yes |  |
-| FR34 |  | Yes |  |
-| FR35 |  | Yes |  |
-| FR36 |  | Yes |  |
+| FR01 | IF the user selects origin and destination points, THEN THE system SHALL PROVIDE the user WITH THE ABILITY TO visualize the selected points on THE map. | Yes |  |
+| FR02 | THE system SHALL PROVIDE the user WITH THE ABILITY TO view an interactive map of Medellín that is visible, navigable, and loads correctly. | Yes |  |
+| FR03 | IF the destination point is not a metro system station,THEN THE system SHALL add the nearest station to the routing BETWEEN the origin AND destination points. | Yes |  |
+| FR04 | IF the user selects an origin point and a destination point, THEN THE system SHALL connect the corresponding nodes starting from the origin point towards the destination point. | Yes |  |
+| FR05 | IF a transfer is required when calculating the route BETWEEN the selected stations AND the transfer stations, THE system SHALL display it to the user. | Yes |  |
+| FR06 | THE system SHALL identify the station in which the user must make the transfer. | Yes |  |
+| FR07 | THE system SHALL PROVIDE the user WITH THE ABILITY TO access information on how to make the transfer in a clear and intuitive manner to guide them. | Yes |  |
+| FR08 | IF selecting a route involves more than one transfer, THEN THE system SHALL display all transfer stations in order. | Yes |  |
+| FR09 | THE system SHALL identify the user using GPS to monitor real-time movement ON the map. | Yes |  |
+| FR10 | THE system SHALL PROVIDE the user WITH THE ABILITY TO select one station out of THE three closest stations. | Yes |  |
+| FR11 | THE system SHALL calculate the three nearest stations based on the user's location. | Yes |  |
+| FR12 | THE system SHALL validate that the added location is within the range defined on the map. | Yes |  |
+| FR13 | THE system SHALL notify the user IF AND ONLY IF the added location fails validation. | Yes |  |
+| FR14 | THE system SHALL PROVIDE the user WITH THE ABILITY TO add the destination location. | Yes |  |
+| FR15 | THE system SHALL identify a point on the map by interpreting a user-provided input in the form of coordinates. | Yes |  |
+| FR16 | THE system SHALL display the stations and routes of the Medellín Metro system organized as interconnected nodes, ensuring their location accuracy is within ±10 meters. | Yes |  |
+| FR17 | IF the user accesses the search functionality, THEN THE system SHOULD PROVIDE the user WITH THE ABILITY TO input the name of a station and return matching station names from the internal database within 2 seconds. | Yes |  |
+| FR18 | THE system SHOULD collect the times between stations using the nodes. | Yes |  |
+| FR19 | THE system SHOULD calculate the total travel time based on the collection of times BETWEEN the origin station AND the destination station. | Yes |  |
+| FR20 | THE system SHOULD calculate the trip value from the selected service value. | Yes |  |
+| FR21 | THE system SHOULD display the calculated value. | Yes |  |
+| FR22 | IF the Metro system is operating, THEN THE system SHOULD inform the user by displaying the status as “Operating.” | Yes |  |
+| FR23 | THE system SHOULD determine whether the user can reach all stations by comparing the estimated travel time with the current time. | Yes |  |
+| FR24 | IF the user is unable to reach their destination near closing time, THEN THE system SHALL display an alert notification to the user. | Yes |  |
+| FR25 | THE system SHOULD display the opening and closing times from the metro system stations. | Yes |  |
+| FR26 | THE system SHOULD display to the user the services offered by each station. | Yes |  |
+| FR27 | IF the user presses the "Start Trip" button, THEN THE system SHOULD determine whether the user can reach the selected destination on time. | Yes |  |
+| FR28 | IF the user arrives at the destination station, THEN THE system SHOULD record both the trip start time and the exact arrival time in the database | Yes |  |
+| FR29 | THE system SHOULD recognize the generated route. | Yes |  |
+| FR30 | THE system COULD identify the available routes BETWEEN an origin station AND a destination station to show all possible options to the user. | Yes |  |
+| FR31 | THE system COULD evaluate each route using a weighting algorithm to assess its suitability from different criteria. | Yes |  |
+| FR32 | THE system COULD recommend the route with the fewest transfers among the available options to minimize the number of line changes. | Yes |  |
+| FR33 | THE system COULD recommend the route with the lowest estimated cost among the alternatives to optimize the user's expenses. | Yes |  |
+| FR34 | THE system COULD recommend the route with the shortest estimated travel time to reduce the total duration from the journey. | Yes |  |
+| FR35 | THE system COULD calculate the remaining distance to the destination station when the user is moving along the route. | Yes |  |
+| FR36 | IF the distance is less than 20 meters, THEN the system COULD send a proximity notification to alert the user of arrival. | Yes |  |
 | FR37 |  | Yes |  |
 | FR37 |  | Yes |  |
-| UR01 |  | Yes |  |
-| UR02 |  | Yes |  |
-| UR03 |  | Yes |  |
-| UR04 |  | Yes |  |
-| UR05 |  | Yes |  |
-| UR06 |  | Yes |  |
-| UR06 |  | Yes |  |
-| DBR01 |  | Yes |  |
-| DBR02 |  | Yes |  |
-| DBR03 |  | Yes |  |
-| DBR04 |  | Yes |  |
-| DBR05 |  | Yes |  |
-| DBR06 |  | Yes |  |
-| DBR07 |  | Yes |  |
+| UR01 | THE system SHOULD display a visible option to select the language. | Yes |  |
+| UR02 | THE interface SHOULD allow the user to choose BETWEEN at least two options: English AND Spanish to customize the user experience. | Yes |  |
+| UR03 | THE system SHOULD store the language selection locally to prevent the user from having to reselect it in future uses. | Yes |  |
+| UR04 | THE user interface SHOULD update immediately or after reloading to display the texts in the selected language. | Yes |  |
+| UR05 | The system SHOULD provide all visible interface elements (buttons, titles, menus, messages, etc.) WITH THE ABILITY TO be available in both English and Spanish to ensure consistency in language switching. | Yes |  |
+| UR06 | IF the user has not selected a language previously,THEN THE system SHOULD display a default language (e.g., Spanish) to ensure a functional default experience. | Yes |  |
+| DBR01 | THE system SHOULD BE ABLE TO save each station on the route TOWARDS a database. | Yes |  |
+| DBR02 | THE system SHOULD recognize the most frequented stations according to the number of times they are repeated in the different routes created for users. | Yes |  |
+| DBR03 | THE system SHOULD BE ABLE TO store all trip records TOWARDS a database. | Yes |  |
+| DBR04 | THE system SHOULD group similar trips (same route) to analyze them collectively. | Yes |  |
+| DBR05 | THE system COULD BE ABLE TO store the routes entered by the user TOWARDS a database to keep a search history. | Yes |  |
+| DBR06 | THE system COULD BE ABLE TO retrieve previously entered routes for a user FROM the database to allow later access. | Yes |  |
+| DBR07 | THE system COULD display the last three routes entered by the user to provide quick access to the most recent routes. | Yes |  |
 
 
 
