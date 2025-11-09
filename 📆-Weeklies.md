@@ -180,6 +180,6 @@ In this weekly meeting, we discussed the final status of the project, what we ac
 |------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **David Alejandro Gutiérrez Leal** | Last week, I began working on the final project deliverable, focusing on progressing with my assigned section|I didn’t encounter any problems or difficulties this week. |This week, I plan to finish my part of the final deliverable, carry out the data analysis, and collaborate with my teammates wherever they may need support.
 | **Johan Samuel Rico Nivia**       | | | 
-| **Laura Andrea Castrillón Fajardo** | | |
+| **Laura Andrea Castrillón Fajardo** |Make the request to start the route at the user's location. |No problems this week. | Finalize details of the application, delivery, and presentation.
 | **Laura Restrepo Berrio**         | | | 
 | **Samuel Martínez Arteaga**       | I finished all my assigned features, creating new hotfixes that we saw were necessary throughout the week.| I haven't had any problems this week. | This week I plan to finish the hotfixes, small details, and the deliverable in the best way possible, as well as prepare myself a lot for the final presentation.
