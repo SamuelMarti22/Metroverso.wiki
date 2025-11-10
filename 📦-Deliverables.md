@@ -576,6 +576,7 @@ https://www.youtube.com/watch?v=Z93bzf61onw
 | FR39 | THE system COULD allow the user to set the destination by placing and adjusting a marker on the map | Yes | Sprint 4 |
 | FR40 | THE system COULD use the user's current GPS location as the starting point of the trip when no departure station is manually selected, enabling accurate and effortless trip initiation. | Yes | Sprint 4 |
 | FR41 | THE system COULD display routes with improved visual details, including stations and transfers clearly. | Yes | Sprint 3 |
+| FR42 | IF the user enters the application for the first time OR presses the Help button,THE system SHALL PROVIDE an interactive tutorial TO THE user IF AND ONLY IF the tutorial has not been completed previously, in order to guide them step by step through the main features of the application and allow progression using “Next” buttons until completion. | Yes | Sprint 4 |
 | UR01 | THE system SHOULD display a visible option to select the language. | Yes | Sprint 2 |
 | UR02 | THE interface SHOULD allow the user to choose BETWEEN at least two options: English AND Spanish to customize the user experience. | Yes | Sprint 2 |
 | UR03 | THE system SHOULD store the language selection locally to prevent the user from having to reselect it in future uses. | Yes | Sprint 2 |
