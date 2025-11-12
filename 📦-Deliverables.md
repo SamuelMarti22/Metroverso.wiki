@@ -620,7 +620,15 @@ https://miro.com/app/board/uXjVJOkFCqI=/?share_link_id=229450170685
 
 
 
-### 3. Repository
+### 3. Repository and Project management
+
+The Metroverso project was properly managed and version-controlled through a GitHub repository, ensuring organized collaboration and transparency throughout the entire development process.
+
+Within the repository, we maintained a detailed Wiki containing all weekly reports, deliveries, and sprint retrospectives, documenting the progress, challenges, and improvements of each iteration.
+
+Additionally, the repository includes a comprehensive README file that provides all the necessary information to understand and successfully execute the application — including installation steps, dependencies, and usage instructions.
+
+This structured documentation and repository organization reflect our commitment to good software engineering practices, effective teamwork, and project traceability.
 
 ### 4. Video
 
