@@ -616,6 +616,10 @@ https://miro.com/app/board/uXjVJOkFCqI=/?share_link_id=229450170685
 
 #### 2.3. Data Model
 
+<img width="1789" height="673" alt="Diagrama ER de DBMS (notación UML)" src="https://github.com/user-attachments/assets/9dd36efb-4ee9-4f9d-bb6d-83858a08cd84" />
+
+
+
 ### 3. Repository
 
 ### 4. Video
