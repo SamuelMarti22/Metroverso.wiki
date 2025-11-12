@@ -633,19 +633,19 @@ This structured documentation and repository organization reflect our commitment
 ### 4. Video
 
 ### 4.1. Usability analysis
-*Context*: 5-minute session with a first-time/low-familiarity user. Goal: assess initial learnability, clarity, and perceived real-world value.
+**Context**: 5-minute session with a first-time/low-familiarity user. Goal: assess initial learnability, clarity, and perceived real-world value.
 
-*Participant feedback*:
+**Participant feedback**:
 
 “La aplicación me parece muy completa… desde que se ponga atención en las indicaciones se vuelve fácil de manejar.
 Aparece una aplicación bastante útil… para usuarios que estén comenzando a usar el sistema metro, turistas o gente que apenas llega… excelente porque no tiene pierde: te ubica desde donde estás hasta el lugar donde necesitas ir.”
 
-*Quick analysis*
+**Quick analysis**
 
-*Positive first impression & usefulness*: Described as “very complete” and “excellent,” explicitly useful for newcomers and tourists.
+**Positive first impression & usefulness**: Described as “very complete” and “excellent,” explicitly useful for newcomers and tourists.
 
-*Learnability with guidance*: Becomes easy when following on-screen instructions → onboarding cues are working.
+**Learnability with guidance**: Becomes easy when following on-screen instructions → onboarding cues are working.
 
-*Wayfinding confidence*: “No getting lost” validates clear routing and step-by-step guidance.
+**Wayfinding confidence**: “No getting lost” validates clear routing and step-by-step guidance.
 
-*Conclusion*: Early evidence shows strong problem–solution fit and high perceived value for first-time riders and visitors, with lightweight onboarding reinforcing ease of use.
+**Conclusion**: Early evidence shows strong problem–solution fit and high perceived value for first-time riders and visitors, with lightweight onboarding reinforcing ease of use.
