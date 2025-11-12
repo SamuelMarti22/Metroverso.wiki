@@ -604,6 +604,10 @@ https://www.youtube.com/watch?v=Z93bzf61onw
 
 #### 2.1. Deployment View
 
+<img width="1273" height="726" alt="image" src="https://github.com/user-attachments/assets/3f8704f7-f710-408f-98e8-492dfb1583d4" />
+
+https://online.visual-paradigm.com/share.jsp?id=343231353837382d31 
+
 #### 2.2. Implementation View
 
 #### 2.3. Data Model
