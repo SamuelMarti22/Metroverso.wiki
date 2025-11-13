@@ -632,6 +632,11 @@ This structured documentation and repository organization reflect our commitment
 
 ### 4. Video
 
+In this video, we’ll show the final version of Metroverso, including its main features and how a real user would experience the application.
+Let’s take a quick look at how Metroverso works in action.
+
+https://youtu.be/clZsUklLijM 
+
 ### 4.1. Usability analysis
 **Context**: 5-minute session with a first-time/low-familiarity user. Goal: assess initial learnability, clarity, and perceived real-world value.
 
