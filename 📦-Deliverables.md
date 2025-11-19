@@ -502,9 +502,9 @@ During this sprint, the core architecture was preserved while new functional req
 
 #### Slogan
 
-_'El Metro en tus manos'_
+_'Cada ruta tiene una historia, y la tuya comienza con Metroverso'_
 
-_'The Metro in your hands'_
+_'Every route has a story, and yours begins with Metroverso'_
 
 #### Color Palette
 
